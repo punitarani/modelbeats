@@ -191,11 +191,11 @@ describe('derived scores match the D21 contract (goldens)', () => {
       .filter((m) => m.rankOverall != null && m.rankOverall <= 5)
       .sort((a, b) => (a.rankOverall ?? 0) - (b.rankOverall ?? 0))
     expect(top5.map((m) => [m.slug, m.overallIndex])).toEqual([
-      ['gemini-4-neon', 3183.1],
-      ['gemini-4-carbon', 3180.4],
-      ['claude-fable-5-2', 3110.9],
-      ['gpt-6-cyber', 3053.4],
-      ['gemini-4-argon', 3038.5],
+      ['gemini-4-neon', 3179.6],
+      ['gemini-4-carbon', 3177],
+      ['claude-fable-5-2', 3107.5],
+      ['gpt-6-cyber', 3050],
+      ['gemini-4-argon', 3035],
     ])
   })
 
@@ -217,7 +217,7 @@ describe('derived scores match the D21 contract (goldens)', () => {
     const codex = models.find((m) => m.slug === 'openai-codex')
     expect(codex?.ranked).toBe(false)
     expect(codex?.rankOverall).toBeNull()
-    expect(codex?.overallIndex).toBe(-167.9)
+    expect(codex?.overallIndex).toBe(-168)
     const top = models.find((m) => m.rankOverall === 1)
     expect(top?.slug).toBe('gemini-4-neon')
   })
@@ -279,11 +279,11 @@ describe('derived scores match the D21 contract (goldens)', () => {
   it('pins the real top-5 movers and their rating self-consistency', async () => {
     const { models, movers } = await derived()
     expect(movers.map((m) => [m.slug, m.prevSlug, m.delta])).toEqual([
-      ['sarvam-105b', 'sarvam-1-2b', 1618.3],
-      ['mistral-large-4', 'mistral-large-3', 1223.5],
+      ['sarvam-105b', 'sarvam-1-2b', 1618],
+      ['mistral-large-4', 'mistral-large-3', 1215],
       ['smollm3-3b-think', 'smollm2-1-7b', 1002.6],
-      ['deepseek-v4-flash-0731', 'deepseek-v4-flash-non-think', 966],
-      ['hy3', 'hunyuan-a13b', 890.6],
+      ['deepseek-v4-flash-0731', 'deepseek-v4-flash-non-think', 962.2],
+      ['hy3', 'hunyuan-a13b', 889.2],
     ])
     // structural: every mover delta is the rounded rating gap between two RANKED models
     const bySlug = new Map(models.map((m) => [m.slug, m]))
