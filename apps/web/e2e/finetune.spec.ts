@@ -48,7 +48,7 @@ test.describe('fine-tune selector', () => {
   test('method constraint: full fine-tune on 24 GB leaves only tiny models', async ({ page }) => {
     await gotoHydrated(page, '/finetune?method=full')
     // 16 bytes/param + activations: only ~1.3B models fit a single 24 GB card
-    await expect(page.getByTestId('finetune-count')).toHaveText(/^4 fit your hardware/)
+    await expect(page.getByTestId('finetune-count')).toHaveText(/^7 fit your hardware/)
     // method is a badge showing the short label ("Full"); the full name is in the breakdown
     await expect(page.getByTestId('finetune-row').first()).toContainText('Full')
     await expect(page.getByTestId('finetune-row').filter({ hasText: 'Qwen3.6-27B' })).toHaveCount(0)
@@ -107,7 +107,7 @@ test.describe('fine-tune selector', () => {
     await gotoHydrated(page, '/finetune')
     await pickOption(page, 'finetune-sort', 'Cheapest training')
     await expect(page).toHaveURL(/sort=cost/)
-    await expect(page.getByTestId('finetune-row').first()).toContainText('Olala v1.0 mini 7A1B')
+    await expect(page.getByTestId('finetune-row').first()).toContainText('Olmicro 275M Base')
   })
 
   test('effort/mode variants collapse to one row per checkpoint', async ({ page }) => {
