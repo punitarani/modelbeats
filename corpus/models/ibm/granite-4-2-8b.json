@@ -46,5 +46,14 @@
     "releaseDate": "https://research.ibm.com/blog/introducing-granite-4-2",
     "license": "https://research.ibm.com/blog/introducing-granite-4-2"
   },
-  "results": []
+  "results": [
+    {
+      "benchmarkSlug": "arena",
+      "score": 1289,
+      "source": "arena",
+      "sourceUrl": "https://arena.ai/leaderboard/chat/text/models/granite-4.2-8b-ualm",
+      "evaluatedAt": "2026-11-22",
+      "notes": "Text Arena row 'Granite 4.2 8B', 1,289 ±11 with 3,174 votes (#304 of 427); ranking updated Nov 22 2026 (default style-control view, no Preliminary marker). First filed from the Oct 27 board in #24 (1,290 ±11); the Nov 22 board supersedes it."
+    }
+  ]
 }
