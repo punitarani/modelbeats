@@ -1,0 +1,44 @@
+{
+  "slug": "olmicro-810m-base",
+  "name": "Olmicro 810M Base",
+  "orgSlug": "allen-institute-for-ai-ai2",
+  "familySlug": "olmicro",
+  "releaseDate": "2026-11-30",
+  "status": "released",
+  "predecessor": null,
+  "openness": "open-source",
+  "license": "Apache 2.0",
+  "paramsB": 0.8104,
+  "activeParamsB": null,
+  "archClass": "dense",
+  "archDisplay": "Dense hybrid: Gated DeltaNet and full-attention layers at 4:1, no positional encoding; 64K context",
+  "ctxK": 64,
+  "modalities": [
+    "text"
+  ],
+  "langCount": null,
+  "capabilities": {
+    "reasoning": false,
+    "coding": true,
+    "vision": false,
+    "functionCalling": false,
+    "toolUse": false,
+    "agentic": false
+  },
+  "apiAvailable": false,
+  "price": null,
+  "links": {
+    "hf": "allenai/olmicro-810m-base",
+    "gh": "allenai/olmicro",
+    "docs": "https://allenai.org/blog/olmicro"
+  },
+  "note": "One of Ai2's five Olmicro base models (275M to 2.7B), released Nov 30, 2026 as a fully open research suite: Apache 2.0 weights, Dolma 3 data, training code and 1,707 intermediate checkpoints with optimizer state across the five sizes. Pretrained base model, not instruction- or safety-tuned. 810.4M parameters (707.6M non-embedding), trained on 1.62T tokens across pretraining, mid-training and long-context extension to 65,536 tokens. Ai2 reports only OlmoBaseEval cluster averages (2.7B: 56.5 overall, 68.6 on generative QA) and post-training experiments run on top of the base checkpoints (RL and SFT on MATH-500 and AIME 2026), none of which map to a corpus column, so it is spec-only and unranked.",
+  "quants": [],
+  "vramQ4Gb": null,
+  "vramFp16Gb": null,
+  "tps4090": null,
+  "tpsNote": null,
+  "effortLabel": null,
+  "isDefaultConfig": true,
+  "isBestConfig": true
+}

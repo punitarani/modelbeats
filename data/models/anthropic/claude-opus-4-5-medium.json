@@ -4,7 +4,7 @@
   "orgSlug": "anthropic",
   "familySlug": "claude-4",
   "releaseDate": "2025-11-24",
-  "status": "released",
+  "status": "deprecated",
   "predecessor": "claude-haiku-4-5",
   "openness": "closed",
   "license": "Proprietary",
@@ -34,7 +34,7 @@
   "links": {
     "docs": "platform.claude.com"
   },
-  "note": "Medium effort matches Sonnet 4.5's peak SWE-bench score while using 76% fewer output tokens.",
+  "note": "Medium effort matches Sonnet 4.5's peak SWE-bench score while using 76% fewer output tokens. Deprecated on Nov 23, 2026 (retirement on the Claude API Jan 22, 2027; replacement claude-opus-5-5) per Anthropic's model deprecations page; still callable until then.",
   "quants": [],
   "vramQ4Gb": null,
   "vramFp16Gb": null,

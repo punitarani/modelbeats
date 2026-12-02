@@ -24,7 +24,7 @@
     "toolUse": true,
     "agentic": true
   },
-  "apiAvailable": true,
+  "apiAvailable": false,
   "price": {
     "input": 3,
     "output": 15
@@ -32,7 +32,7 @@
   "links": {
     "docs": "https://www.anthropic.com/news/3-5-models-and-computer-use"
   },
-  "note": "Model id claude-3-5-sonnet-20241022, the corpus-confirmed gap: an upgraded revision of Claude 3.5 Sonnet released Oct 22 2024 (same price/speed as the June 2024 original) that introduced computer use (GUI automation: screenshots, cursor moves, clicks, typing) in public beta — the first frontier model to do so. Distinct from the June 2024 claude-3-5-sonnet-20240620 already in the corpus. Given the current corpus date frame (July 2026) this snapshot is now superseded/deprecated in Anthropic's lineup, though it was 'released' (not merely announced) at the time.",
+  "note": "Model id claude-3-5-sonnet-20241022, the corpus-confirmed gap: an upgraded revision of Claude 3.5 Sonnet released Oct 22 2024 (same price/speed as the June 2024 original) that introduced computer use (GUI automation: screenshots, cursor moves, clicks, typing) in public beta — the first frontier model to do so. Distinct from the June 2024 claude-3-5-sonnet-20240620 already in the corpus. Given the current corpus date frame (July 2026) this snapshot is now superseded/deprecated in Anthropic's lineup, though it was 'released' (not merely announced) at the time. Retired Oct 28, 2025 per Anthropic's model deprecations page.",
   "quants": [],
   "vramQ4Gb": null,
   "vramFp16Gb": null,
