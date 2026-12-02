@@ -1,4 +1,5 @@
 model_slug,score,source,source_url,evaluated_at,notes
+amazon-ergo,74.2,self-reported,https://huggingface.co/Amazon-FMR/Ergo,2026-12-01,"DeepSWE pass@1, Ergo column of the card's evaluation table (Amazon's own run; also posted to the datacurve/deep-swe Hugging Face leaderboard as a self-reported entry). Version, trial count and harness not stated."
 claude-fable-5,69.7,self-reported,https://www.anthropic.com/claude-opus-5-system-card,2026-07-24,DeepSWE v1.1 competitor figure from the Claude Opus 5 System Card Table 8.1.A.
 claude-fable-5-1,67.4,self-reported,https://www.anthropic.com/claude-fable-and-mythos-5-1,2026-09-01,"DeepSWE v1.1, mean over five trials, System Card. Anthropic flags a scoring artefact: reviewing failing transcripts it found 'equally valid or more rigorous' implementations that still failed hidden tests written for a single reference solution."
 claude-opus-4-8,59,self-reported,https://www.anthropic.com/claude-opus-5-system-card,2026-07-24,DeepSWE v1.1 competitor figure from the Claude Opus 5 System Card Table 8.1.A.
