@@ -191,11 +191,11 @@ describe('derived scores match the D21 contract (goldens)', () => {
       .filter((m) => m.rankOverall != null && m.rankOverall <= 5)
       .sort((a, b) => (a.rankOverall ?? 0) - (b.rankOverall ?? 0))
     expect(top5.map((m) => [m.slug, m.overallIndex])).toEqual([
-      ['gemini-4-neon', 3187],
-      ['gemini-4-carbon', 3183.9],
-      ['claude-fable-5-2', 3114.8],
-      ['gpt-6-cyber', 3067.5],
-      ['gemini-4-argon', 3042.4],
+      ['gemini-4-neon', 3184.6],
+      ['gemini-4-carbon', 3181.4],
+      ['claude-fable-5-2', 3112.3],
+      ['gpt-6-cyber', 3065.9],
+      ['gemini-4-argon', 3040.1],
     ])
   })
 
@@ -217,7 +217,7 @@ describe('derived scores match the D21 contract (goldens)', () => {
     const codex = models.find((m) => m.slug === 'openai-codex')
     expect(codex?.ranked).toBe(false)
     expect(codex?.rankOverall).toBeNull()
-    expect(codex?.overallIndex).toBe(-174.9)
+    expect(codex?.overallIndex).toBe(-177.3)
     const top = models.find((m) => m.rankOverall === 1)
     expect(top?.slug).toBe('gemini-4-neon')
   })
@@ -252,8 +252,8 @@ describe('derived scores match the D21 contract (goldens)', () => {
     const { models } = await derived()
     const llama = models.find((m) => m.slug === 'llama-3-1-405b')
     expect(llama?.ranked).toBe(true)
-    expect(llama?.overallIndex).toBe(1063.8)
-    expect(llama?.rankOverall).toBe(238)
+    expect(llama?.overallIndex).toBe(1061.3)
+    expect(llama?.rankOverall).toBe(239)
     // categoryIdx stays min-max (D21 keeps the radar on D2 bounds) — unchanged literals
     expect(llama?.categoryIdx).toEqual({
       'human-preference': 68.4,
@@ -279,11 +279,11 @@ describe('derived scores match the D21 contract (goldens)', () => {
   it('pins the real top-5 movers and their rating self-consistency', async () => {
     const { models, movers } = await derived()
     expect(movers.map((m) => [m.slug, m.prevSlug, m.delta])).toEqual([
-      ['sarvam-105b', 'sarvam-1-2b', 1620.7],
-      ['mistral-large-4', 'mistral-large-3', 1213.4],
+      ['sarvam-105b', 'sarvam-1-2b', 1620.6],
+      ['mistral-large-4', 'mistral-large-3', 1214],
       ['smollm3-3b-think', 'smollm2-1-7b', 1002.8],
-      ['deepseek-v4-flash-0731', 'deepseek-v4-flash-non-think', 961.6],
-      ['hy3', 'hunyuan-a13b', 888.4],
+      ['deepseek-v4-flash-0731', 'deepseek-v4-flash-non-think', 964.2],
+      ['hy3', 'hunyuan-a13b', 887.9],
     ])
     // structural: every mover delta is the rounded rating gap between two RANKED models
     const bySlug = new Map(models.map((m) => [m.slug, m]))

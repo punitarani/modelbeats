@@ -88,6 +88,14 @@
       "notes": "Terminal-Bench 4.0 pass@1, Ergo column of the card's evaluation table (Amazon's own run; harness not stated)."
     },
     {
+      "benchmarkSlug": "terminal-bench-4",
+      "score": 42.93,
+      "source": "independent",
+      "sourceUrl": "https://www.vals.ai/models/amazon_ergo-1.0",
+      "evaluatedAt": "2026-12-02",
+      "notes": "Terminal-Bench 4.0, Vals AI independent run (mini-swe-agent harness, avg@3, 8-hour agent limit; ±5.08); #20 of 71 and #2 of 28 open-weight models per Vals' Ergo 1.0 page (Dec 2, 2026 update), default provider Bedrock. No fallback model is noted."
+    },
+    {
       "benchmarkSlug": "terminal-bench-science",
       "score": 21.3,
       "source": "self-reported",

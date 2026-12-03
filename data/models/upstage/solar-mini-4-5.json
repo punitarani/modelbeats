@@ -1,0 +1,45 @@
+{
+  "slug": "solar-mini-4-5",
+  "name": "Solar Mini 4.5",
+  "orgSlug": "upstage",
+  "familySlug": "solar",
+  "releaseDate": "2026-12-03",
+  "status": "released",
+  "predecessor": "solar-mini-4-5-preview",
+  "openness": "closed",
+  "license": "Proprietary",
+  "paramsB": 34,
+  "activeParamsB": 3,
+  "archClass": "moe",
+  "archDisplay": "Mixture-of-Experts (34B total / 3B active); reasoning mode available",
+  "ctxK": 512,
+  "modalities": [
+    "text"
+  ],
+  "langCount": 3,
+  "capabilities": {
+    "reasoning": true,
+    "coding": true,
+    "vision": false,
+    "functionCalling": true,
+    "toolUse": true,
+    "agentic": true
+  },
+  "apiAvailable": true,
+  "price": {
+    "input": 0.1,
+    "output": 0.4
+  },
+  "links": {
+    "docs": "https://console.upstage.ai/docs/models/solar-mini-4-5"
+  },
+  "note": "General-availability release of Upstage's Solar Mini 4.5 on Dec 3, 2026 (Console version solar-mini-4-5-261203, alias solar-mini-4-5; blog post the same day). A compact agent model for coding and long-document knowledge work. Closed weights, API only (Upstage Console, OpenRouter, Hermes Agent); self-hosting is by arrangement with Upstage. 34B total / 3B active MoE (the GA docs and blog say 34B; the preview page said 35B), 512K context (524,288-token max input), 128K max output, August 2026 training cutoff, reasoning mode, tool calling and structured outputs; English, Korean and Japanese. Price is the $0.10 input / $0.40 output / $0.01 cached per Mtok list price; the 90% launch discount through Dec 15 (UTC) is promotional and not filed. Requests to solar-mini-4-5-preview and the solar-mini-4 alias now route here. Scores are Upstage's own blog figures. Not filed: SWE-bench Pro v2 Hard 80.4 (a harder subset, not the slug's set), SpreadsheetBench v2 22.1, Ko-GDPval 93.97, K-OfficeBench 65.73 and KBL 78.54 (no corpus columns), and DeepSWE v1.1 / NL2Repo, whose figures appear only in the blog's chart image.",
+  "quants": [],
+  "vramQ4Gb": null,
+  "vramFp16Gb": null,
+  "tps4090": null,
+  "tpsNote": null,
+  "effortLabel": null,
+  "isDefaultConfig": true,
+  "isBestConfig": true
+}

@@ -1,0 +1,87 @@
+{
+  "name": "Solar Mini 4.5",
+  "org": "Upstage",
+  "family": "SOLAR",
+  "slug": "solar-mini-4-5",
+  "releaseDate": "2026-12-03",
+  "status": "released",
+  "openness": "closed",
+  "license": "Proprietary",
+  "paramsB": 34,
+  "activeParamsB": 3,
+  "archClass": "moe",
+  "archDisplay": "Mixture-of-Experts (34B total / 3B active); reasoning mode available",
+  "ctxK": 512,
+  "modalities": [
+    "text"
+  ],
+  "langCount": 3,
+  "capabilities": {
+    "reasoning": true,
+    "coding": true,
+    "vision": false,
+    "functionCalling": true,
+    "toolUse": true,
+    "agentic": true
+  },
+  "apiAvailable": true,
+  "price": {
+    "input": 0.1,
+    "output": 0.4,
+    "provider": "Upstage",
+    "effectiveAt": "2026-12-03"
+  },
+  "links": {
+    "docs": "https://console.upstage.ai/docs/models/solar-mini-4-5"
+  },
+  "note": "General-availability release of Upstage's Solar Mini 4.5 on Dec 3, 2026 (Console version solar-mini-4-5-261203, alias solar-mini-4-5; blog post the same day). A compact agent model for coding and long-document knowledge work. Closed weights, API only (Upstage Console, OpenRouter, Hermes Agent); self-hosting is by arrangement with Upstage. 34B total / 3B active MoE (the GA docs and blog say 34B; the preview page said 35B), 512K context (524,288-token max input), 128K max output, August 2026 training cutoff, reasoning mode, tool calling and structured outputs; English, Korean and Japanese. Price is the $0.10 input / $0.40 output / $0.01 cached per Mtok list price; the 90% launch discount through Dec 15 (UTC) is promotional and not filed. Requests to solar-mini-4-5-preview and the solar-mini-4 alias now route here. Scores are Upstage's own blog figures. Not filed: SWE-bench Pro v2 Hard 80.4 (a harder subset, not the slug's set), SpreadsheetBench v2 22.1, Ko-GDPval 93.97, K-OfficeBench 65.73 and KBL 78.54 (no corpus columns), and DeepSWE v1.1 / NL2Repo, whose figures appear only in the blog's chart image.",
+  "quants": [],
+  "vramQ4Gb": null,
+  "vramFp16Gb": null,
+  "tps4090": null,
+  "tpsNote": null,
+  "effortLabel": null,
+  "isDefaultConfig": true,
+  "isBestConfig": true,
+  "specSources": {
+    "releaseDate": "https://console.upstage.ai/docs/models/solar-mini-4-5",
+    "paramsB": "https://console.upstage.ai/docs/models/solar-mini-4-5",
+    "activeParamsB": "https://console.upstage.ai/docs/models/solar-mini-4-5",
+    "ctxK": "https://console.upstage.ai/docs/models/solar-mini-4-5",
+    "price": "https://console.upstage.ai/docs/models/solar-mini-4-5",
+    "langCount": "https://console.upstage.ai/docs/models/solar-mini-4-5",
+    "capabilities": "https://console.upstage.ai/docs/models/solar-mini-4-5",
+    "status": "https://console.upstage.ai/docs/models/solar-mini-4-5"
+  },
+  "aliases": [
+    "solar-mini-4-5",
+    "solar-mini-4-5-261203"
+  ],
+  "results": [
+    {
+      "benchmarkSlug": "terminal-bench-2",
+      "score": 82.4,
+      "source": "self-reported",
+      "sourceUrl": "https://www.upstage.ai/blog/en/solar-mini-4-5",
+      "evaluatedAt": "2026-12-03",
+      "notes": "Solar Mini 4.5 bar of Upstage's 'Introducing Solar Mini 4.5' blog (Dec 3, 2026), Upstage's own run against Qwen3.8-27B, Inkling 2 Mini and Nemotron 3.5 Super; no effort level stated (Upstage says final scores follow on Dec 8). Terminal-Bench 2.1."
+    },
+    {
+      "benchmarkSlug": "officeqa-pro",
+      "score": 69.9,
+      "source": "self-reported",
+      "sourceUrl": "https://www.upstage.ai/blog/en/solar-mini-4-5",
+      "evaluatedAt": "2026-12-03",
+      "notes": "Solar Mini 4.5 bar of Upstage's 'Introducing Solar Mini 4.5' blog (Dec 3, 2026), Upstage's own run against Qwen3.8-27B, Inkling 2 Mini and Nemotron 3.5 Super; no effort level stated (Upstage says final scores follow on Dec 8). OfficeQA Pro."
+    },
+    {
+      "benchmarkSlug": "jobbench",
+      "score": 54.4,
+      "source": "self-reported",
+      "sourceUrl": "https://www.upstage.ai/blog/en/solar-mini-4-5",
+      "evaluatedAt": "2026-12-03",
+      "notes": "Solar Mini 4.5 bar of Upstage's 'Introducing Solar Mini 4.5' blog (Dec 3, 2026), Upstage's own run against Qwen3.8-27B, Inkling 2 Mini and Nemotron 3.5 Super; no effort level stated (Upstage says final scores follow on Dec 8). JobBench."
+    }
+  ],
+  "predecessor": "solar-mini-4-5-preview"
+}
