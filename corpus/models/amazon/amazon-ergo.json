@@ -64,6 +64,14 @@
   ],
   "results": [
     {
+      "benchmarkSlug": "terminal-bench-science",
+      "score": 15.71,
+      "source": "independent",
+      "sourceUrl": "https://www.vals.ai/benchmarks/terminal-bench-science",
+      "evaluatedAt": "2026-12-03",
+      "notes": "Terminal-Bench-Science 0.1, Vals AI independent run (mini-swe-agent harness, single-run pass@1) on the board updated Dec 3, 2026; #19 on the board, below Amazon's self-reported 21.3. No fallback model is shown."
+    },
+    {
       "benchmarkSlug": "deepswe",
       "score": 74.2,
       "source": "self-reported",

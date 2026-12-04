@@ -109,11 +109,11 @@
     },
     {
       "benchmarkSlug": "terminal-bench-science",
-      "score": 62.86,
+      "score": 68.57,
       "source": "independent",
-      "sourceUrl": "https://www.vals.ai/models/google_gemini-4-neon",
-      "evaluatedAt": "2026-11-18",
-      "notes": "Terminal-Bench-Science, Vals AI independent run (xhigh reasoning effort; ±5.82); #2 of 48 on the Vals model page dated Nov 18. No fallback rate or fallback model is shown."
+      "sourceUrl": "https://www.vals.ai/benchmarks/terminal-bench-science",
+      "evaluatedAt": "2026-12-03",
+      "notes": "Terminal-Bench-Science, Vals AI independent run (xhigh reasoning effort; ±5.82); #2 of 48 on the Vals model page dated Nov 18. No fallback rate or fallback model is shown. Re-run on Vals' rebuilt board (updated Dec 3, 2026), where every model now runs in mini-swe-agent; was 62.86 on the earlier board."
     },
     {
       "benchmarkSlug": "arena",

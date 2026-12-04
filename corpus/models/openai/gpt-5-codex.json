@@ -3,7 +3,7 @@
   "org": "OpenAI",
   "family": "GPT-5",
   "releaseDate": "2025-09-15",
-  "status": "released",
+  "status": "deprecated",
   "openness": "closed",
   "license": "Proprietary (OpenAI API Terms)",
   "paramsB": null,
@@ -24,7 +24,7 @@
     "toolUse": true,
     "agentic": true
   },
-  "apiAvailable": true,
+  "apiAvailable": false,
   "price": {
     "input": 1.25,
     "output": 10,
@@ -33,7 +33,7 @@
   "links": {
     "docs": "developers.openai.com/api/docs/models/gpt-5-codex"
   },
-  "note": "GPT-5 optimized for agentic coding; can run autonomously for hours inside Codex.",
+  "note": "GPT-5 optimized for agentic coding; can run autonomously for hours inside Codex. Shut down on the API on Jul 23, 2026 (OpenAI deprecations page, developers.openai.com/api/docs/deprecations); the price is its last list price.",
   "quants": [],
   "vramQ4Gb": null,
   "vramFp16Gb": null,

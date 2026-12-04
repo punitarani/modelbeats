@@ -1,0 +1,48 @@
+{
+  "slug": "qwen4-35b-a3b",
+  "name": "Qwen4-35B-A3B",
+  "orgSlug": "alibaba",
+  "familySlug": "qwen4",
+  "releaseDate": "2026-12-04",
+  "status": "released",
+  "predecessor": null,
+  "openness": "open-weights",
+  "license": "Apache 2.0",
+  "paramsB": 35,
+  "activeParamsB": 3,
+  "archClass": "hybrid",
+  "archDisplay": "Hybrid-attention MoE on the Qwen4 architecture: 40 layers, 10x(3x(Gated DeltaNet -> MoE) -> 1x(Qwen Sparse Attention -> MoE)); 35B total / 3B active plus 20B n-gram embedding and 2B MTP; native text/image/video input",
+  "ctxK": 1000,
+  "modalities": [
+    "text",
+    "vision",
+    "video"
+  ],
+  "langCount": null,
+  "capabilities": {
+    "reasoning": true,
+    "coding": true,
+    "vision": true,
+    "functionCalling": true,
+    "toolUse": true,
+    "agentic": true
+  },
+  "apiAvailable": true,
+  "price": {
+    "input": 0.06,
+    "output": 0.36
+  },
+  "links": {
+    "hf": "Qwen/Qwen4-35B-A3B",
+    "docs": "https://huggingface.co/Qwen/Qwen4-35B-A3B"
+  },
+  "note": "First open-weights Qwen4 model, released on Hugging Face and ModelScope on Dec 4, 2026 under Apache 2.0 (an FP8 checkpoint ships alongside). Per the model card: 35B parameters with 3B activated, plus 20B n-gram embedding and 2B MTP parameters (Hugging Face's tensor count is about 57B for that reason); 1,048,576-token native context; causal LM with a vision encoder for image and video input; thinking on by default at reasoning_effort=high (xhigh, high, low, off). Price is Qwen Cloud's $0.06 input / $0.36 output per Mtok (implicit-cache read $0.003). Not filed: Terminal Bench 4.1 21.2, FrontierCode-AA 2.0 16.1, AA-Briefcase v1.1 1486 and AutomationBench-AA 57.9 (Artificial Analysis variants or the re-based v1.1 scale the corpus excludes), APEX Agents v1.1 59.0, Work360 42.9 (Qwen-internal) and VideoIndex 52.9 (no corpus column).",
+  "quants": [],
+  "vramQ4Gb": null,
+  "vramFp16Gb": null,
+  "tps4090": null,
+  "tpsNote": null,
+  "effortLabel": null,
+  "isDefaultConfig": true,
+  "isBestConfig": true
+}

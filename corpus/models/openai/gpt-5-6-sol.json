@@ -418,11 +418,11 @@
     },
     {
       "benchmarkSlug": "terminal-bench-science",
-      "score": 20.0,
+      "score": 24.29,
       "source": "independent",
       "sourceUrl": "https://www.vals.ai/benchmarks/terminal-bench-science",
-      "evaluatedAt": "2026-10-08",
-      "notes": "Terminal-Bench Science 0.1, Vals AI independent run (single-run pass@1, mostly mini-swe-agent harness; Vals notes its figures sit below vendor-harness numbers); #9 of 39 on the Vals board. Supersedes the self-reported 22.4 row as headline."
+      "evaluatedAt": "2026-12-03",
+      "notes": "Terminal-Bench Science 0.1, Vals AI independent run (single-run pass@1, mini-swe-agent harness; Vals notes its figures sit below vendor-harness numbers); #9 of 39 on the Vals board. Supersedes the self-reported 22.4 row as headline. Re-run on Vals' rebuilt board (updated Dec 3, 2026), where every model now runs in mini-swe-agent; was 20.00 on the earlier board."
     },
     {
       "benchmarkSlug": "harvey-legal-agent",

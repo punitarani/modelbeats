@@ -1,0 +1,47 @@
+{
+  "slug": "minimax-m4",
+  "name": "MiniMax M4",
+  "orgSlug": "minimax",
+  "familySlug": "minimax-m4",
+  "releaseDate": "2026-12-03",
+  "status": "released",
+  "predecessor": null,
+  "openness": "closed",
+  "license": "Proprietary",
+  "paramsB": 2740,
+  "activeParamsB": 66,
+  "archClass": "moe",
+  "archDisplay": "Sparse Mixture-of-Experts with MSA2 sparse attention and MFlashKV; 2.74T total / 66B active params; natively multimodal, 1M-token context",
+  "ctxK": 1000,
+  "modalities": [
+    "text",
+    "vision",
+    "video"
+  ],
+  "langCount": null,
+  "capabilities": {
+    "reasoning": true,
+    "coding": true,
+    "vision": true,
+    "functionCalling": true,
+    "toolUse": true,
+    "agentic": true
+  },
+  "apiAvailable": true,
+  "price": {
+    "input": 0.8,
+    "output": 3.1
+  },
+  "links": {
+    "docs": "https://www.minimax.io/blog/m4"
+  },
+  "note": "MiniMax's flagship M4, launched Dec 3, 2026 (launch post and technical report that day; the blog page is dated Dec 4, China time). Natively multimodal (text, image and video in, text out), 2.74T total / 66B active MoE, 1M-token context, five reasoning-effort levels (low to max). API only for now: MiniMax says it will open-source the weights after internal and third-party safety evaluations, 'within the next few weeks', so openness is closed until weights and a license ship. The public model has deliberately reduced cyber capability. Price is the $0.80 input / $3.10 output / $0.05 cached-read per Mtok list price (MiniMax pricing page and blog). Vals AI's independent Terminal-Bench-Science run (40.00, Dec 3 board) is filed alongside MiniMax's self-reported 42.9; the other filed rows come from Table 2 of the tech report. Not filed: Finance Agent v2 66.7 (the report says Vals.ai ran it, but it isn't confirmed on vals.ai yet), Terminal Bench 4.1 56.6, SWE-Marathon v1.2 44.0, OSWorld v2.1 80.0 and NL2Repo-Pro 44.3 (versions or benchmarks that differ from the corpus columns), FrontierCode-AA 2.0 33.0 (an Artificial Analysis variant), and Vals Index v2.2, Agent Arena, Posttrain Bench, ProgramBench and Code Arena WebDev (AutoEval, not human votes) figures, which have no corpus column.",
+  "quants": [],
+  "vramQ4Gb": null,
+  "vramFp16Gb": null,
+  "tps4090": null,
+  "tpsNote": null,
+  "effortLabel": null,
+  "isDefaultConfig": true,
+  "isBestConfig": true
+}

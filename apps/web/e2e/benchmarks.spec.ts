@@ -20,15 +20,15 @@ test.describe('benchmarks', () => {
     await expect(first).toContainText('Claude Opus 5')
     await expect(first).toContainText('97.0%')
     await expect(first.getByTestId('provenance-badge')).toHaveText('independent')
-    // real field: 144 of the 639 models carry a SWE-bench Verified score
-    await expect(page.getByTestId('leaderboard-row')).toHaveCount(144)
+    // real field: 143 of the 641 models carry a SWE-bench Verified score
+    await expect(page.getByTestId('leaderboard-row')).toHaveCount(143)
   })
 
   test('distribution histogram + open-only params scatter render', async ({ page }) => {
     await gotoHydrated(page, '/benchmarks/gpqa')
     await expect(page.getByTestId('histogram').locator('div')).toHaveCount(10)
     // open models with disclosed params carry the scatter (real GPQA field, expanded catalog)
-    await expect(page.getByTestId('params-point')).toHaveCount(202)
+    await expect(page.getByTestId('params-point')).toHaveCount(203)
   })
 
   test('params-scatter points carry tooltips and link to the model', async ({ page }) => {
