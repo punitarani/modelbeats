@@ -66,11 +66,11 @@
     },
     {
       "benchmarkSlug": "terminal-bench-science",
-      "score": 71.43,
+      "score": 81.43,
       "source": "independent",
       "sourceUrl": "https://www.vals.ai/benchmarks/terminal-bench-science",
-      "evaluatedAt": "2026-11-17",
-      "notes": "Terminal-Bench-Science 0.1, Vals AI independent run (mini-swe-agent harness, single-run pass@1; ±5.44) at max reasoning effort via OpenAI; #1 of 47 per the Vals model page. No fallbacks shown."
+      "evaluatedAt": "2026-12-03",
+      "notes": "Terminal-Bench-Science 0.1, Vals AI independent run (mini-swe-agent harness, single-run pass@1; ±5.44) at max reasoning effort via OpenAI; #1 of 47 per the Vals model page. No fallbacks shown. Re-run on Vals' rebuilt board (updated Dec 3, 2026), where every model now runs in mini-swe-agent; was 71.43 on the earlier board."
     },
     {
       "benchmarkSlug": "gpqa",

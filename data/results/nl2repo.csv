@@ -11,3 +11,4 @@ qwen3-7-plus,41.1,self-reported,https://huggingface.co/Qwen/Qwen3.8-27B,2026-08-
 qwen3-8-27b,42.3,self-reported,https://huggingface.co/Qwen/Qwen3.8-27B,2026-08-05,"NL2Repo-Bench, official Qwen3.8-27B model card; behind Claude Opus 4.6 Max (47.6)."
 qwen3-8-flash-next,48.1,self-reported,https://qwen.ai/blog?id=qwen3.8-flash-next,2026-08-26,"NL2Repo-Bench (Claude Code harness with repository-fetch commands disabled to prevent reward hacking), official model card."
 qwen3-8-omni-flash,48.9,self-reported,https://qwen.ai/blog?id=qwen3.8-omni-flash,2026-09-18,"Qwen3.8-Omni-Flash column, official Qwen launch blog. NL2Repo-Bench, Claude Code harness with repo-fetch commands disabled."
+qwen4-35b-a3b,51.7,self-reported,https://qianwen-res.oss-cn-beijing.aliyuncs.com/qwen4-35ba3b/score.png,2026-12-04,"Qwen4-35B-A3B bar of the official benchmark chart linked from the Hugging Face model card (Dec 4, 2026); effort not stated (the default is reasoning_effort=high). NL2Repo."
