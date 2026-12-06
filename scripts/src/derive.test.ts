@@ -191,11 +191,11 @@ describe('derived scores match the D21 contract (goldens)', () => {
       .filter((m) => m.rankOverall != null && m.rankOverall <= 5)
       .sort((a, b) => (a.rankOverall ?? 0) - (b.rankOverall ?? 0))
     expect(top5.map((m) => [m.slug, m.overallIndex])).toEqual([
-      ['gemini-4-neon', 3180.8],
-      ['gemini-4-carbon', 3180.2],
-      ['claude-fable-5-2', 3100.1],
-      ['gpt-6-cyber', 3062.1],
-      ['gemini-4-argon', 3040.7],
+      ['gemini-4-neon', 3183.9],
+      ['gemini-4-carbon', 3183.1],
+      ['claude-fable-5-2', 3103],
+      ['gpt-6-cyber', 3064.7],
+      ['gemini-4-argon', 3043.4],
     ])
   })
 
@@ -280,10 +280,10 @@ describe('derived scores match the D21 contract (goldens)', () => {
     const { models, movers } = await derived()
     expect(movers.map((m) => [m.slug, m.prevSlug, m.delta])).toEqual([
       ['sarvam-105b', 'sarvam-1-2b', 1620.5],
-      ['mistral-large-4', 'mistral-large-3', 1208.9],
+      ['mistral-large-4', 'mistral-large-3', 1208.2],
       ['smollm3-3b-think', 'smollm2-1-7b', 1002.8],
-      ['deepseek-v4-flash-0731', 'deepseek-v4-flash-non-think', 957.8],
-      ['hy3', 'hunyuan-a13b', 889],
+      ['deepseek-v4-flash-0731', 'deepseek-v4-flash-non-think', 956.9],
+      ['hy3', 'hunyuan-a13b', 889.1],
     ])
     // structural: every mover delta is the rounded rating gap between two RANKED models
     const bySlug = new Map(models.map((m) => [m.slug, m]))

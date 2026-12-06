@@ -146,6 +146,14 @@
       "sourceUrl": "https://arena.ai/leaderboard/chat/text/models/kimi-k3.1-pro-max-0s1y",
       "evaluatedAt": "2026-11-22",
       "notes": "Text Arena row 'Kimi K3.1 Pro (Max)', 1,483 ±8 with 7,378 votes (#27 of 427); ranking updated Nov 22 2026. Board dated Nov 22 2026 (427 models); the model page carries no Preliminary marker. No arena row in the corpus before (held on Nov 25 and 26 while the model page still showed the Nov 20 ranking)."
+    },
+    {
+      "benchmarkSlug": "terminal-bench-science",
+      "score": 34.29,
+      "source": "independent",
+      "sourceUrl": "https://www.vals.ai/benchmarks/terminal-bench-science",
+      "evaluatedAt": "2026-12-03",
+      "notes": "Terminal-Bench-Science, Vals AI independent run (mini-swe-agent harness; ±5.71); #13 of 50 on the Vals board (updated 2026-12-03). Vals' Kimi K3.1 Pro page lists the same 34.29% with Moonshot AI as default provider at max reasoning effort and no fallback model. Moonshot's own figure is 38.1% (Claude Code harness)."
     }
   ]
 }

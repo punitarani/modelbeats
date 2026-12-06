@@ -1,5 +1,5 @@
 {
-  "computedFor": "2026-12-05",
+  "computedFor": "2026-12-06",
   "models": [
     {
       "slug": "abab6-5",
@@ -115,7 +115,7 @@
     },
     {
       "slug": "aliceai-foundation-80b-a3b-base",
-      "overallIndex": 1045.6,
+      "overallIndex": 1045.5,
       "rankOverall": 246,
       "ranked": true,
       "arenaElo": null,
@@ -147,7 +147,7 @@
     },
     {
       "slug": "amazon-ergo",
-      "overallIndex": 2769.1,
+      "overallIndex": 2774.2,
       "rankOverall": 18,
       "ranked": true,
       "arenaElo": null,
@@ -163,7 +163,7 @@
     },
     {
       "slug": "amazon-nova-lite",
-      "overallIndex": 840.9,
+      "overallIndex": 840.8,
       "rankOverall": 283,
       "ranked": true,
       "arenaElo": null,
@@ -195,7 +195,7 @@
     },
     {
       "slug": "amazon-nova-premier",
-      "overallIndex": 1055.1,
+      "overallIndex": 1055,
       "rankOverall": 242,
       "ranked": true,
       "arenaElo": null,
@@ -211,7 +211,7 @@
     },
     {
       "slug": "amazon-nova-pro",
-      "overallIndex": 1022.4,
+      "overallIndex": 1022.3,
       "rankOverall": 250,
       "ranked": true,
       "arenaElo": null,
@@ -691,7 +691,7 @@
     },
     {
       "slug": "claude-3-7-sonnet",
-      "overallIndex": 1283.3,
+      "overallIndex": 1283.2,
       "rankOverall": 197,
       "ranked": true,
       "arenaElo": null,
@@ -755,7 +755,7 @@
     },
     {
       "slug": "claude-fable-5",
-      "overallIndex": 2718.1,
+      "overallIndex": 2719.7,
       "rankOverall": 23,
       "ranked": true,
       "arenaElo": 1504,
@@ -771,8 +771,8 @@
     },
     {
       "slug": "claude-fable-5-1",
-      "overallIndex": 2808.5,
-      "rankOverall": 16,
+      "overallIndex": 2811,
+      "rankOverall": 15,
       "ranked": true,
       "arenaElo": 1501,
       "categoryIdx": {
@@ -787,7 +787,7 @@
     },
     {
       "slug": "claude-fable-5-2",
-      "overallIndex": 3100.1,
+      "overallIndex": 3103,
       "rankOverall": 3,
       "ranked": true,
       "arenaElo": 1502,
@@ -819,7 +819,7 @@
     },
     {
       "slug": "claude-haiku-5-5",
-      "overallIndex": 2353.5,
+      "overallIndex": 2355.2,
       "rankOverall": 64,
       "ranked": true,
       "arenaElo": 1421,
@@ -851,7 +851,7 @@
     },
     {
       "slug": "claude-mythos-5-1",
-      "overallIndex": 3101.9,
+      "overallIndex": 3106.5,
       "rankOverall": null,
       "ranked": false,
       "arenaElo": null,
@@ -867,7 +867,7 @@
     },
     {
       "slug": "claude-mythos-5-2",
-      "overallIndex": 3381.8,
+      "overallIndex": 3385.9,
       "rankOverall": null,
       "ranked": false,
       "arenaElo": null,
@@ -979,7 +979,7 @@
     },
     {
       "slug": "claude-opus-4-7",
-      "overallIndex": 2518.6,
+      "overallIndex": 2518.9,
       "rankOverall": 42,
       "ranked": true,
       "arenaElo": 1501,
@@ -995,7 +995,7 @@
     },
     {
       "slug": "claude-opus-4-8",
-      "overallIndex": 2521.1,
+      "overallIndex": 2520.4,
       "rankOverall": 41,
       "ranked": true,
       "arenaElo": 1481,
@@ -1011,7 +1011,7 @@
     },
     {
       "slug": "claude-opus-5",
-      "overallIndex": 2763.1,
+      "overallIndex": 2765.5,
       "rankOverall": 20,
       "ranked": true,
       "arenaElo": 1490,
@@ -1027,7 +1027,7 @@
     },
     {
       "slug": "claude-opus-5-5",
-      "overallIndex": 2966,
+      "overallIndex": 2968.6,
       "rankOverall": 7,
       "ranked": true,
       "arenaElo": 1508,
@@ -1075,7 +1075,7 @@
     },
     {
       "slug": "claude-sonnet-4-6",
-      "overallIndex": 2242.4,
+      "overallIndex": 2242.5,
       "rankOverall": 77,
       "ranked": true,
       "arenaElo": 1472,
@@ -1091,7 +1091,7 @@
     },
     {
       "slug": "claude-sonnet-5",
-      "overallIndex": 2251.3,
+      "overallIndex": 2251,
       "rankOverall": 76,
       "ranked": true,
       "arenaElo": 1461,
@@ -1107,7 +1107,7 @@
     },
     {
       "slug": "claude-sonnet-5-5",
-      "overallIndex": 2755.6,
+      "overallIndex": 2758.5,
       "rankOverall": 21,
       "ranked": true,
       "arenaElo": 1475,
@@ -1155,7 +1155,7 @@
     },
     {
       "slug": "code-llama-34b-python",
-      "overallIndex": -103.2,
+      "overallIndex": -103.3,
       "rankOverall": 456,
       "ranked": true,
       "arenaElo": null,
@@ -1299,7 +1299,7 @@
     },
     {
       "slug": "codestral-22b",
-      "overallIndex": 275.6,
+      "overallIndex": 275.5,
       "rankOverall": 389,
       "ranked": true,
       "arenaElo": null,
@@ -1715,7 +1715,7 @@
     },
     {
       "slug": "deepseek-v3-1-thinking",
-      "overallIndex": 1724.3,
+      "overallIndex": 1724.2,
       "rankOverall": 131,
       "ranked": true,
       "arenaElo": null,
@@ -1763,7 +1763,7 @@
     },
     {
       "slug": "deepseek-v4-1-flash",
-      "overallIndex": 2527.2,
+      "overallIndex": 2526.3,
       "rankOverall": 40,
       "ranked": true,
       "arenaElo": 1475,
@@ -1779,7 +1779,7 @@
     },
     {
       "slug": "deepseek-v4-1-flash-1017",
-      "overallIndex": 2653,
+      "overallIndex": 2651.2,
       "rankOverall": 31,
       "ranked": true,
       "arenaElo": null,
@@ -1795,7 +1795,7 @@
     },
     {
       "slug": "deepseek-v4-flash-0731",
-      "overallIndex": 2419.3,
+      "overallIndex": 2418.4,
       "rankOverall": 56,
       "ranked": true,
       "arenaElo": null,
@@ -2003,7 +2003,7 @@
     },
     {
       "slug": "doubao-1-5-pro",
-      "overallIndex": 1285.1,
+      "overallIndex": 1285,
       "rankOverall": 196,
       "ranked": true,
       "arenaElo": null,
@@ -2147,7 +2147,7 @@
     },
     {
       "slug": "ernie-5-5-flash-preview",
-      "overallIndex": 2763.7,
+      "overallIndex": 2766.5,
       "rankOverall": 19,
       "ranked": true,
       "arenaElo": null,
@@ -2323,8 +2323,8 @@
     },
     {
       "slug": "falcon3-10b",
-      "overallIndex": 277.4,
-      "rankOverall": 387,
+      "overallIndex": 277.3,
+      "rankOverall": 388,
       "ranked": true,
       "arenaElo": null,
       "categoryIdx": {
@@ -2627,7 +2627,7 @@
     },
     {
       "slug": "gemini-3-1-pro",
-      "overallIndex": 2422,
+      "overallIndex": 2422.1,
       "rankOverall": 55,
       "ranked": true,
       "arenaElo": 1487,
@@ -2643,7 +2643,7 @@
     },
     {
       "slug": "gemini-3-5-flash",
-      "overallIndex": 2362.6,
+      "overallIndex": 2362.3,
       "rankOverall": 62,
       "ranked": true,
       "arenaElo": 1478,
@@ -2659,7 +2659,7 @@
     },
     {
       "slug": "gemini-3-5-flash-cyber",
-      "overallIndex": 2553,
+      "overallIndex": 2552.6,
       "rankOverall": null,
       "ranked": false,
       "arenaElo": null,
@@ -2691,7 +2691,7 @@
     },
     {
       "slug": "gemini-3-6-flash",
-      "overallIndex": 2430.4,
+      "overallIndex": 2430,
       "rankOverall": 52,
       "ranked": true,
       "arenaElo": 1482,
@@ -2707,7 +2707,7 @@
     },
     {
       "slug": "gemini-3-7-flash",
-      "overallIndex": 2544,
+      "overallIndex": 2543.2,
       "rankOverall": 38,
       "ranked": true,
       "arenaElo": 1486,
@@ -2723,7 +2723,7 @@
     },
     {
       "slug": "gemini-3-8-flash",
-      "overallIndex": 2710.3,
+      "overallIndex": 2708.7,
       "rankOverall": 24,
       "ranked": true,
       "arenaElo": 1497,
@@ -2787,7 +2787,7 @@
     },
     {
       "slug": "gemini-4-argon",
-      "overallIndex": 3040.7,
+      "overallIndex": 3043.4,
       "rankOverall": 5,
       "ranked": true,
       "arenaElo": 1520,
@@ -2819,7 +2819,7 @@
     },
     {
       "slug": "gemini-4-carbon",
-      "overallIndex": 3180.2,
+      "overallIndex": 3183.1,
       "rankOverall": 2,
       "ranked": true,
       "arenaElo": 1527,
@@ -2851,7 +2851,7 @@
     },
     {
       "slug": "gemini-4-hydrogen",
-      "overallIndex": 2940.2,
+      "overallIndex": 2943.5,
       "rankOverall": 9,
       "ranked": true,
       "arenaElo": 1490,
@@ -2867,7 +2867,7 @@
     },
     {
       "slug": "gemini-4-neon",
-      "overallIndex": 3180.8,
+      "overallIndex": 3183.9,
       "rankOverall": 1,
       "ranked": true,
       "arenaElo": 1512,
@@ -3299,7 +3299,7 @@
     },
     {
       "slug": "glm-5-2-max",
-      "overallIndex": 2280.6,
+      "overallIndex": 2280.7,
       "rankOverall": 71,
       "ranked": true,
       "arenaElo": 1475,
@@ -3315,7 +3315,7 @@
     },
     {
       "slug": "glm-5-3",
-      "overallIndex": 2612.9,
+      "overallIndex": 2613.1,
       "rankOverall": 34,
       "ranked": true,
       "arenaElo": 1478,
@@ -3331,7 +3331,7 @@
     },
     {
       "slug": "glm-5-3-flash",
-      "overallIndex": 2579.3,
+      "overallIndex": 2579.4,
       "rankOverall": 36,
       "ranked": true,
       "arenaElo": 1475,
@@ -3603,7 +3603,7 @@
     },
     {
       "slug": "gpt-5-2",
-      "overallIndex": 2294.1,
+      "overallIndex": 2294.2,
       "rankOverall": 68,
       "ranked": true,
       "arenaElo": null,
@@ -3619,7 +3619,7 @@
     },
     {
       "slug": "gpt-5-4",
-      "overallIndex": 2295.6,
+      "overallIndex": 2295.7,
       "rankOverall": 67,
       "ranked": true,
       "arenaElo": 1465,
@@ -3667,7 +3667,7 @@
     },
     {
       "slug": "gpt-5-4-pro",
-      "overallIndex": 2573.4,
+      "overallIndex": 2573.6,
       "rankOverall": 37,
       "ranked": true,
       "arenaElo": null,
@@ -3683,7 +3683,7 @@
     },
     {
       "slug": "gpt-5-5",
-      "overallIndex": 2448.7,
+      "overallIndex": 2448.8,
       "rankOverall": 51,
       "ranked": true,
       "arenaElo": null,
@@ -3699,8 +3699,8 @@
     },
     {
       "slug": "gpt-5-5-high",
-      "overallIndex": 2429.2,
-      "rankOverall": 54,
+      "overallIndex": 2429.4,
+      "rankOverall": 53,
       "ranked": true,
       "arenaElo": 1482,
       "categoryIdx": {
@@ -3715,7 +3715,7 @@
     },
     {
       "slug": "gpt-5-5-xhigh",
-      "overallIndex": 2480.6,
+      "overallIndex": 2480.8,
       "rankOverall": 46,
       "ranked": true,
       "arenaElo": null,
@@ -3747,7 +3747,7 @@
     },
     {
       "slug": "gpt-5-6-luna",
-      "overallIndex": 2375.1,
+      "overallIndex": 2374.7,
       "rankOverall": 59,
       "ranked": true,
       "arenaElo": 1452,
@@ -3763,7 +3763,7 @@
     },
     {
       "slug": "gpt-5-6-sol",
-      "overallIndex": 2660.7,
+      "overallIndex": 2662,
       "rankOverall": 28,
       "ranked": true,
       "arenaElo": 1485,
@@ -3779,7 +3779,7 @@
     },
     {
       "slug": "gpt-5-6-terra",
-      "overallIndex": 2488.4,
+      "overallIndex": 2487.9,
       "rankOverall": 45,
       "ranked": true,
       "arenaElo": 1466,
@@ -3859,7 +3859,7 @@
     },
     {
       "slug": "gpt-6-1-sol",
-      "overallIndex": 2812.6,
+      "overallIndex": 2815.1,
       "rankOverall": 14,
       "ranked": true,
       "arenaElo": 1484,
@@ -3875,7 +3875,7 @@
     },
     {
       "slug": "gpt-6-1-terra",
-      "overallIndex": 2704.5,
+      "overallIndex": 2707.3,
       "rankOverall": 25,
       "ranked": true,
       "arenaElo": 1474,
@@ -3891,7 +3891,7 @@
     },
     {
       "slug": "gpt-6-2-astra",
-      "overallIndex": 2922.2,
+      "overallIndex": 2925.4,
       "rankOverall": 11,
       "ranked": true,
       "arenaElo": 1468,
@@ -3907,7 +3907,7 @@
     },
     {
       "slug": "gpt-6-2-sol",
-      "overallIndex": 2789,
+      "overallIndex": 2792.3,
       "rankOverall": 17,
       "ranked": true,
       "arenaElo": 1464,
@@ -3923,8 +3923,8 @@
     },
     {
       "slug": "gpt-6-astra",
-      "overallIndex": 2808.8,
-      "rankOverall": 15,
+      "overallIndex": 2810.8,
+      "rankOverall": 16,
       "ranked": true,
       "arenaElo": 1475,
       "categoryIdx": {
@@ -3939,7 +3939,7 @@
     },
     {
       "slug": "gpt-6-cyber",
-      "overallIndex": 3062.1,
+      "overallIndex": 3064.7,
       "rankOverall": 4,
       "ranked": true,
       "arenaElo": null,
@@ -3955,7 +3955,7 @@
     },
     {
       "slug": "gpt-6-luna",
-      "overallIndex": 2231.6,
+      "overallIndex": 2231.1,
       "rankOverall": 78,
       "ranked": true,
       "arenaElo": 1443,
@@ -3971,7 +3971,7 @@
     },
     {
       "slug": "gpt-6-sol",
-      "overallIndex": 2531.8,
+      "overallIndex": 2533.9,
       "rankOverall": 39,
       "ranked": true,
       "arenaElo": 1458,
@@ -4099,7 +4099,7 @@
     },
     {
       "slug": "gpt-oss-20b-low",
-      "overallIndex": 905.2,
+      "overallIndex": 905.1,
       "rankOverall": 267,
       "ranked": true,
       "arenaElo": null,
@@ -4243,7 +4243,7 @@
     },
     {
       "slug": "granite-4-1-3b-llmon-preview",
-      "overallIndex": 548.6,
+      "overallIndex": 548.5,
       "rankOverall": 333,
       "ranked": true,
       "arenaElo": null,
@@ -4451,7 +4451,7 @@
     },
     {
       "slug": "grok-4-20",
-      "overallIndex": 2518,
+      "overallIndex": 2518.6,
       "rankOverall": null,
       "ranked": false,
       "arenaElo": 1474,
@@ -4515,7 +4515,7 @@
     },
     {
       "slug": "grok-4-5",
-      "overallIndex": 2283.3,
+      "overallIndex": 2283.1,
       "rankOverall": 70,
       "ranked": true,
       "arenaElo": 1464,
@@ -4531,7 +4531,7 @@
     },
     {
       "slug": "grok-4-6",
-      "overallIndex": 2476.7,
+      "overallIndex": 2475.9,
       "rankOverall": 47,
       "ranked": true,
       "arenaElo": 1454,
@@ -4547,8 +4547,8 @@
     },
     {
       "slug": "grok-4-7",
-      "overallIndex": 2430,
-      "rankOverall": 53,
+      "overallIndex": 2429,
+      "rankOverall": 54,
       "ranked": true,
       "arenaElo": 1443,
       "categoryIdx": {
@@ -4755,7 +4755,7 @@
     },
     {
       "slug": "hy3",
-      "overallIndex": 2262.4,
+      "overallIndex": 2262.5,
       "rankOverall": 74,
       "ranked": true,
       "arenaElo": 1454,
@@ -4771,7 +4771,7 @@
     },
     {
       "slug": "hy4",
-      "overallIndex": 2716.2,
+      "overallIndex": 2723.9,
       "rankOverall": null,
       "ranked": false,
       "arenaElo": null,
@@ -4787,7 +4787,7 @@
     },
     {
       "slug": "hy4-flash",
-      "overallIndex": 2342.3,
+      "overallIndex": 2338.9,
       "rankOverall": null,
       "ranked": false,
       "arenaElo": null,
@@ -4963,7 +4963,7 @@
     },
     {
       "slug": "inkling",
-      "overallIndex": 2060.6,
+      "overallIndex": 2060.5,
       "rankOverall": 93,
       "ranked": true,
       "arenaElo": 1443,
@@ -4979,7 +4979,7 @@
     },
     {
       "slug": "inkling-2-mini",
-      "overallIndex": 2035.4,
+      "overallIndex": 2035.3,
       "rankOverall": 102,
       "ranked": true,
       "arenaElo": 1367,
@@ -4995,7 +4995,7 @@
     },
     {
       "slug": "inkling-2-small",
-      "overallIndex": 2454.7,
+      "overallIndex": 2454.2,
       "rankOverall": 50,
       "ranked": true,
       "arenaElo": 1412,
@@ -5011,7 +5011,7 @@
     },
     {
       "slug": "inkling-small",
-      "overallIndex": 2109.5,
+      "overallIndex": 2109.4,
       "rankOverall": 88,
       "ranked": true,
       "arenaElo": 1405,
@@ -5283,8 +5283,8 @@
     },
     {
       "slug": "kimi-k3",
-      "overallIndex": 2613.1,
-      "rankOverall": 33,
+      "overallIndex": 2612,
+      "rankOverall": 35,
       "ranked": true,
       "arenaElo": 1488,
       "categoryIdx": {
@@ -5299,7 +5299,7 @@
     },
     {
       "slug": "kimi-k3-1-pro",
-      "overallIndex": 2943.3,
+      "overallIndex": 2946,
       "rankOverall": 8,
       "ranked": true,
       "arenaElo": 1483,
@@ -5310,7 +5310,7 @@
         "coding": 87.5,
         "math": null,
         "vision": 93.7,
-        "agents": 81.3
+        "agents": 80.2
       }
     },
     {
@@ -5379,7 +5379,7 @@
     },
     {
       "slug": "laguna-s-2-1",
-      "overallIndex": 2315.7,
+      "overallIndex": 2315.9,
       "rankOverall": null,
       "ranked": false,
       "arenaElo": null,
@@ -5443,7 +5443,7 @@
     },
     {
       "slug": "lg-exaone-3-5-32b-instruct",
-      "overallIndex": 737.4,
+      "overallIndex": 737.3,
       "rankOverall": 299,
       "ranked": true,
       "arenaElo": null,
@@ -5507,7 +5507,7 @@
     },
     {
       "slug": "ling-3-0-flash",
-      "overallIndex": 1841.2,
+      "overallIndex": 1841.1,
       "rankOverall": null,
       "ranked": false,
       "arenaElo": null,
@@ -6083,7 +6083,7 @@
     },
     {
       "slug": "mai-code-2",
-      "overallIndex": 2659.8,
+      "overallIndex": 2660.2,
       "rankOverall": 29,
       "ranked": true,
       "arenaElo": null,
@@ -6099,7 +6099,7 @@
     },
     {
       "slug": "mai-code-2-flash",
-      "overallIndex": 2326,
+      "overallIndex": 2326.1,
       "rankOverall": 65,
       "ranked": true,
       "arenaElo": null,
@@ -6163,7 +6163,7 @@
     },
     {
       "slug": "mimo-v2-6-flash",
-      "overallIndex": 2511.5,
+      "overallIndex": 2510.7,
       "rankOverall": 43,
       "ranked": true,
       "arenaElo": 1451,
@@ -6179,7 +6179,7 @@
     },
     {
       "slug": "mimo-v2-6-pro",
-      "overallIndex": 2678.3,
+      "overallIndex": 2676.6,
       "rankOverall": 27,
       "ranked": true,
       "arenaElo": 1479,
@@ -6274,6 +6274,22 @@
       }
     },
     {
+      "slug": "minicpm5-15b-a2-5b",
+      "overallIndex": 1000,
+      "rankOverall": null,
+      "ranked": false,
+      "arenaElo": null,
+      "categoryIdx": {
+        "human-preference": null,
+        "knowledge": null,
+        "reasoning": null,
+        "coding": null,
+        "math": null,
+        "vision": null,
+        "agents": null
+      }
+    },
+    {
       "slug": "minimax-m1",
       "overallIndex": 1405.5,
       "rankOverall": 174,
@@ -6323,7 +6339,7 @@
     },
     {
       "slug": "minimax-m3",
-      "overallIndex": 2214.1,
+      "overallIndex": 2214,
       "rankOverall": 80,
       "ranked": true,
       "arenaElo": 1440,
@@ -6339,7 +6355,7 @@
     },
     {
       "slug": "minimax-m3-1-flash",
-      "overallIndex": 2644,
+      "overallIndex": 2641.1,
       "rankOverall": 32,
       "ranked": true,
       "arenaElo": null,
@@ -6355,7 +6371,7 @@
     },
     {
       "slug": "minimax-m4",
-      "overallIndex": 2841.7,
+      "overallIndex": 2847.7,
       "rankOverall": 12,
       "ranked": true,
       "arenaElo": null,
@@ -6435,7 +6451,7 @@
     },
     {
       "slug": "mistral-7b",
-      "overallIndex": -22.4,
+      "overallIndex": -22.5,
       "rankOverall": 440,
       "ranked": true,
       "arenaElo": null,
@@ -6515,7 +6531,7 @@
     },
     {
       "slug": "mistral-large-4",
-      "overallIndex": 2359.1,
+      "overallIndex": 2358.4,
       "rankOverall": 63,
       "ranked": true,
       "arenaElo": 1431,
@@ -6563,7 +6579,7 @@
     },
     {
       "slug": "mistral-nemo-12b",
-      "overallIndex": 239.1,
+      "overallIndex": 239,
       "rankOverall": 396,
       "ranked": true,
       "arenaElo": null,
@@ -6675,7 +6691,7 @@
     },
     {
       "slug": "molmo-72b",
-      "overallIndex": 895.8,
+      "overallIndex": 895.7,
       "rankOverall": null,
       "ranked": false,
       "arenaElo": null,
@@ -6771,7 +6787,7 @@
     },
     {
       "slug": "muse-ember",
-      "overallIndex": 2716.2,
+      "overallIndex": 2723.9,
       "rankOverall": null,
       "ranked": false,
       "arenaElo": null,
@@ -6819,7 +6835,7 @@
     },
     {
       "slug": "muse-spark-1-2",
-      "overallIndex": 2654.7,
+      "overallIndex": 2652.9,
       "rankOverall": 30,
       "ranked": true,
       "arenaElo": 1492,
@@ -6835,7 +6851,7 @@
     },
     {
       "slug": "muse-spark-1-3",
-      "overallIndex": 2736.1,
+      "overallIndex": 2733.7,
       "rankOverall": 22,
       "ranked": true,
       "arenaElo": 1494,
@@ -6851,7 +6867,7 @@
     },
     {
       "slug": "muse-spark-open",
-      "overallIndex": 2470.8,
+      "overallIndex": 2469.7,
       "rankOverall": 48,
       "ranked": true,
       "arenaElo": null,
@@ -6867,7 +6883,7 @@
     },
     {
       "slug": "muse-wonder",
-      "overallIndex": 2924.8,
+      "overallIndex": 2927.7,
       "rankOverall": 10,
       "ranked": true,
       "arenaElo": 1513,
@@ -6883,7 +6899,7 @@
     },
     {
       "slug": "muse-wonder-full",
-      "overallIndex": 2987.3,
+      "overallIndex": 2989.8,
       "rankOverall": 6,
       "ranked": true,
       "arenaElo": null,
@@ -6931,7 +6947,7 @@
     },
     {
       "slug": "nemotron-3-5-bolt-74b-a9b",
-      "overallIndex": 1868,
+      "overallIndex": 1867.9,
       "rankOverall": 118,
       "ranked": true,
       "arenaElo": null,
@@ -7491,7 +7507,7 @@
     },
     {
       "slug": "openai-o4-mini",
-      "overallIndex": 1697.9,
+      "overallIndex": 1697.8,
       "rankOverall": 133,
       "ranked": true,
       "arenaElo": null,
@@ -7619,7 +7635,7 @@
     },
     {
       "slug": "opt-iml-30b",
-      "overallIndex": -410.8,
+      "overallIndex": -410.9,
       "rankOverall": null,
       "ranked": false,
       "arenaElo": null,
@@ -7763,7 +7779,7 @@
     },
     {
       "slug": "phi-1-1-3b",
-      "overallIndex": 189.5,
+      "overallIndex": 189.4,
       "rankOverall": null,
       "ranked": false,
       "arenaElo": null,
@@ -7875,7 +7891,7 @@
     },
     {
       "slug": "phi-3-mini-3-8b",
-      "overallIndex": 302.2,
+      "overallIndex": 302.1,
       "rankOverall": 380,
       "ranked": true,
       "arenaElo": null,
@@ -8387,7 +8403,7 @@
     },
     {
       "slug": "qwen2-5-max",
-      "overallIndex": 1071.2,
+      "overallIndex": 1071.1,
       "rankOverall": 238,
       "ranked": true,
       "arenaElo": 1374,
@@ -8467,7 +8483,7 @@
     },
     {
       "slug": "qwen2-math-72b",
-      "overallIndex": 1004.6,
+      "overallIndex": 1004.5,
       "rankOverall": 251,
       "ranked": true,
       "arenaElo": null,
@@ -8739,7 +8755,7 @@
     },
     {
       "slug": "qwen3-6-27b",
-      "overallIndex": 1836.3,
+      "overallIndex": 1836.2,
       "rankOverall": 121,
       "ranked": true,
       "arenaElo": null,
@@ -8835,7 +8851,7 @@
     },
     {
       "slug": "qwen3-8-27b",
-      "overallIndex": 2269.6,
+      "overallIndex": 2269.5,
       "rankOverall": 73,
       "ranked": true,
       "arenaElo": 1438,
@@ -8851,7 +8867,7 @@
     },
     {
       "slug": "qwen3-8-flash-next",
-      "overallIndex": 2403.8,
+      "overallIndex": 2404,
       "rankOverall": 58,
       "ranked": true,
       "arenaElo": null,
@@ -8867,8 +8883,8 @@
     },
     {
       "slug": "qwen3-8-max",
-      "overallIndex": 2604.4,
-      "rankOverall": 35,
+      "overallIndex": 2629.5,
+      "rankOverall": 33,
       "ranked": true,
       "arenaElo": 1483,
       "categoryIdx": {
@@ -8878,12 +8894,12 @@
         "coding": 88.4,
         "math": null,
         "vision": 88.9,
-        "agents": 57
+        "agents": 45
       }
     },
     {
       "slug": "qwen3-8-max-0902",
-      "overallIndex": 2691.4,
+      "overallIndex": 2696.7,
       "rankOverall": 26,
       "ranked": true,
       "arenaElo": null,
@@ -8899,7 +8915,7 @@
     },
     {
       "slug": "qwen3-8-omni-flash",
-      "overallIndex": 2373.2,
+      "overallIndex": 2373.3,
       "rankOverall": 60,
       "ranked": true,
       "arenaElo": null,
@@ -8963,7 +8979,7 @@
     },
     {
       "slug": "qwen3-max",
-      "overallIndex": 1501.5,
+      "overallIndex": 1501.4,
       "rankOverall": 158,
       "ranked": true,
       "arenaElo": 1432,
@@ -8979,7 +8995,7 @@
     },
     {
       "slug": "qwen4-35b-a3b",
-      "overallIndex": 2043.7,
+      "overallIndex": 2043.6,
       "rankOverall": 99,
       "ranked": true,
       "arenaElo": null,
@@ -8995,7 +9011,7 @@
     },
     {
       "slug": "qwen4-max",
-      "overallIndex": 2832.9,
+      "overallIndex": 2839.2,
       "rankOverall": null,
       "ranked": false,
       "arenaElo": null,
@@ -9299,7 +9315,7 @@
     },
     {
       "slug": "seed-2-1-pro",
-      "overallIndex": 2418.1,
+      "overallIndex": 2418.2,
       "rankOverall": 57,
       "ranked": true,
       "arenaElo": null,
@@ -9491,7 +9507,7 @@
     },
     {
       "slug": "solar-mini-4-5",
-      "overallIndex": 2496.7,
+      "overallIndex": 2497,
       "rankOverall": 44,
       "ranked": true,
       "arenaElo": null,
@@ -9539,7 +9555,7 @@
     },
     {
       "slug": "soofi-s",
-      "overallIndex": 575.7,
+      "overallIndex": 575.6,
       "rankOverall": null,
       "ranked": false,
       "arenaElo": null,
@@ -9588,7 +9604,7 @@
     {
       "slug": "stable-beluga-2-freewilly-2-70b",
       "overallIndex": 277.4,
-      "rankOverall": 388,
+      "rankOverall": 387,
       "ranked": true,
       "arenaElo": null,
       "categoryIdx": {
@@ -9827,7 +9843,7 @@
     },
     {
       "slug": "step-5",
-      "overallIndex": 2814,
+      "overallIndex": 2818.3,
       "rankOverall": 13,
       "ranked": true,
       "arenaElo": null,
@@ -9843,7 +9859,7 @@
     },
     {
       "slug": "step-5-preview",
-      "overallIndex": 2457.5,
+      "overallIndex": 2456.4,
       "rankOverall": 49,
       "ranked": true,
       "arenaElo": 1446,
@@ -10271,7 +10287,7 @@
       "name": "Mistral Large 4",
       "prevSlug": "mistral-large-3",
       "prevName": "Mistral Large 3",
-      "delta": 1208.9
+      "delta": 1208.2
     },
     {
       "slug": "smollm3-3b-think",
@@ -10285,14 +10301,14 @@
       "name": "DeepSeek-V4-Flash-0731",
       "prevSlug": "deepseek-v4-flash-non-think",
       "prevName": "DeepSeek-V4-Flash (Non-Think)",
-      "delta": 957.8
+      "delta": 956.9
     },
     {
       "slug": "hy3",
       "name": "Hy3",
       "prevSlug": "hunyuan-a13b",
       "prevName": "Hunyuan-A13B",
-      "delta": 889
+      "delta": 889.1
     }
   ]
 }
