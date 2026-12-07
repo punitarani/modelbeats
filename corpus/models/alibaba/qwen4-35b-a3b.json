@@ -98,6 +98,14 @@
       "sourceUrl": "https://qianwen-res.oss-cn-beijing.aliyuncs.com/qwen4-35ba3b/score.png",
       "evaluatedAt": "2026-12-04",
       "notes": "Qwen4-35B-A3B bar of the official benchmark chart linked from the Hugging Face model card (Dec 4, 2026); effort not stated (the default is reasoning_effort=high). ChartoGraphy, measured with min_pixels 4096x32x32."
+    },
+    {
+      "benchmarkSlug": "mmmu-pro",
+      "score": 76,
+      "source": "independent",
+      "sourceUrl": "https://artificialanalysis.ai/models/qwen4-35b-a3b",
+      "evaluatedAt": "2026-12-04",
+      "notes": "MMMU-Pro, Artificial Analysis independent run of Qwen4 35B A3B (xhigh reasoning), as listed on AA's model page ('MMMU-Pro (76%)'); AA shows integers. Same convention as the other AA MMMU-Pro rows (e.g. Step 3.7 Flash, ERNIE 5.0 Preview)."
     }
   ],
   "predecessor": null

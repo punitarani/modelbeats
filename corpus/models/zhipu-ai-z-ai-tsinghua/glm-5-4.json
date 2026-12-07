@@ -54,5 +54,14 @@
     "price": "https://docs.z.ai/guides/overview/pricing",
     "apiAvailable": "https://x.com/Zai_org/status/2127978422441767192"
   },
-  "results": []
+  "results": [
+    {
+      "benchmarkSlug": "mmmu-pro",
+      "score": 79,
+      "source": "independent",
+      "sourceUrl": "https://artificialanalysis.ai/models/glm-5-4",
+      "evaluatedAt": "2026-12-02",
+      "notes": "MMMU-Pro, Artificial Analysis independent run of GLM-5.4 (Max reasoning), as listed on AA's model page ('MMMU-Pro (79%)'); AA shows integers. Same convention as the other AA MMMU-Pro rows (e.g. Step 3.7 Flash, ERNIE 5.0 Preview)."
+    }
+  ]
 }
