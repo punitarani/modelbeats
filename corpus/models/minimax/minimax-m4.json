@@ -89,6 +89,14 @@
       "sourceUrl": "https://github.com/MiniMax-AI/MiniMax-M4/raw/main/docs/MiniMax_M4_Technical_Report.pdf",
       "evaluatedAt": "2026-12-03",
       "notes": "MiniMax-M4 column of Table 2 in MiniMax's M4 technical report (Dec 3, 2026), Max reasoning effort, temperature 1.0, top-p 0.95. Terminal Bench Science (version not stated; the report cites the terminal-bench-science.ai leaderboard and says configurations vary by model)."
+    },
+    {
+      "benchmarkSlug": "mmmu-pro",
+      "score": 81,
+      "source": "independent",
+      "sourceUrl": "https://artificialanalysis.ai/models/minimax-m4",
+      "evaluatedAt": "2026-12-03",
+      "notes": "MMMU-Pro, Artificial Analysis independent run of MiniMax-M4 (Max), as listed on AA's model page ('MMMU-Pro (81%)'); AA shows integers. Same convention as the other AA MMMU-Pro rows (e.g. GLM-5.4, Step 3.7 Flash)."
     }
   ],
   "predecessor": null

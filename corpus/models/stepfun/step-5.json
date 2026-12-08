@@ -81,6 +81,14 @@
       "sourceUrl": "https://www.stepfun.com/step-5",
       "evaluatedAt": "2026-12-01",
       "notes": "DeepSWE, mini-swe-agent harness under the official DeepSWE settings, StepFun launch page. StepFun re-scores Preview at 62.0 under the same harness; Preview's filed 67.7 used swe-agent, so the two corpus rows are not like for like. Version not printed; effort level not stated."
+    },
+    {
+      "benchmarkSlug": "mmmu-pro",
+      "score": 76,
+      "source": "independent",
+      "sourceUrl": "https://artificialanalysis.ai/models/step-5",
+      "evaluatedAt": "2026-12-01",
+      "notes": "MMMU-Pro, Artificial Analysis independent run of Step 5, as listed on AA's model page ('MMMU-Pro (76%)'); AA shows integers. Same convention as the other AA MMMU-Pro rows (e.g. GLM-5.4, Step 3.7 Flash)."
     }
   ],
   "predecessor": "step-5-preview"
