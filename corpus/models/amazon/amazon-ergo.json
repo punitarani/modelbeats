@@ -110,6 +110,30 @@
       "sourceUrl": "https://huggingface.co/Amazon-FMR/Ergo",
       "evaluatedAt": "2026-12-01",
       "notes": "Terminal-Bench Science 0.1 pass@1, Ergo column of the card's evaluation table (Amazon's own run)."
+    },
+    {
+      "benchmarkSlug": "gpqa",
+      "score": 91.5,
+      "source": "independent",
+      "sourceUrl": "https://epoch.ai/models/amazon-ergo",
+      "evaluatedAt": "2026-12-02",
+      "notes": "GPQA Diamond, Epoch AI's independent capability evaluation; exact value from Epoch's benchmarks.csv data download (0.9154; stderr 0.017); the model page rounds it to 92%. evaluatedAt is the date of the same Epoch batch's FrontierMath runs."
+    },
+    {
+      "benchmarkSlug": "frontiermath-tier1-3",
+      "score": 69.8,
+      "source": "independent",
+      "sourceUrl": "https://epoch.ai/models/amazon-ergo",
+      "evaluatedAt": "2026-12-02",
+      "notes": "FrontierMath Tiers 1-3 (v2), Epoch AI's independent capability evaluation; exact value from Epoch's benchmarks.csv data download (0.6982, ±2.7% CI); the model page rounds it to 70%."
+    },
+    {
+      "benchmarkSlug": "frontiermath-tier4",
+      "score": 51.2,
+      "source": "independent",
+      "sourceUrl": "https://epoch.ai/models/amazon-ergo",
+      "evaluatedAt": "2026-12-02",
+      "notes": "FrontierMath Tier 4 (v2), Epoch AI's independent capability evaluation; exact value from Epoch's benchmarks.csv data download (0.5122, ±7.9% CI); the model page rounds it to 51%."
     }
   ],
   "predecessor": null

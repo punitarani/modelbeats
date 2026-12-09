@@ -1,5 +1,7 @@
 model_slug,score,source,source_url,evaluated_at,notes
+amazon-ergo,51.2,independent,https://epoch.ai/models/amazon-ergo,2026-12-02,"FrontierMath Tier 4 (v2), Epoch AI's independent capability evaluation; exact value from Epoch's benchmarks.csv data download (0.5122, ±7.9% CI); the model page rounds it to 51%."
 claude-opus-4-8,31.25,independent,https://benchlm.ai/models/claude-opus-4-8,2026-05-28,"FrontierMath v2 Tier 4, attributed to the independent Epoch AI FrontierMath v2 leaderboard (claude-opus-4-8_max)."
+glm-5-4,41.5,independent,https://epoch.ai/models/glm-5-4,2026-12-03,"FrontierMath Tier 4 (v2), Epoch AI's independent capability evaluation; exact value from Epoch's benchmarks.csv data download (0.4146, ±8% CI); the model page rounds it to 41%."
 gpt-5,8.3,independent,https://x.com/EpochAIResearch/status/1953615906535313664,2025-08-07,"FrontierMath Tier 4, same Epoch AI post as the tier1-3 entry: 'and 8.3% (±4.0%) in tiers 1-3 and 4, respectively' for GPT-5 with high reasoning effort. Distinct from GPT-5 Pro's already-tracked 19.5% tier-4 figure."
 gpt-5-4,27.1,self-reported,https://the-decoder.com/openai-launches-gpt-5-4-thinking-and-pro-combining-coding-reasoning-and-computer-use-in-one-model/,,FrontierMath Tier 4 (Pro variant scores 38.0)
 gpt-5-4-mini,2.1,independent,https://themodelbeat.com/models/gpt-5-4-mini,,"FrontierMath Tier 4 (hardest tier) from Epoch AI's independent evaluation of GPT-5.4 mini, relayed via themodelbeat.com."

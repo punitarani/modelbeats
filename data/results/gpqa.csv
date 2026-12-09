@@ -2,6 +2,7 @@ model_slug,score,source,source_url,evaluated_at,notes
 ai21-jamba,2.46,independent,https://huggingface.co/datasets/open-llm-leaderboard/contents,2024-09-16,"HF Open LLM Leaderboard V2 run on ai21labs/Jamba-v0.1 (normalized score; raw acc 0.268). Not previously tracked for this model. [score corrected during round-6 completeness verify: proposed 2.46 -> 26.85] [score corrected during round-12 accuracy re-verify: 26.85 -> 2.46, per verifier: Fetched the same open-llm-leaderboard/contents row for ai21labs/Jamba-v0.1 directly (datasets-server API). It has TWO GPQA fields: 'GPQA Raw' = 0.2684563758389262 (i.e. 26.85%) and 'GPQA' (normalized) = 2.460850111856823 (i.e. 2.46). Every other trac]"
 ai21-jamba-1-5-large,36.9,self-reported,https://arxiv.org/html/2408.12570v1,,
 ai21-jamba-1-5-mini,32.3,self-reported,https://arxiv.org/html/2408.12570v1,,
+amazon-ergo,91.5,independent,https://epoch.ai/models/amazon-ergo,2026-12-02,"GPQA Diamond, Epoch AI's independent capability evaluation; exact value from Epoch's benchmarks.csv data download (0.9154; stderr 0.017); the model page rounds it to 92%. evaluatedAt is the date of the same Epoch batch's FrontierMath runs."
 amazon-nova-lite,42,self-reported,https://deepranking.ai/llm-models/nova-lite,,"[relabeled self-reported: aggregator/press relay of a vendor figure, not an independent re-measurement]"
 amazon-nova-micro,40,self-reported,https://deepranking.ai/llm-models/nova-micro,,"[relabeled self-reported: aggregator/press relay of a vendor figure, not an independent re-measurement]"
 amazon-nova-premier,56.9,independent,https://artificialanalysis.ai/models/nova-premier,,"GPQA Diamond, 0-shot CoT"
@@ -101,6 +102,7 @@ glm-4-plus,50.7,self-reported,https://docs.bigmodel.cn/cn/guide/models/text/glm-
 glm-5,86,self-reported,https://huggingface.co/zai-org/GLM-5,,GPQA-Diamond
 glm-5-1,86.2,self-reported,https://huggingface.co/zai-org/GLM-5.1,,GPQA-Diamond
 glm-5-2-max,91.2,self-reported,https://huggingface.co/blog/zai-org/glm-52-blog,,GPQA-Diamond
+glm-5-4,90.5,independent,https://epoch.ai/models/glm-5-4,2026-12-03,"GPQA Diamond, Epoch AI's independent capability evaluation; exact value from Epoch's benchmarks.csv data download (0.9053, GLM-5.4 max; stderr 0.018); the model page rounds it to 91%."
 glm-z1-32b-0414,66.1,self-reported,https://github.com/zai-org/GLM-4/blob/main/README.md,,Labeled 'GPQA' in the official GitHub README benchmark chart.
 gpt-4-1,66.3,self-reported,https://www.rdworldonline.com/openai-claims-gpt-4-1-sets-new-90-standard-in-mmlu-reasoning-benchmark/,2025-04-01,"GPQA Diamond [relabeled self-reported: aggregator/mirror relay of a vendor figure, not an independent re-measurement]"
 gpt-4-1-mini,65,self-reported,https://docsbot.ai/models/gpt-4-1-mini,2025-04-01,"GPQA Diamond [relabeled self-reported: aggregator/mirror relay of a vendor figure, not an independent re-measurement]"
