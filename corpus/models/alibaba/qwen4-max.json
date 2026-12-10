@@ -64,6 +64,29 @@
       "sourceUrl": "https://www.vals.ai/benchmarks/terminal-bench-4",
       "evaluatedAt": "2026-11-15",
       "notes": "Terminal-Bench 4.0, Vals AI independent run (mini-swe-agent harness, avg@3; ±0.88) via Alibaba as provider, xhigh reasoning effort; #15 of 65 per the Vals model page (its update text says 48.49). No fallbacks shown."
+    },
+    {
+      "benchmarkSlug": "gpqa",
+      "score": 94.0,
+      "source": "independent",
+      "sourceUrl": "https://epoch.ai/models/qwen4-max",
+      "notes": "GPQA Diamond, Epoch AI's independent capability evaluation; exact value from Epoch's benchmarks.csv data download (0.9400, qwen4-max xhigh; stderr 0.016); the model page shows 94%. Run date not shown, so evaluatedAt is left blank (the same batch's FrontierMath runs are dated 2026-11-20)."
+    },
+    {
+      "benchmarkSlug": "frontiermath-tier1-3",
+      "score": 78.6,
+      "source": "independent",
+      "sourceUrl": "https://epoch.ai/models/qwen4-max",
+      "evaluatedAt": "2026-11-20",
+      "notes": "FrontierMath Tiers 1-3 (v2), Epoch AI's independent capability evaluation; exact value from Epoch's benchmarks.csv data download (0.7860, ±2.4% CI); the model page rounds it to 79%."
+    },
+    {
+      "benchmarkSlug": "frontiermath-tier4",
+      "score": 53.7,
+      "source": "independent",
+      "sourceUrl": "https://epoch.ai/models/qwen4-max",
+      "evaluatedAt": "2026-11-20",
+      "notes": "FrontierMath Tier 4 (v2), Epoch AI's independent capability evaluation; exact value from Epoch's benchmarks.csv data download (0.5366, ±7.9% CI); the model page rounds it to 54%."
     }
   ]
 }
