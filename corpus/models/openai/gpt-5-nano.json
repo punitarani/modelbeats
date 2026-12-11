@@ -3,7 +3,7 @@
   "org": "OpenAI",
   "family": "GPT-5",
   "releaseDate": "2025-08-07",
-  "status": "released",
+  "status": "deprecated",
   "openness": "closed",
   "license": "Proprietary (OpenAI API Terms)",
   "paramsB": null,
@@ -24,7 +24,7 @@
     "toolUse": true,
     "agentic": true
   },
-  "apiAvailable": true,
+  "apiAvailable": false,
   "price": {
     "input": 0.05,
     "output": 0.4,
@@ -33,7 +33,7 @@
   "links": {
     "docs": "developers.openai.com/api/docs/models/gpt-5-nano"
   },
-  "note": "Smallest, fastest GPT-5 variant for high-volume, latency-sensitive workloads.",
+  "note": "Smallest, fastest GPT-5 variant for high-volume, latency-sensitive workloads. Shut down on the API on Dec 11, 2026 (notice Jun 11, 2026; replacement gpt-6-luna) per OpenAI's deprecations page (developers.openai.com/api/docs/deprecations); the price is its last list price.",
   "quants": [],
   "vramQ4Gb": null,
   "vramFp16Gb": null,

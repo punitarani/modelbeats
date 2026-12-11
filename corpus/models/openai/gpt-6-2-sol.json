@@ -119,6 +119,22 @@
       "sourceUrl": "https://arena.ai/leaderboard/chat/text/models/gpt-6.2-sol-max-i7fj",
       "evaluatedAt": "2026-11-22",
       "notes": "Text Arena row 'GPT-6.2 Sol (Max)', 1,464 ±8 with 5,526 votes (#64 of 427); ranking updated Nov 22 2026. Board dated Nov 22 2026 (427 models); the model page carries no Preliminary marker. No arena row in the corpus before."
+    },
+    {
+      "benchmarkSlug": "frontiermath-tier1-3",
+      "score": 92.6,
+      "source": "independent",
+      "sourceUrl": "https://epoch.ai/models/gpt-6-2-sol",
+      "evaluatedAt": "2026-11-27",
+      "notes": "FrontierMath Tiers 1-3 (v2), Epoch AI's independent capability evaluation (max reasoning); exact value from Epoch's benchmarks.csv data download (0.9263, gpt-6.2-sol max); the model page shows 93%."
+    },
+    {
+      "benchmarkSlug": "frontiermath-tier4",
+      "score": 95.1,
+      "source": "independent",
+      "sourceUrl": "https://epoch.ai/models/gpt-6-2-sol",
+      "evaluatedAt": "2026-11-27",
+      "notes": "FrontierMath Tier 4 (v2), Epoch AI's independent capability evaluation (max reasoning); exact value from Epoch's benchmarks.csv data download (0.9512, gpt-6.2-sol max); the model page shows 95%."
     }
   ]
 }

@@ -4,7 +4,7 @@
   "orgSlug": "openai",
   "familySlug": "o3",
   "releaseDate": "2025-06-10",
-  "status": "released",
+  "status": "deprecated",
   "predecessor": "openai-o3",
   "openness": "closed",
   "license": "Proprietary (OpenAI API Terms)",
@@ -26,7 +26,7 @@
     "toolUse": true,
     "agentic": true
   },
-  "apiAvailable": true,
+  "apiAvailable": false,
   "price": {
     "input": 20,
     "output": 80
@@ -34,7 +34,7 @@
   "links": {
     "docs": "developers.openai.com"
   },
-  "note": "Higher-compute o3 variant for the most reliable answers; replaced o1-pro.",
+  "note": "Higher-compute o3 variant for the most reliable answers; replaced o1-pro. Shut down on the API on Dec 11, 2026 (notice Jun 11, 2026; replacement gpt-6.2-sol in pro mode) per OpenAI's deprecations page (developers.openai.com/api/docs/deprecations); the price is its last list price.",
   "quants": [],
   "vramQ4Gb": null,
   "vramFp16Gb": null,

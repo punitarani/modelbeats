@@ -232,7 +232,23 @@
       "score": 86.9,
       "source": "independent",
       "sourceUrl": "https://epoch.ai/models/inkling-2-mini",
-      "notes": "GPQA Diamond, Epoch AI's independent capability evaluation; exact value from Epoch's benchmarks.csv data download (0.8693); the model page shows 87%. Thinking Machines self-reports 86.6. Epoch's FrontierMath results (page: 41% / 10%) are not filed because their exact values were not read."
+      "notes": "GPQA Diamond, Epoch AI's independent capability evaluation; exact value from Epoch's benchmarks.csv data download (0.8693); the model page shows 87%. Thinking Machines self-reports 86.6."
+    },
+    {
+      "benchmarkSlug": "frontiermath-tier1-3",
+      "score": 41.1,
+      "source": "independent",
+      "sourceUrl": "https://epoch.ai/models/inkling-2-mini",
+      "evaluatedAt": "2026-12-01",
+      "notes": "FrontierMath Tiers 1-3 (v2), Epoch AI's independent capability evaluation (xhigh reasoning); exact value from Epoch's benchmarks.csv data download (0.4105, inkling-2-mini xhigh); the model page shows 41%."
+    },
+    {
+      "benchmarkSlug": "frontiermath-tier4",
+      "score": 9.8,
+      "source": "independent",
+      "sourceUrl": "https://epoch.ai/models/inkling-2-mini",
+      "evaluatedAt": "2026-12-01",
+      "notes": "FrontierMath Tier 4 (v2), Epoch AI's independent capability evaluation (xhigh reasoning); exact value from Epoch's benchmarks.csv data download (0.0976, inkling-2-mini xhigh); the model page shows 10%."
     }
   ]
 }

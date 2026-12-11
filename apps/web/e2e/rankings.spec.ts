@@ -12,7 +12,7 @@ test.describe('rankings', () => {
     // #1 row is the broadly-benchmarked frontier leader (Frontier Elo, D21)
     const first = page.getByTestId('ranking-row').first()
     await expect(first).toContainText('Gemini 4 Neon')
-    await expect(first).toContainText('3158')
+    await expect(first).toContainText('3165.7')
   })
 
   test('column sort click mutates URL and reorders rows', async ({ page }) => {
@@ -24,12 +24,11 @@ test.describe('rankings', () => {
       await page.getByTestId('sort-gpqa').click()
       await expect(page).toHaveURL(/sort=-gpqa/, { timeout: 2000 })
     }).toPass({ timeout: 15_000 })
-    // Under Elo the first row is Gemini 4 Neon (no GPQA score); under GPQA it is GPT-6.2 Astra
-    // (97.0), then GPT-6.2 Sol (96.0, tied with GPT-6 Astra and ahead of it on the slug
-    // tiebreak). The sort both mutates the URL and reorders the rows.
+    // Under Elo the first row is Gemini 4 Neon; under GPQA it is GPT-6.2 Astra (97.0), then
+    // Gemini 4 Carbon (96.5, Epoch AI's run). The sort both mutates the URL and reorders the rows.
     const sorted = page.getByTestId('ranking-row')
     await expect(sorted.first()).toContainText('GPT-6.2 Astra')
-    await expect(sorted.nth(1)).toContainText('GPT-6.2 Sol')
+    await expect(sorted.nth(1)).toContainText('Gemini 4 Carbon')
     // second click flips to ascending
     await page.getByTestId('sort-gpqa').click()
     await expect(page).toHaveURL(/sort=gpqa/, { timeout: 10_000 })
