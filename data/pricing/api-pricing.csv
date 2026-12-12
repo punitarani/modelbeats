@@ -134,6 +134,7 @@ gpt-6-1-sol,OpenAI,2,10,2026-09-29
 gpt-6-1-terra,OpenAI,1,5,2026-10-26
 gpt-6-2-astra,OpenAI,8,40,2026-11-17
 gpt-6-2-sol,OpenAI,2,10,2026-11-17
+gpt-6-3-astra,OpenAI,8,40,2026-12-11
 gpt-6-astra,OpenAI,10,50,2026-09-03
 gpt-6-luna,OpenAI,0.1,0.5,2026-09-22
 gpt-6-sol,OpenAI,2,10,2026-09-22
@@ -192,6 +193,7 @@ minimax-m2,MiniMax (platform.minimax.io),0.3,1.2,2025-10-27
 minimax-m2-7,minimax,0.3,1.2,2026-03-18
 minimax-m3,minimax,0.3,1.2,2026-06-01
 minimax-m3-1-flash,MiniMax,0.15,0.6,2026-10-19
+minimax-m4,MiniMax,0.8,3.1,2026-12-03
 minimax-vl-01,MiniMax (platform.minimax.io),0.2,1.1,2025-01-14
 ministral-3b,"Mistral La Plateforme (launch pricing, now retired)",0.04,0.04,2024-10-16
 ministral-8b,"Mistral La Plateforme (launch pricing, now retired)",0.1,0.1,2024-10-16
@@ -205,6 +207,7 @@ mistral-small-3-1-24b,"Mistral AI (mistral-small-2503, retired 2025-11-30)",0.1,
 mistral-small-3-2-24b,Mistral La Plateforme,0.08,0.2,2025-06-20
 mistral-small-3-24b,"Mistral AI (mistral-small-2501, retired 2025-11-30)",0.1,0.3,2025-01-30
 muse-ember,Meta,0.1,0.5,2026-11-09
+muse-ember-1-1,Meta,0.07,0.35,2026-12-16
 muse-spark-1-1-xhigh,meta,1.25,4.25,2026-07-09
 muse-spark-1-2,Meta,1.25,4.25,2026-08-05
 muse-spark-1-3,Meta,1.25,4.25,2026-09-02
@@ -260,6 +263,7 @@ qwen3-8b-non-thinking,Alibaba Cloud Model Studio (DashScope),0.072,0.287,2025-04
 qwen3-8b-thinking,Alibaba Cloud Model Studio (DashScope),0.072,0.287,2025-04-29
 qwen3-coder-480b-a35b,"Alibaba Cloud Model Studio (DashScope, Intl., 0-32K tier)",1.5,7.5,2025-07-22
 qwen3-max,Alibaba Cloud Model Studio (DashScope),1.2,6,2025-09-05
+qwen4-35b-a3b,Qwen Cloud,0.06,0.36,2026-12-04
 qwen4-max,Alibaba,1.5,4.5,2026-11-16
 reka-core,Reka,2,6,2024-04-15
 reka-edge-2026,reka-ai,0.1,0.1,2026-03-11
@@ -268,6 +272,7 @@ reka-flash-3,Reka AI,0.2,0.8,2025-03-10
 seed-2-1-pro,bytedance,0.85,4.15,2026-06-24
 seed1-5-thinking,Volcano Engine (ByteDance),0.556,2.222,2025-04-10
 solar-mini-4,Upstage,0.1,0.4,2026-09-22
+solar-mini-4-5,Upstage,0.1,0.4,2026-12-03
 solar-mini-4-5-preview,Upstage,0.1,0.4,2026-11-23
 sonar,Perplexity,1,1,2025-02-11
 step-3,StepFun,0.57,1.42,2025-07-31

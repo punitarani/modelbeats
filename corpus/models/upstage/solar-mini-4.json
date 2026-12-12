@@ -4,7 +4,7 @@
   "family": "SOLAR",
   "slug": "solar-mini-4",
   "releaseDate": "2026-09-22",
-  "status": "released",
+  "status": "deprecated",
   "openness": "closed",
   "license": "Proprietary",
   "paramsB": 35,
@@ -33,7 +33,7 @@
   "links": {
     "docs": "https://console.upstage.ai/docs/models/solar-mini-4"
   },
-  "note": "Upstage's compact agent-oriented MoE (35B total / 3B active) with a 512K context window and 128K max output, supporting English, Korean and Japanese. Released 2026-09-22 per the Console version id solar-mini4-260922; the English launch blog is dated October 1, 2026. Reasoning is off by default and controlled via reasoning_effort. Available via Upstage Console API, Solar Chat, OpenRouter and on-prem; no weights on Upstage's Hugging Face org.",
+  "note": "Upstage's compact agent-oriented MoE (35B total / 3B active) with a 512K context window and 128K max output, supporting English, Korean and Japanese. Released 2026-09-22 per the Console version id solar-mini4-260922; the English launch blog is dated October 1, 2026. Reasoning is off by default and controlled via reasoning_effort. Available via Upstage Console API, Solar Chat, OpenRouter and on-prem; no weights on Upstage's Hugging Face org. Deprecated Dec 3, 2026 (Upstage Console changelog): the solar-mini-4 alias now routes to Solar Mini 4.5 (solar-mini-4-5-261203), and the pinned solar-mini-4-260922 version keeps working only until it is fully deprecated on Dec 30, 2026 (KST).",
   "quants": [],
   "vramQ4Gb": null,
   "vramFp16Gb": null,

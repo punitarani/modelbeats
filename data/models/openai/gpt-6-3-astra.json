@@ -1,0 +1,47 @@
+{
+  "slug": "gpt-6-3-astra",
+  "name": "GPT-6.3 Astra",
+  "orgSlug": "openai",
+  "familySlug": "gpt-6-3",
+  "releaseDate": "2026-12-11",
+  "status": "released",
+  "predecessor": null,
+  "openness": "closed",
+  "license": "Proprietary",
+  "paramsB": null,
+  "activeParamsB": null,
+  "archClass": "dense",
+  "archDisplay": "Proprietary reasoning model (architecture and size undisclosed); 1.05M-token context (922K input, 128K output), text+image+audio in / text out",
+  "ctxK": 1050,
+  "modalities": [
+    "text",
+    "vision",
+    "audio"
+  ],
+  "langCount": null,
+  "capabilities": {
+    "reasoning": true,
+    "coding": true,
+    "vision": true,
+    "functionCalling": true,
+    "toolUse": true,
+    "agentic": true
+  },
+  "apiAvailable": true,
+  "price": {
+    "input": 8,
+    "output": 40
+  },
+  "links": {
+    "docs": "https://developers.openai.com/api/docs/models/gpt-6.3-astra"
+  },
+  "note": "OpenAI's GPT-6.3 Astra, rolling out in ChatGPT, Codex and the API (gpt-6.3-astra) from launch day. The launch post and system card carry no visible date; Dec 11, 2026 comes from Vals AI's and Artificial Analysis's launch-day pages. API price unchanged from GPT-6.2 Astra at $8/$40 per Mtok (cached input $0.40, cache writes $10); above 272K input tokens the request bills at $16/$60. 1.05M context (922K input, 128K output), May 18, 2026 knowledge cutoff; adds audio input, effort levels low to max plus a new persistent mode. GPT-6.3 is a new family, so predecessor is null (GPT-6.2 Astra precedent). Filed: Vals AI Terminal-Bench-Science 81.43 (#1 of 51, max effort), the launch table's Terminal-Bench-Science 78.9, system-card GPQA Diamond 96.59, SEC-Bench Pro 89.89 and HealthBench Professional 65.3 (length-adjusted; unadjusted 68.2), and Artificial Analysis MMMU-Pro 88 (max). NOT FILED: Terminal-Bench 4.1 (launch 67.3, Vals 71.72, AA 63.6; the corpus column is 4.0), FrontierCode-AA 2.0 (48.4 launch / 48.1 AA; the corpus column is v1.1), Harvey LAB-AA v1.1 17.5, AA-Briefcase v1.1 1737 and the AA Intelligence Index (re-based scale), AutomationBench-AA 74.8 (AA's run, not Zapier's board), GDP.pdf 32.0 (AA all-pass), AA Terminal-Bench-Science 79.0 (AA TB-Science rows are held), Vals Index 71.74, Vals Code Migration, Julius DeepFinance, internal evals, ExploitBench V8 100% and the system card's bio, cyber-range and research-engineering evals, which have no matching column.",
+  "quants": [],
+  "vramQ4Gb": null,
+  "vramFp16Gb": null,
+  "tps4090": null,
+  "tpsNote": null,
+  "effortLabel": null,
+  "isDefaultConfig": true,
+  "isBestConfig": true
+}

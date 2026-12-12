@@ -1,0 +1,109 @@
+{
+  "name": "GPT-6.3 Astra",
+  "org": "OpenAI",
+  "orgSlug": "openai",
+  "family": "GPT-6.3",
+  "familySlug": "gpt-6-3",
+  "slug": "gpt-6-3-astra",
+  "releaseDate": "2026-12-11",
+  "predecessor": null,
+  "status": "released",
+  "openness": "closed",
+  "license": "Proprietary",
+  "paramsB": null,
+  "activeParamsB": null,
+  "archClass": "dense",
+  "archDisplay": "Proprietary reasoning model (architecture and size undisclosed); 1.05M-token context (922K input, 128K output), text+image+audio in / text out",
+  "ctxK": 1050,
+  "modalities": [
+    "text",
+    "vision",
+    "audio"
+  ],
+  "langCount": null,
+  "capabilities": {
+    "reasoning": true,
+    "coding": true,
+    "vision": true,
+    "functionCalling": true,
+    "toolUse": true,
+    "agentic": true
+  },
+  "apiAvailable": true,
+  "price": {
+    "input": 8,
+    "output": 40,
+    "provider": "OpenAI",
+    "effectiveAt": "2026-12-11"
+  },
+  "links": {
+    "docs": "https://developers.openai.com/api/docs/models/gpt-6.3-astra"
+  },
+  "note": "OpenAI's GPT-6.3 Astra, rolling out in ChatGPT, Codex and the API (gpt-6.3-astra) from launch day. The launch post and system card carry no visible date; Dec 11, 2026 comes from Vals AI's and Artificial Analysis's launch-day pages. API price unchanged from GPT-6.2 Astra at $8/$40 per Mtok (cached input $0.40, cache writes $10); above 272K input tokens the request bills at $16/$60. 1.05M context (922K input, 128K output), May 18, 2026 knowledge cutoff; adds audio input, effort levels low to max plus a new persistent mode. GPT-6.3 is a new family, so predecessor is null (GPT-6.2 Astra precedent). Filed: Vals AI Terminal-Bench-Science 81.43 (#1 of 51, max effort), the launch table's Terminal-Bench-Science 78.9, system-card GPQA Diamond 96.59, SEC-Bench Pro 89.89 and HealthBench Professional 65.3 (length-adjusted; unadjusted 68.2), and Artificial Analysis MMMU-Pro 88 (max). NOT FILED: Terminal-Bench 4.1 (launch 67.3, Vals 71.72, AA 63.6; the corpus column is 4.0), FrontierCode-AA 2.0 (48.4 launch / 48.1 AA; the corpus column is v1.1), Harvey LAB-AA v1.1 17.5, AA-Briefcase v1.1 1737 and the AA Intelligence Index (re-based scale), AutomationBench-AA 74.8 (AA's run, not Zapier's board), GDP.pdf 32.0 (AA all-pass), AA Terminal-Bench-Science 79.0 (AA TB-Science rows are held), Vals Index 71.74, Vals Code Migration, Julius DeepFinance, internal evals, ExploitBench V8 100% and the system card's bio, cyber-range and research-engineering evals, which have no matching column.",
+  "quants": [],
+  "vramQ4Gb": null,
+  "vramFp16Gb": null,
+  "tps4090": null,
+  "tpsNote": null,
+  "effortLabel": null,
+  "isDefaultConfig": true,
+  "isBestConfig": true,
+  "specSources": {
+    "releaseDate": "https://www.vals.ai/models/openai_gpt-6.3-astra",
+    "announcement": "https://openai.com/index/introducing-gpt-6-3-astra/",
+    "price": "https://developers.openai.com/api/docs/models/gpt-6.3-astra",
+    "ctxK": "https://developers.openai.com/api/docs/models/gpt-6.3-astra",
+    "modalities": "https://developers.openai.com/api/docs/models/gpt-6.3-astra",
+    "systemCard": "https://deploymentsafety.openai.com/gpt-6-3-astra"
+  },
+  "results": [
+    {
+      "benchmarkSlug": "terminal-bench-science",
+      "score": 81.43,
+      "source": "independent",
+      "sourceUrl": "https://www.vals.ai/benchmarks/terminal-bench-science",
+      "evaluatedAt": "2026-12-11",
+      "notes": "Terminal-Bench-Science 0.1, Vals AI independent run (±4.68) at max reasoning effort; #1 of 51 per the Vals model page (https://www.vals.ai/models/openai_gpt-6.3-astra), Dec 11 update. No fallbacks shown."
+    },
+    {
+      "benchmarkSlug": "terminal-bench-science",
+      "score": 78.9,
+      "source": "self-reported",
+      "sourceUrl": "https://openai.com/index/introducing-gpt-6-3-astra/",
+      "evaluatedAt": "2026-12-11",
+      "notes": "Terminal-Bench-Science 0.1, OpenAI's launch benchmark table (Claude Fable 5.2 74.6, Gemini 4 Neon 70.5, Claude Opus 5.5 63.3)."
+    },
+    {
+      "benchmarkSlug": "gpqa",
+      "score": 96.6,
+      "source": "self-reported",
+      "sourceUrl": "https://deploymentsafety.openai.com/gpt-6-3-astra",
+      "evaluatedAt": "2026-12-11",
+      "notes": "GPQA Diamond (no tools), GPT-6.3 Astra system card, Table 2 and section 2.1.1.1.1 (96.59%; GPT-6.2 Astra 97.0, GPT-6 Astra 96.0)."
+    },
+    {
+      "benchmarkSlug": "sec-bench-pro",
+      "score": 89.89,
+      "source": "self-reported",
+      "sourceUrl": "https://deploymentsafety.openai.com/gpt-6-3-astra",
+      "evaluatedAt": "2026-12-11",
+      "notes": "SEC-Bench Pro vulnerability reproduction pass@1, GPT-6.3 Astra system card, Table 4 (GPT-6.2 Astra 86.75, GPT-6.2 Sol 88.34)."
+    },
+    {
+      "benchmarkSlug": "healthbench-professional",
+      "score": 65.3,
+      "source": "self-reported",
+      "sourceUrl": "https://deploymentsafety.openai.com/gpt-6-3-astra/healthbench-professional",
+      "evaluatedAt": "2026-12-11",
+      "notes": "HealthBench Professional at max reasoning effort, length-adjusted score from the GPT-6.3 Astra system card, Table 22 (unadjusted 68.2; GPT-6.2 Astra 66.7)."
+    },
+    {
+      "benchmarkSlug": "mmmu-pro",
+      "score": 88,
+      "source": "independent",
+      "sourceUrl": "https://artificialanalysis.ai/models/gpt-6-3-astra",
+      "evaluatedAt": "2026-12-11",
+      "notes": "MMMU-Pro, Artificial Analysis independent run of GPT-6.3 Astra (Max), as listed on AA's model page ('MMMU-Pro (88%, max)'); AA shows integers. Same convention as the other AA MMMU-Pro rows (e.g. GPT-6.2 Astra, MiniMax M4)."
+    }
+  ]
+}

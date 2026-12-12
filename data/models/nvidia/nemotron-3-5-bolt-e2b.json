@@ -1,0 +1,46 @@
+{
+  "slug": "nemotron-3-5-bolt-e2b",
+  "name": "Nemotron 3.5 Bolt E2B",
+  "orgSlug": "nvidia",
+  "familySlug": "nemotron-3-5",
+  "releaseDate": "2026-12-04",
+  "status": "released",
+  "predecessor": null,
+  "openness": "open-weights",
+  "license": "OpenMDW License 1.1 (base Gemma 4 E2B under Apache-2.0)",
+  "paramsB": 5,
+  "activeParamsB": null,
+  "archClass": "dense",
+  "archDisplay": "Gemma-4-E2B architecture (5B total, 2B effective parameters), post-trained by NVIDIA from Gemma-4-E2B-it; 64K-token context; text in, text out; Q4_K_M 2GB-class release with BF16 reference weights",
+  "ctxK": 64,
+  "modalities": [
+    "text"
+  ],
+  "langCount": null,
+  "capabilities": {
+    "reasoning": true,
+    "coding": false,
+    "vision": false,
+    "functionCalling": true,
+    "toolUse": true,
+    "agentic": true
+  },
+  "apiAvailable": false,
+  "price": null,
+  "links": {
+    "hf": "nvidia/NVIDIA-Nemotron-3.5-Bolt-E2B-2GB",
+    "docs": "https://huggingface.co/nvidia/NVIDIA-Nemotron-3.5-Bolt-E2B-2GB"
+  },
+  "note": "Smallest model in NVIDIA's edge-focused Bolt line, released Dec 4, 2026 on Hugging Face (card: 'Hugging Face 12/4/2026', 'GA (12/4/2026)'): a Gemma-4-E2B post-trained by NVIDIA for local voice and device assistants, personas and embedded interfaces. It ships as a Q4_K_M GGUF (NVIDIA-Nemotron-3.5-Bolt-E2B-2GB) plus BF16 weights (NVIDIA-Nemotron-3.5-Bolt-E2B-BF16) under OpenMDW-1.1. No hosted API or price was confirmed on an NVIDIA page, so apiAvailable is false. Like the Bolt E4B entry, only the Q4_K_M column is filed. NOT FILED: Tau2-Bench (31.27 BF16 / 32.83 Q4; aggregate 'core' board vs the corpus's per-domain tau2 columns), and MultiChallenge, RoleBench Custom, RoleMRC, EQ-Bench v3, Brevity, When2Call, ToolSandbox, IHEval, AgentIF, StructEval-T, InverseIFEval, RULER (64K), LongMemEval, LongBench v2, SysBench, GaRAGe, RAGTruth and RelyToolBench, which have no corpus column. Two benchmarks keep it below the ranking-coverage floor.",
+  "quants": [
+    "4-bit",
+    "GGUF"
+  ],
+  "vramQ4Gb": null,
+  "vramFp16Gb": null,
+  "tps4090": null,
+  "tpsNote": null,
+  "effortLabel": null,
+  "isDefaultConfig": true,
+  "isBestConfig": true
+}

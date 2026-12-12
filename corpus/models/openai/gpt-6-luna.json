@@ -140,6 +140,22 @@
       "sourceUrl": "https://arcprize.org/results/openai-gpt-6-luna",
       "evaluatedAt": "2026-09-22",
       "notes": "ARC Prize verified result on the Semi-Private set, run by the ARC Prize team. Medium, Standard harness (the comparable figure for older ARC-AGI-3 rows); the best of six variants (Max 0.10%). Provider Adapter harness gives 0.59% (Max)."
+    },
+    {
+      "benchmarkSlug": "frontiermath-tier1-3",
+      "score": 78.9,
+      "source": "independent",
+      "sourceUrl": "https://epoch.ai/models/gpt-6-luna",
+      "evaluatedAt": "2026-09-22",
+      "notes": "FrontierMath Tiers 1-3 (v2), Epoch AI's independent capability evaluation (max reasoning); exact value from Epoch's benchmarks.csv data download (0.7895, gpt-6-luna max); the model page shows 79%."
+    },
+    {
+      "benchmarkSlug": "frontiermath-tier4",
+      "score": 56.1,
+      "source": "independent",
+      "sourceUrl": "https://epoch.ai/models/gpt-6-luna",
+      "evaluatedAt": "2026-09-22",
+      "notes": "FrontierMath Tier 4 (v2), Epoch AI's independent capability evaluation (max reasoning); exact value from Epoch's benchmarks.csv data download (0.5610, gpt-6-luna max); the model page shows 56%."
     }
   ]
 }

@@ -105,6 +105,22 @@
       "sourceUrl": "https://www.vals.ai/benchmarks/swebench",
       "evaluatedAt": "2026-09-01",
       "notes": "Vals.ai SWE-bench Verified (mini-SWE-agent), 'As of September 1, 2026'. Vals has archived this benchmark: 'Since performance on this benchmark has saturated, we no longer run this benchmark on new model releases.'"
+    },
+    {
+      "benchmarkSlug": "terminal-bench-4",
+      "score": 34.34,
+      "source": "independent",
+      "sourceUrl": "https://www.vals.ai/benchmarks/terminal-bench-4",
+      "evaluatedAt": "2026-12-02",
+      "notes": "Terminal-Bench 4.0, Vals AI independent run (mini-swe-agent harness; ±4.77); #30 of 72 on the Vals board (updated 2026-12-02). Vals' Qwen 3.8 Max page (https://www.vals.ai/models/alibaba_qwen3.8-max) lists the same 34.34% with Alibaba as default provider and no fallback model. Separate Vals entry from Qwen 3.8 Max 0902."
+    },
+    {
+      "benchmarkSlug": "terminal-bench-science",
+      "score": 14.29,
+      "source": "independent",
+      "sourceUrl": "https://www.vals.ai/benchmarks/terminal-bench-science",
+      "evaluatedAt": "2026-12-03",
+      "notes": "Terminal-Bench-Science, Vals AI independent run (mini-swe-agent harness; ±4.21); #20 of 50 on the Vals board (updated 2026-12-03). Vals' Qwen 3.8 Max page lists the same 14.29% with Alibaba as default provider and no fallback model."
     }
   ]
 }

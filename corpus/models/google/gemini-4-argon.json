@@ -38,7 +38,7 @@
   "links": {
     "docs": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-argon/"
   },
-  "note": "Google DeepMind's Sep 30, 2026 frontier model, announced by Koray Kavukcuoglu and first rolled out only to trusted cyber defenders via the Fairwind Program. On Oct 13, 2026 Google made it generally available on the paid tier of the Gemini API (AI Studio and the Gemini platform), in Antigravity for AI Ultra subscribers, and in the Gemini app for AI Pro/Ultra. The headline price is the $4/$20 list price effective Dec 1, 2026 (Google AI Studio pricing page: '$2.00 through November 30, 2026. $4.00 starting December 1, 2026', output $10 then $20, caching $0.10 then $0.20); it carried the introductory $2/$10 from 2026-10-13 until then. Introductory price was $2/$10 per Mtok (cached input 95% off) until Nov 30, 2026, then $4/$20; Vals AI already bills its runs at the $4/$20 list price. Google reports DeepSWE v1.1 77.9%, AutomationBench 51.3% (#1), LVBench 91.7% and a tie for first on CWE-bench v1 at 68.0%. Vals AI's independent runs put it #1 on the Vals Index (68.90) and Finance Agent v2 (65.40), #6 on Terminal-Bench 4.0 (57.58) and #5 on Terminal-Bench Science (44.29). It trails competitors in Google's own table on FrontierSWE v2, Terminal-Bench 4.0, PostTrainBench, Terminal-Bench Science and OSWorld 2.0. Corpus choices: ctxK is filed as 1000 from Google's 1M unified input-output token limit; the headline price is the $4/$20 list price from Dec 1, 2026 (see the start of this note).",
+  "note": "Google DeepMind's Sep 30, 2026 frontier model, announced by Koray Kavukcuoglu and first rolled out only to trusted cyber defenders via the Fairwind Program. On Oct 13, 2026 Google made it generally available on the paid tier of the Gemini API (AI Studio and the Gemini platform), in Antigravity for AI Ultra subscribers, and in the Gemini app for AI Pro/Ultra. The headline price is the $4/$20 list price effective Dec 1, 2026 (Google AI Studio pricing page: '$2.00 through November 30, 2026. $4.00 starting December 1, 2026', output $10 then $20, caching $0.10 then $0.20); it carried the introductory $2/$10 from 2026-10-13 until then. Introductory price was $2/$10 per Mtok (cached input 95% off) until Nov 30, 2026, then $4/$20; Vals AI already bills its runs at the $4/$20 list price. Google reports DeepSWE v1.1 77.9%, AutomationBench 51.3% (#1), LVBench 91.7% and a tie for first on CWE-bench v1 at 68.0%. Vals AI's independent runs put it #1 on the Vals Index (68.90) and Finance Agent v2 (65.40), #6 on Terminal-Bench 4.0 (57.58) and #5 on Terminal-Bench Science (44.29). It trails competitors in Google's own table on FrontierSWE v2, Terminal-Bench 4.0, PostTrainBench, Terminal-Bench Science and OSWorld 2.0. Corpus choices: ctxK is filed as 1000 from Google's 1M unified input-output token limit; the headline price is the $4/$20 list price from Dec 1, 2026 (see the start of this note). Deprecated Dec 1, 2026 (Google AI Studio release notes and deprecations page): from Dec 15, 2026 it can no longer be selected in AI Studio and API requests to gemini-4-argon route to gemini-4-carbon at the same $4/$20 Carbon rates; status stays released until that date.",
   "quants": [],
   "vramQ4Gb": null,
   "vramFp16Gb": null,
@@ -137,11 +137,11 @@
     },
     {
       "benchmarkSlug": "terminal-bench-science",
-      "score": 44.29,
+      "score": 48.57,
       "source": "independent",
       "sourceUrl": "https://www.vals.ai/benchmarks/terminal-bench-science",
-      "evaluatedAt": "2026-10-08",
-      "notes": "Terminal-Bench Science 0.1, Vals AI independent run (single-run pass@1, mostly mini-swe-agent harness; Vals notes its figures sit below vendor-harness numbers); #5 of 39 on the Vals board."
+      "evaluatedAt": "2026-12-03",
+      "notes": "Terminal-Bench Science 0.1, Vals AI independent run (single-run pass@1, mini-swe-agent harness; Vals notes its figures sit below vendor-harness numbers); #5 of 39 on the Vals board. Re-run on Vals' rebuilt board (updated Dec 3, 2026), where every model now runs in mini-swe-agent; was 44.29 on the earlier board."
     },
     {
       "benchmarkSlug": "harvey-legal-agent",
@@ -190,6 +190,30 @@
       "sourceUrl": "https://arena.ai/leaderboard/chat/text",
       "evaluatedAt": "2026-11-22",
       "notes": "Text Arena row 'Gemini 4 Argon (High)', 1,520 (#2 overall). Board dated Nov 22 2026 (427 models); the row carries no Preliminary marker (Carbon and Hydrogen did on Nov 11). No arena row in the corpus before."
+    },
+    {
+      "benchmarkSlug": "frontiermath-tier1-3",
+      "score": 86.0,
+      "source": "independent",
+      "sourceUrl": "https://epoch.ai/models/gemini-4-argon",
+      "evaluatedAt": "2026-10-13",
+      "notes": "FrontierMath Tiers 1-3 (v2), Epoch AI's independent capability evaluation (high thinking); exact value from Epoch's benchmarks.csv data download (0.8596, gemini-4-argon high); the model page shows 86%."
+    },
+    {
+      "benchmarkSlug": "frontiermath-tier4",
+      "score": 78.0,
+      "source": "independent",
+      "sourceUrl": "https://epoch.ai/models/gemini-4-argon",
+      "evaluatedAt": "2026-10-13",
+      "notes": "FrontierMath Tier 4 (v2), Epoch AI's independent capability evaluation (high thinking); exact value from Epoch's benchmarks.csv data download (0.7805, gemini-4-argon high); the model page shows 78%."
+    },
+    {
+      "benchmarkSlug": "mmmu-pro",
+      "score": 88,
+      "source": "independent",
+      "sourceUrl": "https://artificialanalysis.ai/models/gemini-4-argon",
+      "evaluatedAt": "2026-09-30",
+      "notes": "MMMU-Pro, Artificial Analysis independent run of Gemini 4 Argon at medium effort (AA's default for this model), as listed on AA's model page ('MMMU-Pro (88%, medium)'); AA shows integers. Same convention as the other AA MMMU-Pro rows (e.g. MiniMax M4, GPT-6.2 Astra)."
     }
   ]
 }
