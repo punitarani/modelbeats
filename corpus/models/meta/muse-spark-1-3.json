@@ -180,6 +180,22 @@
       "sourceUrl": "https://www.vals.ai/benchmarks/fabv2",
       "evaluatedAt": "2026-10-12",
       "notes": "Vals Finance Agent v2, Vals AI independent run (dealbreaker-gated partial credit, mean of 3 runs, test split); #7 of 78 on the Vals board."
+    },
+    {
+      "benchmarkSlug": "frontiermath-tier1-3",
+      "score": 74.0,
+      "source": "independent",
+      "sourceUrl": "https://epoch.ai/models/muse-spark-1-3",
+      "evaluatedAt": "2026-09-18",
+      "notes": "FrontierMath Tiers 1-3 (v2), Epoch AI's independent capability evaluation (max reasoning); exact value from Epoch's benchmarks.csv data download (0.7404, muse-spark-1.3 max); the model page shows 74%. Epoch's xhigh run scores 74.4."
+    },
+    {
+      "benchmarkSlug": "frontiermath-tier4",
+      "score": 46.3,
+      "source": "independent",
+      "sourceUrl": "https://epoch.ai/models/muse-spark-1-3",
+      "evaluatedAt": "2026-09-18",
+      "notes": "FrontierMath Tier 4 (v2), Epoch AI's independent capability evaluation (max reasoning); exact value from Epoch's benchmarks.csv data download (0.4634, muse-spark-1.3 max); the model page shows 46%. Epoch's xhigh run scores 41.5."
     }
   ]
 }

@@ -251,6 +251,14 @@
       "sourceUrl": "https://www.vals.ai/benchmarks/fabv2",
       "evaluatedAt": "2026-10-12",
       "notes": "Vals Finance Agent v2, Vals AI independent run (dealbreaker-gated partial credit, mean of 3 runs, test split); #31 of 78 on the Vals board."
+    },
+    {
+      "benchmarkSlug": "frontiermath-tier1-3",
+      "score": 93.7,
+      "source": "independent",
+      "sourceUrl": "https://epoch.ai/models/gpt-6-astra",
+      "evaluatedAt": "2026-08-30",
+      "notes": "FrontierMath Tiers 1-3 (v2), Epoch AI's independent capability evaluation (max reasoning); exact value from Epoch's benchmarks.csv data download (0.9368, gpt-6-astra max); the model page shows 94%. Epoch ran it before the Sep 3 launch. Epoch also lists FrontierMath Tier 4 (v2) at 97.6% (0.976), above the frontiermath-tier4 bound (normMax 88, ceiling 96.8), so that row is not filed; widening the bound is the maintainer's call."
     }
   ]
 }

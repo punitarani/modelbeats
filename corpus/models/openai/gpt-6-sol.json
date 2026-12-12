@@ -165,6 +165,30 @@
       "sourceUrl": "https://arcprize.org/results/openai-gpt-6-sol",
       "evaluatedAt": "2026-09-22",
       "notes": "ARC Prize verified result on the Semi-Private set, run by the ARC Prize team. Max, Standard harness (the comparable figure for older ARC-AGI-3 rows). Provider Adapter harness gives 23.03%."
+    },
+    {
+      "benchmarkSlug": "gpqa",
+      "score": 94.3,
+      "source": "independent",
+      "sourceUrl": "https://epoch.ai/models/gpt-6-sol",
+      "evaluatedAt": "2026-09-22",
+      "notes": "GPQA Diamond, Epoch AI's independent capability evaluation (max reasoning); exact value from Epoch's benchmarks.csv data download (0.9432, gpt-6-sol max); the model page shows 94%."
+    },
+    {
+      "benchmarkSlug": "frontiermath-tier1-3",
+      "score": 89.8,
+      "source": "independent",
+      "sourceUrl": "https://epoch.ai/models/gpt-6-sol",
+      "evaluatedAt": "2026-09-22",
+      "notes": "FrontierMath Tiers 1-3 (v2), Epoch AI's independent capability evaluation (max reasoning); exact value from Epoch's benchmarks.csv data download (0.8982, gpt-6-sol max); the model page shows 90%."
+    },
+    {
+      "benchmarkSlug": "frontiermath-tier4",
+      "score": 90.0,
+      "source": "independent",
+      "sourceUrl": "https://epoch.ai/models/gpt-6-sol",
+      "evaluatedAt": "2026-09-22",
+      "notes": "FrontierMath Tier 4 (v2), Epoch AI's independent capability evaluation (max reasoning); exact value from Epoch's benchmarks.csv data download (0.9000, gpt-6-sol max); the model page shows 90%."
     }
   ]
 }

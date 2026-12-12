@@ -206,6 +206,14 @@
       "sourceUrl": "https://epoch.ai/models/gemini-4-argon",
       "evaluatedAt": "2026-10-13",
       "notes": "FrontierMath Tier 4 (v2), Epoch AI's independent capability evaluation (high thinking); exact value from Epoch's benchmarks.csv data download (0.7805, gemini-4-argon high); the model page shows 78%."
+    },
+    {
+      "benchmarkSlug": "mmmu-pro",
+      "score": 88,
+      "source": "independent",
+      "sourceUrl": "https://artificialanalysis.ai/models/gemini-4-argon",
+      "evaluatedAt": "2026-09-30",
+      "notes": "MMMU-Pro, Artificial Analysis independent run of Gemini 4 Argon at medium effort (AA's default for this model), as listed on AA's model page ('MMMU-Pro (88%, medium)'); AA shows integers. Same convention as the other AA MMMU-Pro rows (e.g. MiniMax M4, GPT-6.2 Astra)."
     }
   ]
 }

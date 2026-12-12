@@ -2,7 +2,7 @@ import { expect, test } from '@playwright/test'
 import { datasetCounts, gotoHydrated, pickOption } from './helpers'
 
 test.describe('rankings', () => {
-  test('default view: rank-eligible rows sorted by Elo, Gemini 4 Neon first', async ({ page }) => {
+  test('default view: rank-eligible rows sorted by Elo, GPT-6.3 Astra first', async ({ page }) => {
     const { models } = datasetCounts()
     await gotoHydrated(page, '/rankings')
     await expect(page.getByTestId('rankings-meta')).toContainText(
@@ -11,8 +11,8 @@ test.describe('rankings', () => {
     // the coverage gate (D20) keeps single-benchmark curiosities (Doubao) out of the top; the
     // #1 row is the broadly-benchmarked frontier leader (Frontier Elo, D21)
     const first = page.getByTestId('ranking-row').first()
-    await expect(first).toContainText('Gemini 4 Neon')
-    await expect(first).toContainText('3165.7')
+    await expect(first).toContainText('GPT-6.3 Astra')
+    await expect(first).toContainText('3298.0')
   })
 
   test('column sort click mutates URL and reorders rows', async ({ page }) => {
@@ -24,11 +24,11 @@ test.describe('rankings', () => {
       await page.getByTestId('sort-gpqa').click()
       await expect(page).toHaveURL(/sort=-gpqa/, { timeout: 2000 })
     }).toPass({ timeout: 15_000 })
-    // Under Elo the first row is Gemini 4 Neon; under GPQA it is GPT-6.2 Astra (97.0), then
-    // Gemini 4 Carbon (96.5, Epoch AI's run). The sort both mutates the URL and reorders the rows.
+    // Under Elo the first row is GPT-6.3 Astra; under GPQA it is GPT-6.2 Astra (97.0), then
+    // GPT-6.3 Astra (96.6). The sort both mutates the URL and reorders the rows.
     const sorted = page.getByTestId('ranking-row')
     await expect(sorted.first()).toContainText('GPT-6.2 Astra')
-    await expect(sorted.nth(1)).toContainText('Gemini 4 Carbon')
+    await expect(sorted.nth(1)).toContainText('GPT-6.3 Astra')
     // second click flips to ascending
     await page.getByTestId('sort-gpqa').click()
     await expect(page).toHaveURL(/sort=gpqa/, { timeout: 10_000 })

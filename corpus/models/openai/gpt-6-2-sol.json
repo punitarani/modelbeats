@@ -135,6 +135,13 @@
       "sourceUrl": "https://epoch.ai/models/gpt-6-2-sol",
       "evaluatedAt": "2026-11-27",
       "notes": "FrontierMath Tier 4 (v2), Epoch AI's independent capability evaluation (max reasoning); exact value from Epoch's benchmarks.csv data download (0.9512, gpt-6.2-sol max); the model page shows 95%."
+    },
+    {
+      "benchmarkSlug": "gpqa",
+      "score": 96.2,
+      "source": "independent",
+      "sourceUrl": "https://epoch.ai/models/gpt-6-2-sol",
+      "notes": "GPQA Diamond, Epoch AI's independent capability evaluation (max reasoning); exact value from Epoch's benchmarks.csv data download (0.9621, gpt-6.2-sol max); the model page shows 96%. OpenAI self-reports 96.0. Run date not shown in the CSV excerpt, so evaluatedAt is left blank."
     }
   ]
 }
