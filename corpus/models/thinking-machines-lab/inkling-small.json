@@ -146,6 +146,13 @@
       "sourceUrl": "https://arena.ai/leaderboard/chat/text/models/inkling-small-p0sn",
       "evaluatedAt": "2026-11-22",
       "notes": "Text Arena row 'Inkling-Small', 1,405 ±5 with 37,427 votes (#166 of 427); ranking updated Nov 22 2026. Board dated Nov 22 2026 (427 models); the model page carries no Preliminary marker. No arena row in the corpus before (missed by the Nov 24 and 25 runs)."
+    },
+    {
+      "benchmarkSlug": "gpqa",
+      "score": 88.5,
+      "source": "independent",
+      "sourceUrl": "https://epoch.ai/models/inkling-small",
+      "notes": "GPQA Diamond, Epoch AI's independent capability evaluation (xhigh effort); exact value from Epoch's benchmarks.csv data download (0.8851, inkling-small_xhigh); the model page shows 89%. Run date not shown in the CSV excerpt, so evaluatedAt is left blank."
     }
   ]
 }

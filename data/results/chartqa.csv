@@ -28,6 +28,8 @@ minimax-vl-01,91.7,self-reported,https://huggingface.co/MiniMaxAI/MiniMax-VL-01,
 mistral-small-3-1-24b,86.24,self-reported,https://huggingface.co/mistralai/Mistral-Small-3.1-24B-Instruct-2503,,
 mistral-small-3-2-24b,87.4,self-reported,https://huggingface.co/mistralai/Mistral-Small-3.2-24B-Instruct-2506,,Vision benchmark table on the HF model card.
 molmo-2-8b,86,self-reported,https://arxiv.org/abs/2601.10611,,"Molmo2 Technical Report Table 6, Molmo2-8B row."
+molmo-3-4b,87.1,self-reported,https://allenai.org/papers/molmo3,2026-12-03,"ChartQA test; Molmo3 tech report Table 51 (image benchmarks), Molmo3-4B row."
+molmo-3-8b,88,self-reported,https://allenai.org/papers/molmo3,2026-12-03,"ChartQA test; Molmo3 tech report Table 51 (image benchmarks), Molmo3-8B row."
 molmo-72b,87.3,self-reported,https://arxiv.org/abs/2409.17146,2024-09-25,"Molmo Technical Report Table 1, Molmo-72B row."
 nemotron-3-nano-omni,90.3,self-reported,https://arxiv.org/abs/2604.24954,,"Table 7, ChartQA Test split, reasoning-on mode."
 phi-3-5-vision-4-2b,81.8,self-reported,https://huggingface.co/microsoft/Phi-3.5-vision-instruct,,test split

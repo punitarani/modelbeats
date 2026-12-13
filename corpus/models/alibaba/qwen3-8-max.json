@@ -121,6 +121,13 @@
       "sourceUrl": "https://www.vals.ai/benchmarks/terminal-bench-science",
       "evaluatedAt": "2026-12-03",
       "notes": "Terminal-Bench-Science, Vals AI independent run (mini-swe-agent harness; ±4.21); #20 of 50 on the Vals board (updated 2026-12-03). Vals' Qwen 3.8 Max page lists the same 14.29% with Alibaba as default provider and no fallback model."
+    },
+    {
+      "benchmarkSlug": "gpqa",
+      "score": 92.7,
+      "source": "independent",
+      "sourceUrl": "https://epoch.ai/models/qwen-3-8-max",
+      "notes": "GPQA Diamond, Epoch AI's independent capability evaluation (xhigh effort); exact value from Epoch's benchmarks.csv data download (0.9268, qwen3.8-max_xhigh); the model page shows 93%. Run date not shown in the CSV excerpt, so evaluatedAt is left blank."
     }
   ]
 }
