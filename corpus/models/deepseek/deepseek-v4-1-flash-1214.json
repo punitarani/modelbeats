@@ -1,0 +1,64 @@
+{
+  "name": "DeepSeek-V4.1-Flash-1214",
+  "org": "DeepSeek",
+  "family": "DeepSeek-V4",
+  "slug": "deepseek-v4-1-flash-1214",
+  "releaseDate": "2026-12-14",
+  "status": "released",
+  "openness": "open-weights",
+  "license": "MIT",
+  "paramsB": 552,
+  "activeParamsB": 16,
+  "archClass": "moe",
+  "archDisplay": "552B sparse MoE, 40-layer causal encoder-decoder (1 shared + 384 routed experts, 6 routed active per token), ~8B active in prefill / 16B in decode, ~890 bytes/token global KV cache (about 1/4 of V4-Flash); natively multimodal (image+text in, text out); ~45T multimodal pre-training tokens",
+  "ctxK": 1000,
+  "modalities": [
+    "text",
+    "vision"
+  ],
+  "langCount": null,
+  "capabilities": {
+    "reasoning": true,
+    "coding": true,
+    "vision": true,
+    "functionCalling": true,
+    "toolUse": true,
+    "agentic": true
+  },
+  "apiAvailable": true,
+  "price": {
+    "input": 0.3,
+    "output": 1.2,
+    "provider": "DeepSeek"
+  },
+  "links": {
+    "hf": "deepseek-ai/DeepSeek-V4.1-Flash-1214",
+    "docs": "https://api-docs.deepseek.com/news/news261214/"
+  },
+  "note": "DeepSeek's December 14, 2026 checkpoint of V4.1-Flash, aimed at long-horizon agent work: the same 552B-backbone causal encoder-decoder MoE as the 1017 checkpoint (about 8B active in prefill, 16B in decode, native image input, 1M context), released as open weights under MIT. Its Hugging Face repo has the same deepseek_v41 config and an identical safetensors parameter breakdown to 1017's (HF reports 763B because it counts the packed FP8/int8 tensors), so paramsB stays at DeepSeek's stated 552B. The deepseek-flash API alias and the legacy V4-Flash names now serve it at unchanged prices ($0.30/$1.20 peak, half off-peak). DeepSeek says it cuts tool-call round trips with parallel tool calling at comparable output length, and reports gains over 1017 on every row of its table (Terminal-Bench 4.1 61.1 vs 39.2, Terminal-Bench Science 46.5 vs 11.3, SWE-sweep 13.1 vs 4.9, THU-ResearchMath 65.7 vs 42.7). NOT FILED: Terminal-Bench 4.1 (61.1) is a newer version than the terminal-bench-4 column; OSWorld V2.1 (83.3) is DeepSeek's run on an 82-task offline subset, not the corpus OSWorld 2.0 set; SWE-sweep and THU-ResearchMath (a private 65-problem Tsinghua set) have no corpus column; Internal-RSI-Infra-Bench and Internal-Ascend-Kernel-Bench are internal.",
+  "quants": [],
+  "vramQ4Gb": null,
+  "vramFp16Gb": null,
+  "tps4090": null,
+  "tpsNote": null,
+  "effortLabel": null,
+  "isDefaultConfig": true,
+  "isBestConfig": true,
+  "specSources": {
+    "releaseDate": "https://api-docs.deepseek.com/news/news261214/",
+    "paramsB/activeParamsB/ctxK/arch": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash/raw/main/README.md (1214 ships the same deepseek_v41 config and safetensors layout as 1017: https://huggingface.co/api/models/deepseek-ai/DeepSeek-V4.1-Flash-1214)",
+    "license": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214/raw/main/README.md",
+    "price": "https://api-docs.deepseek.com/quick_start/pricing/",
+    "openness": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214/raw/main/README.md"
+  },
+  "results": [
+    {
+      "benchmarkSlug": "terminal-bench-science",
+      "score": 46.5,
+      "source": "self-reported",
+      "sourceUrl": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214/raw/main/README.md",
+      "evaluatedAt": "2026-12-14",
+      "notes": "DS-V4.1-Flash-1214 column of the comparison table on the deepseek-ai Hugging Face model card (recommended sampling temperature 1.0, top_p 1.0). Terminal-Bench Science 0.1 with the Claude Code harness; the same table gives 1017 11.3."
+    }
+  ]
+}
