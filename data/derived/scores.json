@@ -1,5 +1,5 @@
 {
-  "computedFor": "2026-12-15",
+  "computedFor": "2026-12-16",
   "models": [
     {
       "slug": "abab6-5",
@@ -1487,6 +1487,22 @@
         "math": 48.9,
         "vision": null,
         "agents": 46.7
+      }
+    },
+    {
+      "slug": "coze-2-2-turbo",
+      "overallIndex": 1000,
+      "rankOverall": null,
+      "ranked": false,
+      "arenaElo": null,
+      "categoryIdx": {
+        "human-preference": null,
+        "knowledge": null,
+        "reasoning": null,
+        "coding": null,
+        "math": null,
+        "vision": null,
+        "agents": null
       }
     },
     {
@@ -9471,6 +9487,22 @@
         "math": null,
         "vision": 95.8,
         "agents": 87.7
+      }
+    },
+    {
+      "slug": "seed-2-2-turbo",
+      "overallIndex": 1000,
+      "rankOverall": null,
+      "ranked": false,
+      "arenaElo": null,
+      "categoryIdx": {
+        "human-preference": null,
+        "knowledge": null,
+        "reasoning": null,
+        "coding": null,
+        "math": null,
+        "vision": null,
+        "agents": null
       }
     },
     {

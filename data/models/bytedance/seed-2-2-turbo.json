@@ -1,0 +1,45 @@
+{
+  "slug": "seed-2-2-turbo",
+  "name": "Seed 2.2 Turbo",
+  "orgSlug": "bytedance",
+  "familySlug": "doubao-seed",
+  "releaseDate": "2026-12-15",
+  "status": "released",
+  "predecessor": "seed-2-1-pro",
+  "openness": "closed",
+  "license": "Proprietary",
+  "paramsB": null,
+  "activeParamsB": null,
+  "archClass": "dense",
+  "archDisplay": "Proprietary deep-thinking model, architecture undisclosed; 1024K context, 256K max output",
+  "ctxK": 1024,
+  "modalities": [
+    "text",
+    "vision",
+    "video",
+    "audio"
+  ],
+  "langCount": null,
+  "capabilities": {
+    "reasoning": true,
+    "coding": true,
+    "vision": true,
+    "functionCalling": true,
+    "toolUse": true,
+    "agentic": true
+  },
+  "apiAvailable": true,
+  "price": null,
+  "links": {
+    "docs": "https://ark.volcengine.com/models/doubao-seed-2-2-turbo.md"
+  },
+  "note": "ByteDance's new-generation Seed model, listed as a new release (model ID doubao-seed-2-2-turbo-261215) in Volcano Ark's December 2026 model release announcements and dated by its 261215 ID stamp. ByteDance positions it for general agents, office and knowledge work (research, data analysis, long-document delivery) and multimodal understanding, with text, image, video and audio input (audio is new versus Seed 2.1). The Ark model list gives a 1024K context window, 256K max output and 256K max chain of thought. Turbo is the only 2.2 tier announced so far; no Seed 2.2 Pro is listed. Price: Ark lists only CNY rates (3 yuan input / 15 yuan output per million tokens, half that on the low-latency tier), so price stays null under the corpus's CNY-only rule. Spec-only: ByteDance published no benchmark scores with the listing.",
+  "quants": [],
+  "vramQ4Gb": null,
+  "vramFp16Gb": null,
+  "tps4090": null,
+  "tpsNote": null,
+  "effortLabel": null,
+  "isDefaultConfig": true,
+  "isBestConfig": true
+}
