@@ -97,6 +97,14 @@
       "sourceUrl": "https://artificialanalysis.ai/models/minimax-m4",
       "evaluatedAt": "2026-12-03",
       "notes": "MMMU-Pro, Artificial Analysis independent run of MiniMax-M4 (Max), as listed on AA's model page ('MMMU-Pro (81%)'); AA shows integers. Same convention as the other AA MMMU-Pro rows (e.g. GLM-5.4, Step 3.7 Flash)."
+    },
+    {
+      "benchmarkSlug": "arena",
+      "score": 1458,
+      "source": "independent",
+      "sourceUrl": "https://arena.ai/leaderboard/chat/text/models/minimax-m4-mzi8",
+      "evaluatedAt": "2026-12-15",
+      "notes": "Text Arena row 'MiniMax-M4', 1,458 ± 12 with 2,912 votes, #74 of 430 (rank spread 46-102). Board dated Dec 15 2026; the row carries no Preliminary marker. No arena row in the corpus before."
     }
   ],
   "predecessor": null
