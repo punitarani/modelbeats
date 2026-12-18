@@ -1,5 +1,5 @@
 {
-  "computedFor": "2026-12-17",
+  "computedFor": "2026-12-18",
   "models": [
     {
       "slug": "abab6-5",
@@ -6541,6 +6541,38 @@
         "reasoning": 54,
         "coding": 72,
         "math": 52.9,
+        "vision": null,
+        "agents": null
+      }
+    },
+    {
+      "slug": "mistral-5-flash",
+      "overallIndex": 1000,
+      "rankOverall": null,
+      "ranked": false,
+      "arenaElo": null,
+      "categoryIdx": {
+        "human-preference": null,
+        "knowledge": null,
+        "reasoning": null,
+        "coding": null,
+        "math": null,
+        "vision": null,
+        "agents": null
+      }
+    },
+    {
+      "slug": "mistral-5-nano",
+      "overallIndex": 1000,
+      "rankOverall": null,
+      "ranked": false,
+      "arenaElo": null,
+      "categoryIdx": {
+        "human-preference": null,
+        "knowledge": null,
+        "reasoning": null,
+        "coding": null,
+        "math": null,
         "vision": null,
         "agents": null
       }
