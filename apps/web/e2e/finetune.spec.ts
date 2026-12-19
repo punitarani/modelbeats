@@ -8,8 +8,8 @@ test.describe('fine-tune selector', () => {
     await expect(page.getByTestId('finetune-count')).toHaveText(
       /^\d+ fit your hardware · of \d+ trainable$/,
     )
-    // rank-eligible models lead (D20 order); the default RTX 4090 keeps QLoRA-able mid-sizers
-    await expect(page.getByTestId('finetune-row').first()).toContainText('Qwen3.8-27B')
+    // rank-eligible models lead (D20 order); the default RTX 4090 keeps QLoRA-able mid-sizers (Muse Glimmer 1.5, 29.6B, leads)
+    await expect(page.getByTestId('finetune-row').first()).toContainText('Muse Glimmer 1.5')
     await expect(page.getByTestId('finetune-capacity')).toHaveText('1 × 24 GB = 24 GB usable')
   })
 
@@ -130,7 +130,7 @@ test.describe('fine-tune selector', () => {
     await gotoHydrated(page, '/finetune')
     await pickOption(page, 'finetune-ctx', '≥ 1M tokens')
     await expect(page).toHaveURL(/ctx=1000/)
-    await expect(page.getByTestId('finetune-count')).toHaveText(/^4 fit your hardware/)
+    await expect(page.getByTestId('finetune-count')).toHaveText(/^6 fit your hardware/)
   })
 
   test('All mode surfaces non-fitting big models with a won’t-fit verdict', async ({ page }) => {

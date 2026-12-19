@@ -1,0 +1,48 @@
+{
+  "slug": "gemini-helium",
+  "name": "Gemini Helium",
+  "orgSlug": "google",
+  "familySlug": "gemini-4",
+  "releaseDate": "2026-12-18",
+  "status": "released",
+  "predecessor": "gemini-4-hydrogen",
+  "openness": "closed",
+  "license": "Proprietary",
+  "paramsB": null,
+  "activeParamsB": null,
+  "archClass": "dense",
+  "archDisplay": "Proprietary model adapted from Gemini 4 Hydrogen; architecture and parameter count undisclosed; unified 1M-token context",
+  "ctxK": 1000,
+  "modalities": [
+    "text",
+    "vision",
+    "audio",
+    "video"
+  ],
+  "langCount": null,
+  "capabilities": {
+    "reasoning": true,
+    "coding": true,
+    "vision": true,
+    "functionCalling": true,
+    "toolUse": true,
+    "agentic": true
+  },
+  "apiAvailable": true,
+  "price": {
+    "input": 1.5,
+    "output": 7.5
+  },
+  "links": {
+    "docs": "https://aistudio.google.com/docs/whats-new-gemini-helium"
+  },
+  "note": "Google DeepMind's successor to Gemini 4 Hydrogen for high-volume work, released Dec 18, 2026 to the Gemini API (free and paid tiers), AI Studio, Antigravity, Gemini for business, the Gemini app and AI Mode. The model card says it is 'adapted from Gemini 4 Hydrogen' and AI Studio says it 'succeeds' Hydrogen, so Hydrogen is its predecessor; Hydrogen has no shutdown date yet and stays released. Same $1.50/$7.50 per Mtok as Hydrogen ($0.075 cached input), unified 1,048,576-token window, five thinking levels (minimal, low, medium, high default, xhigh); inputs are text, images, audio and video. The one filed row is the model card's Terminal-Bench Science (native harness) 61.0; the same table lists Hydrogen at 52.9 there, while Hydrogen's own November card row (51.4) stays as filed. NOT FILED: Terminal-Bench 4.1 cheating-adjusted 60.0, Agents' Last Exam v1.1 74.3, AutomationBench v1.5 pass^5 52.0 and Video-MME-v2 64.6 (newer versions than the corpus columns); HLE-Diamond 64.7 (subset); AA Index v5.1 55, SWE-sweep 9.1 (mini-SWE) / 18.9 (Antigravity CLI), MKA 53.8 and GraphWalks 86.8 (no corpus column); and, from the blog, AA-Briefcase v1.1 1,753 (excluded re-based scale), Code Arena WebDev 1,755 and Agent Arena 1,284 (no corpus column), TrustyWebBench (internal).",
+  "quants": [],
+  "vramQ4Gb": null,
+  "vramFp16Gb": null,
+  "tps4090": null,
+  "tpsNote": null,
+  "effortLabel": null,
+  "isDefaultConfig": true,
+  "isBestConfig": true
+}
