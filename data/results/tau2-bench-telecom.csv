@@ -1,4 +1,5 @@
 model_slug,score,source,source_url,evaluated_at,notes
+bienenelfe-mini,82.5,self-reported,https://huggingface.co/Aleph-Alpha/Bienenelfe-Mini,2026-12-12,τ²-Bench Telecom. Model card post-training table; Aleph Alpha's own harnesses at the highest reasoning setting.
 claude-haiku-4-5,83,self-reported,https://www.anthropic.com/news/claude-haiku-4-5,2025-10-15,False positive from an automated scanner misreading routine repeated-trial averaging language.
 claude-opus-4-5,98.2,self-reported,https://www.vellum.ai/blog/claude-opus-4-6-benchmarks,2025-11-24,Cross-confirmed at 0.982 on the independent llm-stats.com Tau2-Telecom leaderboard (https://llm-stats.com/benchmarks/tau2-telecom).
 claude-opus-4-5-high,98.2,self-reported,https://www.anthropic.com/news/claude-opus-4-5,2025-11-24,"τ2-bench Telecom domain, from the official launch-page table and system card Table 2.3.A. (τ2-bench Retail 88.9% was also reported but has no matching taxonomy slug — mapping it to the generic 'tau-bench' slug would conflate it with the original, easier TAU-bench used for Opus 4/Sonnet 4/Opus 4.1, so it was left out.)"

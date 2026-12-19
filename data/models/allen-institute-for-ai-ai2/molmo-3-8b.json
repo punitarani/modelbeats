@@ -1,0 +1,46 @@
+{
+  "slug": "molmo-3-8b",
+  "name": "Molmo 3 8B",
+  "orgSlug": "allen-institute-for-ai-ai2",
+  "familySlug": "molmo-3",
+  "releaseDate": "2026-12-03",
+  "status": "released",
+  "predecessor": null,
+  "openness": "open-weights",
+  "license": "Apache 2.0",
+  "paramsB": 8.7,
+  "activeParamsB": null,
+  "archClass": "dense",
+  "archDisplay": "Dense transformer (Qwen3-8B LLM decoder + SigLIP 2 so400m vision encoder, with pointing and segmentation heads)",
+  "ctxK": 16,
+  "modalities": [
+    "text",
+    "vision",
+    "video"
+  ],
+  "langCount": 1,
+  "capabilities": {
+    "reasoning": false,
+    "coding": false,
+    "vision": true,
+    "functionCalling": false,
+    "toolUse": false,
+    "agentic": false
+  },
+  "apiAvailable": false,
+  "price": null,
+  "links": {
+    "hf": "allenai/Molmo3-8B",
+    "gh": "allenai/molmo3",
+    "docs": "allenai.org/blog/molmo3"
+  },
+  "note": "Ai2's December 3, 2026 open vision-language model (the last of its 'Beyond the Model' releases), adding 3D grounding, depth, surface normals, multi-view pointing and segmentation to Molmo 2's image and video understanding. Starts from Qwen3-8B and SigLIP 2. Weights are Apache 2.0, but Ai2 notes some training data is restricted to academic/non-commercial research use. Molmo 3 is a new family, so predecessor is null (Molmo 2 is a separate family). Context is the text decoder's 16,384 max_position_embeddings (config.json); paramsB is the fp32 checkpoint total_size (34,780,712,960 bytes) divided by 4. No hosted API. Rows are the general image-QA columns of the tech report's Table 51 (Ai2's own runs). Not filed: InfographicVQA, RealWorldQA, CountBenchQA, PixMo-Count, MuirBench, MMIU, BLINK, the video tables, and the paper's 3D, depth, normal, pointing, segmentation and robotics benchmarks, which have no corpus column.",
+  "quants": [],
+  "vramQ4Gb": null,
+  "vramFp16Gb": null,
+  "tps4090": null,
+  "tpsNote": null,
+  "effortLabel": null,
+  "isDefaultConfig": true,
+  "isBestConfig": true
+}

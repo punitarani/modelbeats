@@ -1,0 +1,59 @@
+{
+  "name": "INTELLECT-4",
+  "org": "Prime Intellect",
+  "family": "INTELLECT",
+  "releaseDate": "2026-12-18",
+  "status": "released",
+  "openness": "open-weights",
+  "license": "MIT",
+  "paramsB": 284,
+  "activeParamsB": 13,
+  "archClass": "moe",
+  "archDisplay": "DeepSeek-V4-Flash MoE (284B total / 13B active) post-trained by Prime Intellect as a native recursive language model for long-horizon agentic work; 1M-token context; MXFP8 and BF16 weights",
+  "ctxK": 1000,
+  "modalities": [
+    "text"
+  ],
+  "langCount": null,
+  "capabilities": {
+    "reasoning": true,
+    "coding": true,
+    "vision": false,
+    "functionCalling": true,
+    "toolUse": true,
+    "agentic": true
+  },
+  "apiAvailable": true,
+  "price": null,
+  "links": {
+    "hf": "PrimeIntellect/INTELLECT-4",
+    "docs": "https://www.primeintellect.ai/blog/intellect-4"
+  },
+  "note": "Prime Intellect's Dec 18, 2026 open-weights model (MIT): DeepSeek-V4-Flash-Base post-trained end to end on its Model Factory stack (SFT plus 1,130 asynchronous RL steps on 456 B200s), trained to act by writing Python in a persistent kernel inside its Prime Agent harness. Text only, 1M context, reasoning efforts low/high/max. Served on Prime Inference and OpenRouter, but Prime Intellect publishes no per-token price on its own pages, so price stays null. The one filed row is DeepSWE 1.1 58.0 from the model card, run in its native Prime Agent harness at max effort (DeepSeek-V4-Flash-0731 54.4 in its own harness). NOT FILED: AutomationBench v1.0.6 74.5 (above the column's bounds), Terminal-Bench 2.1 81.0 (Prime Agent harness, no Terminus figure), GDP.pdf 1.0 16.3 (reads LiteParse-extracted text, a non-standard setting), HLE-Diamond text-only 68.3 (subset), PI-AutomationBench and PI-OfficeQA v2 (Prime Intellect's audited variants), and SWE-sweep, ProgramBench, EnterpriseOps-Gym, APEX-Agents 1.1, RuneScapeBench, FutureSim and GameDevBench (no corpus column).",
+  "specSources": {
+    "releaseDate": "https://www.primeintellect.ai/blog/intellect-4",
+    "license": "https://huggingface.co/PrimeIntellect/INTELLECT-4",
+    "paramsB": "https://huggingface.co/PrimeIntellect/INTELLECT-4",
+    "activeParamsB": "https://huggingface.co/PrimeIntellect/INTELLECT-4",
+    "ctxK": "https://huggingface.co/PrimeIntellect/INTELLECT-4",
+    "modalities": "https://huggingface.co/PrimeIntellect/INTELLECT-4"
+  },
+  "results": [
+    {
+      "benchmarkSlug": "deepswe",
+      "score": 58.0,
+      "source": "self-reported",
+      "sourceUrl": "https://huggingface.co/PrimeIntellect/INTELLECT-4",
+      "evaluatedAt": "2026-12-18",
+      "notes": "DeepSWE 1.1, INTELLECT-4 model card table, run in its native Prime Agent (RLM) harness at max reasoning effort."
+    }
+  ],
+  "quants": [],
+  "vramQ4Gb": null,
+  "vramFp16Gb": null,
+  "tps4090": null,
+  "tpsNote": null,
+  "effortLabel": null,
+  "isDefaultConfig": true,
+  "isBestConfig": true
+}

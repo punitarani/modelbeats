@@ -1,0 +1,47 @@
+{
+  "slug": "ling-3-2-air",
+  "name": "Ling-3.2-air",
+  "orgSlug": "inclusionai",
+  "familySlug": "ling-3-2",
+  "releaseDate": "2026-11-24",
+  "status": "released",
+  "predecessor": null,
+  "openness": "open-weights",
+  "license": "MIT",
+  "paramsB": 124,
+  "activeParamsB": 5.5,
+  "archClass": "hybrid",
+  "archDisplay": "Native multimodal hybrid-linear MoE (same architecture as Ling-3.0-flash-VL): 35 KDA + 7 Gated MLA layers (5:1), 2 dense layers, 512 routed / 1 shared / 8 active experts, hidden 2560",
+  "ctxK": 1000,
+  "modalities": [
+    "text",
+    "vision",
+    "video"
+  ],
+  "langCount": null,
+  "capabilities": {
+    "reasoning": true,
+    "coding": true,
+    "vision": true,
+    "functionCalling": true,
+    "toolUse": true,
+    "agentic": true
+  },
+  "apiAvailable": false,
+  "price": null,
+  "links": {
+    "hf": "inclusionAI/Ling-3.2-air",
+    "docs": "https://developer.ant-ling.com/en/docs/getting-started/changelog"
+  },
+  "note": "inclusionAI's smaller Ling 3.2 model, open-sourced under MIT on Nov 24, 2026 (Ant changelog v2.0.7: 124B total / 5.5B active, 1M context, text, image and video input); found Dec 8. The changelog lists no API launch, so apiAvailable is false. Filed from the text of the Hugging Face card: Terminal-Bench 4.0 27 (up from 0 for its predecessor; harness not stated). NOT FILED: AutomationBench-AA 61, AA-Briefcase v1.1 Elo 1340 (re-based AA scale), Artificial Analysis Intelligence Index v5.0.1 23, Harvey LAB-AA v1.1 (87.7% criterion pass rate; no column), and GDP.pdf all-pass 16 (metric not confirmed to match the gdp-pdf column). One benchmark keeps it unranked.",
+  "quants": [
+    "FP8"
+  ],
+  "vramQ4Gb": null,
+  "vramFp16Gb": null,
+  "tps4090": null,
+  "tpsNote": null,
+  "effortLabel": null,
+  "isDefaultConfig": true,
+  "isBestConfig": true
+}

@@ -2,4 +2,5 @@ model_slug,score,source,source_url,evaluated_at,notes
 claude-fable-5-1,69,self-reported,https://anthropic.com/claude-opus-5-5-system-card,2026-09-22,"Claude Fable 5.1 column, Claude Opus 5.5 System Card."
 claude-opus-5,66.9,self-reported,https://anthropic.com/claude-opus-5-5-system-card,2026-09-22,"Claude Opus 5 column, Claude Opus 5.5 System Card."
 claude-opus-5-5,67.7,self-reported,https://anthropic.com/claude-opus-5-5-system-card,2026-09-22,Claude Opus 5.5 System Card.
+solar-mini-4-5,69.9,self-reported,https://www.upstage.ai/blog/en/solar-mini-4-5,2026-12-03,"Solar Mini 4.5 bar of Upstage's 'Introducing Solar Mini 4.5' blog (Dec 3, 2026), Upstage's own run against Qwen3.8-27B, Inkling 2 Mini and Nemotron 3.5 Super; no effort level stated (Upstage says final scores follow on Dec 8). OfficeQA Pro."
 step-5-preview,60.3,self-reported,https://www.stepfun.com/step-5-preview,2026-09-20,Step 5 Preview (High effort) column of the official launch table.

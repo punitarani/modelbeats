@@ -1,0 +1,47 @@
+{
+  "slug": "mistral-5-flash",
+  "name": "Mistral 5 Flash",
+  "orgSlug": "mistral-ai",
+  "familySlug": "mistral-5",
+  "releaseDate": "2026-12-17",
+  "status": "preview",
+  "predecessor": null,
+  "openness": "open-weights",
+  "license": "Mistral Ecosystem Open-Weight 5 License (modified MIT; model hosters and large companies need a commercial agreement)",
+  "paramsB": 422.1,
+  "activeParamsB": 24.1,
+  "archClass": "moe",
+  "archDisplay": "422.1B-total/24.1B-active MoE with a 1.6B vision encoder, jointly pretrained with NVIDIA through the Nemotron Coalition and post-trained by Mistral; 1M-token context, 256K max output",
+  "ctxK": 1000,
+  "modalities": [
+    "text",
+    "vision"
+  ],
+  "langCount": null,
+  "capabilities": {
+    "reasoning": true,
+    "coding": true,
+    "vision": true,
+    "functionCalling": true,
+    "toolUse": true,
+    "agentic": true
+  },
+  "apiAvailable": true,
+  "price": {
+    "input": 0.21,
+    "output": 0.6
+  },
+  "links": {
+    "hf": "mistralai/NemoChonk-Flash-422B-A24B-Preview",
+    "docs": "https://docs.mistral.ai/models/mistral-5-flash"
+  },
+  "note": "Mistral's December 17, 2026 public preview of the Mistral 5 family (nicknamed the NemoChonks). Flash is the larger of the two, built for agentic and coding workloads; Mistral's post cites 40.4 on the Artificial Analysis Intelligence Index. The docs list it as mistral-5-flash (mistral-5-0-flash), 422.1B total / 24.1B active parameters with a 1.6B vision encoder, 1M context and 256K max output. Preview API price is $0.21 input / $0.025 cached input / $0.6 output per Mtok. Not filed: the card's benchmark tables are Artificial Analysis Intelligence Index v5.0.2 and Cyber Index components run on AA's harness (AA-Briefcase v1.1 is an excluded launch figure; AutomationBench-AA, GDP.pdf all-pass, Terminal-Bench-Science, CWE-Bench-AA and CyberGym-E2E are AA variants not comparable with the lab- or Collinear-reported columns; FrontierCode 2.0, Terminal-Bench 4.1, CritPt v2 Hard, AA-Omniscience, HLE-Diamond and DeepsecBench have no corpus column), plus Mistral's internal and Surge AI win-rate evaluations. Spec-only, so unranked. Predecessor is null: Mistral 5 is a new family, not a Mistral Large successor.",
+  "quants": [],
+  "vramQ4Gb": null,
+  "vramFp16Gb": null,
+  "tps4090": null,
+  "tpsNote": null,
+  "effortLabel": null,
+  "isDefaultConfig": true,
+  "isBestConfig": true
+}

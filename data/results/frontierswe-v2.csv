@@ -5,3 +5,4 @@ claude-fable-5-2,69.9,self-reported,https://www.anthropic.com/claude-fable-and-m
 claude-opus-5-5,62.3,self-reported,https://anthropic.com/claude-opus-5-5-system-card,2026-09-22,Claude Opus 5.5 System Card §8.7.
 gemini-4-argon,55,self-reported,https://deepmind.google/models/gemini/,2026-09-30,Google DeepMind Gemini 4 Argon evaluation table.
 gemini-4-carbon,61.2,self-reported,https://deepmind.google/models/gemini/,2026-10-28,FrontierSWE 2; methodology: reported from Proximal's official public leaderboard. Google DeepMind Gemini 4 Carbon evaluation table.
+minimax-m4,38.8,self-reported,https://github.com/MiniMax-AI/MiniMax-M4/raw/main/docs/MiniMax_M4_Technical_Report.pdf,2026-12-03,"MiniMax-M4 column of Table 2 in MiniMax's M4 technical report (Dec 3, 2026), Max reasoning effort, temperature 1.0, top-p 0.95. Frontier SWE-v2, evaluated internally by MiniMax."

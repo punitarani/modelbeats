@@ -4,7 +4,7 @@
   "orgSlug": "openai",
   "familySlug": "gpt-5",
   "releaseDate": "2025-08-07",
-  "status": "released",
+  "status": "deprecated",
   "predecessor": null,
   "openness": "closed",
   "license": "Proprietary (OpenAI API Terms)",
@@ -26,7 +26,7 @@
     "toolUse": true,
     "agentic": true
   },
-  "apiAvailable": true,
+  "apiAvailable": false,
   "price": {
     "input": 15,
     "output": 120
@@ -34,7 +34,7 @@
   "links": {
     "docs": "https://developers.openai.com/api/docs/models/gpt-5-pro"
   },
-  "note": "Top extended-reasoning tier of the GPT-5 family, launched same-day as GPT-5 for $200/mo ChatGPT Pro subscribers (Aug 7, 2025); API access (Responses API only) followed on Oct 6, 2025 at $15/$120 per M tokens, 400K context / 272K max output.",
+  "note": "Top extended-reasoning tier of the GPT-5 family, launched same-day as GPT-5 for $200/mo ChatGPT Pro subscribers (Aug 7, 2025); API access (Responses API only) followed on Oct 6, 2025 at $15/$120 per M tokens, 400K context / 272K max output. Shut down on the API on Dec 11, 2026 (notice Jun 11, 2026; replacement gpt-6.2-sol in pro mode) per OpenAI's deprecations page (developers.openai.com/api/docs/deprecations); the price is its last list price.",
   "quants": [],
   "vramQ4Gb": null,
   "vramFp16Gb": null,

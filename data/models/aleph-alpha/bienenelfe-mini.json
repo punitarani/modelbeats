@@ -1,0 +1,42 @@
+{
+  "slug": "bienenelfe-mini",
+  "name": "Bienenelfe-Mini",
+  "orgSlug": "aleph-alpha",
+  "familySlug": "bienenelfe",
+  "releaseDate": "2026-12-12",
+  "status": "released",
+  "predecessor": null,
+  "openness": "open-weights",
+  "license": "Apache 2.0",
+  "paramsB": 11.9,
+  "activeParamsB": 0.65,
+  "archClass": "moe",
+  "archDisplay": "11.9B MoE (0.65B active/token; 50 MoE layers, 384 routed experts, top-6, 1 shared) with 4:1 sliding-window to full attention; German and English",
+  "ctxK": 262,
+  "modalities": [
+    "text"
+  ],
+  "langCount": 2,
+  "capabilities": {
+    "reasoning": true,
+    "coding": true,
+    "vision": false,
+    "functionCalling": true,
+    "toolUse": true,
+    "agentic": true
+  },
+  "apiAvailable": false,
+  "price": null,
+  "links": {
+    "hf": "Aleph-Alpha/Bienenelfe-Mini"
+  },
+  "note": "Aleph Alpha's December 12, 2026 open-weight English-German MoE, the smallest Bienenelfe model: 11.9B total (11,924,513,024) with 0.65B active, pre-trained with the Bienenelfe 1 recipe at reduced width and post-trained with an updated Bienenelfe 1.1 recipe. Aleph Alpha has renamed its Kolibri models to Bienenelfe (the Bienenelfe-1.1 model card is identical to the Kolibri-1.1 card filed here as Kolibri 1.1); predecessor is null because it is a new, much smaller size class. Apache 2.0, but Aleph Alpha positions it as a research and experimentation model, not for deployment or production. Context is 262,144 tokens native, extendable to 1,048,576, so ctxK is the native length. Self-hosted only, with no hosted API price. Rows are the model card's Bienenelfe-Mini column (Aleph Alpha's own runs at the highest reasoning setting; eval-framework, SWE-bench and Terminal-Bench in Harbor), not the '+OPD' or SFT variants. AIME uses AIME 2026 (EN) as for Kolibri 1.1 (AIME 2025 EN is 82.1). Not filed: IFBench 75.3 (loose-prompt metric), Humanity's Last Exam Diamond 5.4 (subset), German-language rows, base-checkpoint pre-training rows (MMLU 70.9, MMLU-Pro 47.7, HellaSwag 75.7, HumanEval, MBPP; a different checkpoint), and rows with no column (BrowseComp-Plus, SQuAD grounding, LongBench Pro, translation, safety).",
+  "quants": [],
+  "vramQ4Gb": null,
+  "vramFp16Gb": null,
+  "tps4090": null,
+  "tpsNote": null,
+  "effortLabel": null,
+  "isDefaultConfig": true,
+  "isBestConfig": true
+}

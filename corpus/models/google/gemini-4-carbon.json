@@ -127,6 +127,38 @@
       "sourceUrl": "https://arena.ai/leaderboard/chat/text",
       "evaluatedAt": "2026-11-22",
       "notes": "Text Arena row 'Gemini 4 Carbon (High)', 1,527 ±10 with 4,255 votes (#1 overall); ranking updated Nov 22 2026. Board dated Nov 22 2026 (427 models); the row carries no Preliminary marker (Carbon and Hydrogen did on Nov 11). No arena row in the corpus before."
+    },
+    {
+      "benchmarkSlug": "gpqa",
+      "score": 96.5,
+      "source": "independent",
+      "sourceUrl": "https://epoch.ai/models/gemini-4-carbon",
+      "evaluatedAt": "2026-11-02",
+      "notes": "GPQA Diamond, Epoch AI's independent capability evaluation (high thinking); exact value from Epoch's benchmarks.csv data download (0.9653, gemini-4-carbon high); the model page shows 97%."
+    },
+    {
+      "benchmarkSlug": "frontiermath-tier1-3",
+      "score": 90.5,
+      "source": "independent",
+      "sourceUrl": "https://epoch.ai/models/gemini-4-carbon",
+      "evaluatedAt": "2026-11-02",
+      "notes": "FrontierMath Tiers 1-3 (v2), Epoch AI's independent capability evaluation (high thinking); exact value from Epoch's benchmarks.csv data download (0.9053, gemini-4-carbon high); the model page shows 91%."
+    },
+    {
+      "benchmarkSlug": "frontiermath-tier4",
+      "score": 95.1,
+      "source": "independent",
+      "sourceUrl": "https://epoch.ai/models/gemini-4-carbon",
+      "evaluatedAt": "2026-11-02",
+      "notes": "FrontierMath Tier 4 (v2), Epoch AI's independent capability evaluation (high thinking); exact value from Epoch's benchmarks.csv data download (0.9512, gemini-4-carbon high); the model page shows 95%."
+    },
+    {
+      "benchmarkSlug": "mmmu-pro",
+      "score": 89,
+      "source": "independent",
+      "sourceUrl": "https://artificialanalysis.ai/models/gemini-4-carbon",
+      "evaluatedAt": "2026-10-28",
+      "notes": "MMMU-Pro, Artificial Analysis independent run of Gemini 4 Carbon at medium effort (AA's default for this model), as listed on AA's model page ('MMMU-Pro (89%, medium)'); AA shows integers. Same convention as the other AA MMMU-Pro rows (e.g. MiniMax M4, GPT-6.2 Astra)."
     }
   ]
 }

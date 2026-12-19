@@ -40,6 +40,8 @@ minimax-vl-01,68.6,self-reported,https://huggingface.co/MiniMaxAI/MiniMax-VL-01,
 mistral-small-3-1-24b,68.91,self-reported,https://huggingface.co/mistralai/Mistral-Small-3.1-24B-Instruct-2503,,
 mistral-small-3-2-24b,67.09,self-reported,https://huggingface.co/mistralai/Mistral-Small-3.2-24B-Instruct-2506,,Vision benchmark table on the HF model card. Model is vision-capable (modalities include vision) but no vision benchmarks besides MMMU were previously tracked.
 molmo-2-8b,58.9,self-reported,https://arxiv.org/abs/2601.10611,,"MathVista testmini; Molmo2 Technical Report Table 6, Molmo2-8B row."
+molmo-3-4b,57.4,self-reported,https://allenai.org/papers/molmo3,2026-12-03,"MathVista testmini; Molmo3 tech report Table 51 (image benchmarks), Molmo3-4B row."
+molmo-3-8b,62.3,self-reported,https://allenai.org/papers/molmo3,2026-12-03,"MathVista testmini; Molmo3 tech report Table 51 (image benchmarks), Molmo3-8B row."
 molmo-72b,58.6,self-reported,https://arxiv.org/abs/2409.17146,2024-09-25,"MathVista testmini; Molmo Technical Report Table 1, Molmo-72B row."
 nemotron-3-nano-omni,82.8,self-reported,https://arxiv.org/abs/2604.24954,,"Table 7, MathVista-Mini split, reasoning-on mode; corroborated by Table 11's reasoning-budget ablation (82.8 with budget vs 80.3 without)."
 openai-o1,71.8,self-reported,https://www.datacamp.com/blog/o3-openai,2025-04-16,Relayed from OpenAI's o3/o4-mini launch comparison table showing o1's prior score on MathVista Visual Math Reasoning; o1 has vision capability (confirmed already true in corpus).

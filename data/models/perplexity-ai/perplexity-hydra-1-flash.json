@@ -1,0 +1,46 @@
+{
+  "slug": "perplexity-hydra-1-flash",
+  "name": "Perplexity Hydra 1 Flash",
+  "orgSlug": "perplexity-ai",
+  "familySlug": "hydra",
+  "releaseDate": "2026-12-16",
+  "status": "released",
+  "predecessor": null,
+  "openness": "open-weights",
+  "license": "MIT",
+  "paramsB": 321,
+  "activeParamsB": 18,
+  "archClass": "moe",
+  "archDisplay": "GLM-5.3-Flash (321B total, 288 experts per layer with 8 active per token) post-trained with pure RL (rank-32 LoRA, merged) for single- and multi-agent web research; weights ship as merged FP8-GPTQ",
+  "ctxK": 1000,
+  "modalities": [
+    "text"
+  ],
+  "langCount": null,
+  "capabilities": {
+    "reasoning": true,
+    "coding": false,
+    "vision": false,
+    "functionCalling": true,
+    "toolUse": true,
+    "agentic": true
+  },
+  "apiAvailable": true,
+  "price": {
+    "input": 0.15,
+    "output": 0.5
+  },
+  "links": {
+    "hf": "perplexity-ai/hydra-1-flash",
+    "docs": "https://docs.perplexity.ai/docs/agent-api/models"
+  },
+  "note": "Perplexity's first open-weight research model, released December 16, 2026 under MIT on Hugging Face with an Apache-2.0 Rust harness (perplexityai/hydra) and the technical report 'Hydra: Scaling Multi-Agent Reinforcement Learning for Research'. It is GLM-5.3-Flash post-trained with asynchronous RL (rank-32 LoRA, CISPO) so that one or several peers share the same weights, search the web, run JavaScript and coordinate over a shared message board. The architecture is unchanged from the base, so active parameters are GLM-5.3-Flash's 18B; the 321B total is the Hugging Face card's figure (Z.ai's launch post rounds the base to 320B). Perplexity's Agent API and Orchestrator API serve it as perplexity/hydra-1-flash with a 1,048,576-token context, 32,768 max output, $0.15 input / $0.50 output / $0.03 cached input per Mtok, the same list price as the base. Not filed: WANDR (Perplexity's own benchmark, no corpus column; single agent 65.5% mean reward at high effort, 80.6% with four peers), and the Vals AI Legal Research Bench v2 (55.77%) and Finance Agent v2.1 (63.52%) runs cited on the card, which are newer board versions with no corpus column. Spec-only, so unranked. Predecessor is null: GLM-5.3-Flash is its base but sits in another lab's family.",
+  "quants": [],
+  "vramQ4Gb": null,
+  "vramFp16Gb": null,
+  "tps4090": null,
+  "tpsNote": null,
+  "effortLabel": null,
+  "isDefaultConfig": true,
+  "isBestConfig": true
+}

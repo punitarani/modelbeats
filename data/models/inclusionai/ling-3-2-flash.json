@@ -1,0 +1,47 @@
+{
+  "slug": "ling-3-2-flash",
+  "name": "Ling-3.2-flash",
+  "orgSlug": "inclusionai",
+  "familySlug": "ling-3-2",
+  "releaseDate": "2026-11-05",
+  "status": "released",
+  "predecessor": null,
+  "openness": "open-weights",
+  "license": "MIT",
+  "paramsB": 560,
+  "activeParamsB": 25,
+  "archClass": "hybrid",
+  "archDisplay": "Native multimodal hybrid-linear MoE: 63 KDA + 9 Gated MLA layers (7:1), 4 dense layers, 512 routed / 1 shared / 8 active experts, hidden 4096; 262K native positions extended to 1M with YaRN",
+  "ctxK": 1000,
+  "modalities": [
+    "text",
+    "vision",
+    "video"
+  ],
+  "langCount": null,
+  "capabilities": {
+    "reasoning": true,
+    "coding": true,
+    "vision": true,
+    "functionCalling": true,
+    "toolUse": true,
+    "agentic": true
+  },
+  "apiAvailable": true,
+  "price": null,
+  "links": {
+    "hf": "inclusionAI/Ling-3.2-flash",
+    "docs": "https://developer.ant-ling.com/en/docs/getting-started/changelog"
+  },
+  "note": "inclusionAI's native multimodal Ling 3.2 flagship. Ant's changelog (v2.0.6, Nov 5, 2026) records its launch on the Ant Ling chat and API (OpenAI and Anthropic protocols); the MIT-licensed FP8 weights went up on Hugging Face on Dec 7, 2026 (repo creation date), so this entry was added then. 560B total / 25B active, text, image and video in, 1M context. Ant's price page lists CNY 2.00 input / 6.00 output per Mtok (CNY 0.40 cache read); the corpus prices in USD and the USD figures on that page are third-party router rates, so price stays null, as for Ling-3.0-flash. Filed from the text of the Hugging Face card: DeepSWE 72.1 and Terminal-Bench-Science 0.1 19.1. NOT FILED: Artificial Analysis Intelligence Index v5.0.2 33 (no column), AA-Briefcase v1.1 Elo 1534 (re-based AA scale), GDP.pdf 24.8 (the card reports an all-pass rate; not confirmed to be the metric in the corpus's gdp-pdf column), OmniDocBench 1.5 92.1 (no column); the full comparison tables are images. Two benchmarks keep it below the ranking-coverage floor.",
+  "quants": [
+    "FP8"
+  ],
+  "vramQ4Gb": null,
+  "vramFp16Gb": null,
+  "tps4090": null,
+  "tpsNote": null,
+  "effortLabel": null,
+  "isDefaultConfig": true,
+  "isBestConfig": true
+}

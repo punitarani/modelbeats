@@ -1,0 +1,70 @@
+{
+  "name": "Nemotron 3.5 Bolt E2B",
+  "org": "NVIDIA",
+  "orgSlug": "nvidia",
+  "family": "Nemotron 3.5",
+  "familySlug": "nemotron-3-5",
+  "slug": "nemotron-3-5-bolt-e2b",
+  "releaseDate": "2026-12-04",
+  "predecessor": null,
+  "status": "released",
+  "openness": "open-weights",
+  "license": "OpenMDW License 1.1 (base Gemma 4 E2B under Apache-2.0)",
+  "paramsB": 5,
+  "activeParamsB": null,
+  "archClass": "dense",
+  "archDisplay": "Gemma-4-E2B architecture (5B total, 2B effective parameters), post-trained by NVIDIA from Gemma-4-E2B-it; 64K-token context; text in, text out; Q4_K_M 2GB-class release with BF16 reference weights",
+  "ctxK": 64,
+  "modalities": [
+    "text"
+  ],
+  "langCount": null,
+  "capabilities": {
+    "reasoning": true,
+    "coding": false,
+    "vision": false,
+    "functionCalling": true,
+    "toolUse": true,
+    "agentic": true
+  },
+  "apiAvailable": false,
+  "price": null,
+  "links": {
+    "hf": "nvidia/NVIDIA-Nemotron-3.5-Bolt-E2B-2GB",
+    "docs": "https://huggingface.co/nvidia/NVIDIA-Nemotron-3.5-Bolt-E2B-2GB"
+  },
+  "note": "Smallest model in NVIDIA's edge-focused Bolt line, released Dec 4, 2026 on Hugging Face (card: 'Hugging Face 12/4/2026', 'GA (12/4/2026)'): a Gemma-4-E2B post-trained by NVIDIA for local voice and device assistants, personas and embedded interfaces. It ships as a Q4_K_M GGUF (NVIDIA-Nemotron-3.5-Bolt-E2B-2GB) plus BF16 weights (NVIDIA-Nemotron-3.5-Bolt-E2B-BF16) under OpenMDW-1.1. No hosted API or price was confirmed on an NVIDIA page, so apiAvailable is false. Like the Bolt E4B entry, only the Q4_K_M column is filed. NOT FILED: Tau2-Bench (31.27 BF16 / 32.83 Q4; aggregate 'core' board vs the corpus's per-domain tau2 columns), and MultiChallenge, RoleBench Custom, RoleMRC, EQ-Bench v3, Brevity, When2Call, ToolSandbox, IHEval, AgentIF, StructEval-T, InverseIFEval, RULER (64K), LongMemEval, LongBench v2, SysBench, GaRAGe, RAGTruth and RelyToolBench, which have no corpus column. Two benchmarks keep it below the ranking-coverage floor.",
+  "quants": [
+    "4-bit",
+    "GGUF"
+  ],
+  "vramQ4Gb": null,
+  "vramFp16Gb": null,
+  "tps4090": null,
+  "tpsNote": null,
+  "effortLabel": null,
+  "isDefaultConfig": true,
+  "isBestConfig": true,
+  "specSources": {
+    "paramsB/ctxK/license/quants/releaseDate": "https://huggingface.co/nvidia/NVIDIA-Nemotron-3.5-Bolt-E2B-2GB",
+    "architecture": "https://huggingface.co/nvidia/NVIDIA-Nemotron-3.5-Bolt-E2B-2GB"
+  },
+  "results": [
+    {
+      "benchmarkSlug": "bfcl-v3",
+      "score": 62.26,
+      "source": "self-reported",
+      "sourceUrl": "https://huggingface.co/nvidia/NVIDIA-Nemotron-3.5-Bolt-E2B-2GB",
+      "evaluatedAt": "2026-12-04",
+      "notes": "Nemotron-3.5-Bolt-E2B Q4_K_M column of the benchmark table on NVIDIA's Hugging Face model card (reasoning mode); NVIDIA ships this Q4_K_M build, and the BF16 column (62.69) is not filed, matching the Bolt E4B entry. BFCL v3 (Gemma4-E2B-it Q4_K_M 59.74, Qwen3.5-2B Q4_K_M 56.41)."
+    },
+    {
+      "benchmarkSlug": "ifbench",
+      "score": 49.83,
+      "source": "self-reported",
+      "sourceUrl": "https://huggingface.co/nvidia/NVIDIA-Nemotron-3.5-Bolt-E2B-2GB",
+      "evaluatedAt": "2026-12-04",
+      "notes": "Nemotron-3.5-Bolt-E2B Q4_K_M column of the benchmark table on NVIDIA's Hugging Face model card (reasoning mode); the BF16 column (49.08) is not filed, matching the Bolt E4B entry. IFBench (Gemma4-E2B-it Q4_K_M 35.88, Qwen3.5-2B Q4_K_M 46.04)."
+    }
+  ]
+}

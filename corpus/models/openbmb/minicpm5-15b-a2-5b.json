@@ -1,0 +1,61 @@
+{
+  "name": "MiniCPM5-15B-A2.5B",
+  "org": "OpenBMB",
+  "family": "MiniCPM 5",
+  "slug": "minicpm5-15b-a2-5b",
+  "releaseDate": "2026-12-03",
+  "status": "released",
+  "openness": "open-weights",
+  "license": "Apache 2.0",
+  "paramsB": 15,
+  "activeParamsB": 2.5,
+  "archClass": "moe",
+  "archDisplay": "Sparse Mixture-of-Experts for on-device agents: 28 layers (dense first layer, then MoE with 160 routed experts, 16 routed + 1 shared active), GQA 32 Q / 2 KV heads; 15B total / 2.5B active; 512K context",
+  "ctxK": 512,
+  "modalities": [
+    "text"
+  ],
+  "langCount": 2,
+  "capabilities": {
+    "reasoning": true,
+    "coding": true,
+    "vision": false,
+    "functionCalling": true,
+    "toolUse": true,
+    "agentic": true
+  },
+  "apiAvailable": true,
+  "price": null,
+  "links": {
+    "hf": "openbmb/MiniCPM5-15B-A2.5B",
+    "gh": "OpenBMB/MiniCPM",
+    "docs": "https://huggingface.co/openbmb/MiniCPM5-15B-A2.5B"
+  },
+  "note": "OpenBMB's MiniCPM5 MoE for on-device agents, released Dec 3, 2026 (GitHub changelog '[2026.12.03] MiniCPM5-15B-A2.5B is released'). Open weights under Apache 2.0 on Hugging Face and ModelScope, with Base, Midtrain and SFT checkpoints plus GGUF, MLX, GPTQ, LiteRT and a DSpark draft model. 15B total / 2.5B active parameters (Artificial Analysis lists 2.8B active; the card's 2.5B is filed), 524,288-token context, hybrid thinking (on by default) and tool calling; English and Chinese. Hosted on OpenBMB's MiniCPM platform (platform.modelbest.cn), which prices in platform credits rather than a USD list price, so price is null. Spec-only and unranked: the 36-benchmark comparison is published only as an image on the card and GitHub README, so its figures are not filed until they can be read from a primary text source. Also not filed: AA Intelligence Index v5.0.2 11 (no column), CMO 2026 finals 123/126 (official gold certification) and IMO 2026 32 (self-evaluated; gold cutoff 29), which have no columns.",
+  "quants": [
+    "GGUF",
+    "MLX 4-bit",
+    "GPTQ 4-bit"
+  ],
+  "vramQ4Gb": null,
+  "vramFp16Gb": null,
+  "tps4090": null,
+  "tpsNote": null,
+  "effortLabel": null,
+  "isDefaultConfig": true,
+  "isBestConfig": true,
+  "specSources": {
+    "releaseDate": "https://github.com/OpenBMB/MiniCPM",
+    "paramsB": "https://huggingface.co/openbmb/MiniCPM5-15B-A2.5B",
+    "activeParamsB": "https://huggingface.co/openbmb/MiniCPM5-15B-A2.5B",
+    "ctxK": "https://huggingface.co/openbmb/MiniCPM5-15B-A2.5B",
+    "langCount": "https://huggingface.co/openbmb/MiniCPM5-15B-A2.5B",
+    "capabilities": "https://huggingface.co/openbmb/MiniCPM5-15B-A2.5B",
+    "status": "https://github.com/OpenBMB/MiniCPM"
+  },
+  "aliases": [
+    "MiniCPM5-15B-A2.5B"
+  ],
+  "results": [],
+  "predecessor": null
+}
