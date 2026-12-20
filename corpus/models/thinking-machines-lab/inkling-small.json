@@ -138,6 +138,14 @@
       "sourceUrl": "https://www.vals.ai/benchmarks/fabv2",
       "evaluatedAt": "2026-10-12",
       "notes": "Vals Finance Agent v2, Vals AI independent run (dealbreaker-gated partial credit, mean of 3 runs, test split); #55 of 78 on the Vals board."
+    },
+    {
+      "benchmarkSlug": "arena",
+      "score": 1405,
+      "source": "independent",
+      "sourceUrl": "https://arena.ai/leaderboard/chat/text/models/inkling-small-p0sn",
+      "evaluatedAt": "2026-11-22",
+      "notes": "Text Arena row 'Inkling-Small', 1,405 ±5 with 37,427 votes (#166 of 427); ranking updated Nov 22 2026. Board dated Nov 22 2026 (427 models); the model page carries no Preliminary marker. No arena row in the corpus before (missed by the Nov 24 and 25 runs)."
     }
   ]
 }

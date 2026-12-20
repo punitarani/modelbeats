@@ -1,0 +1,87 @@
+{
+  "name": "Step 5",
+  "org": "StepFun",
+  "family": "Step",
+  "slug": "step-5",
+  "releaseDate": "2026-12-01",
+  "status": "released",
+  "openness": "closed",
+  "license": "Proprietary (API only; StepFun says open weights are coming)",
+  "paramsB": 600,
+  "activeParamsB": 27,
+  "archClass": "moe",
+  "archDisplay": "Sparse MoE, 600B total / 27B active, 1M-token context, text/image/video input; reasoning effort tiers",
+  "ctxK": 1000,
+  "modalities": [
+    "text",
+    "vision",
+    "video"
+  ],
+  "langCount": null,
+  "capabilities": {
+    "reasoning": true,
+    "coding": true,
+    "vision": true,
+    "functionCalling": true,
+    "toolUse": true,
+    "agentic": true
+  },
+  "apiAvailable": true,
+  "price": {
+    "input": 1.0,
+    "output": 2.7,
+    "provider": "StepFun",
+    "effectiveAt": "2026-12-01"
+  },
+  "links": {
+    "docs": "https://platform.stepfun.ai/docs/en/guides/models/step-5"
+  },
+  "note": "StepFun's flagship for agentic work and the upgrade of Step 5 Preview, launched on StepFun's X account on Dec 1, 2026 (Beijing time; 'Step 5 is now available'), a few hours after StepFun said it was live on Command Code on Nov 30; the launch page (stepfun.com/step-5) says 'Today, we're releasing' but prints no date. It ran anonymously on Qoder as 'HungerG' the week before. API only for now: the launch post says 'Open weights are coming.' Same shape as Preview: 600B total / 27B active sparse MoE, 1M-token context, 64K max output, text/image/video input. Same price as Preview, $1.00/$2.70 per Mtok ($0.10 cache hit). Rows are from the launch page, which states no effort level. The DeepSWE 74.8 uses the mini-swe-agent harness under the official DeepSWE settings; StepFun says Preview's earlier 67.7 (the Preview row on file) used the swe-agent harness and re-scores Preview at 62.0 under mini-swe-agent, so the two rows are not like for like. NOT FILED: Terminal-Bench 4.1 44.4 (newer version than the terminal-bench-4 column); FrontierCode-AA 2.0 25.1, AutomationBench-AA 65.5 and AA-Briefcase v1.1 Elo 1,479 (Artificial Analysis variants); AA Intelligence Index 40 (no column); ExploitBench 65.24 (StepFun's internal AutoNudge run with a 300-turn budget, not the standard setting); ExploitGym 19.91 (estimated six-hour budget, no column); SWE-Sweep 3.88 (no column); Terminal-Bench 4.0 12-task ML subset 63.9 and RSI Bench 39-task subset 10.7 (subsets); and StepFun's internal Office Core, DeskWork Arena, internal SWE and Frontier AI R&D figures.",
+  "quants": [],
+  "vramQ4Gb": null,
+  "vramFp16Gb": null,
+  "tps4090": null,
+  "tpsNote": null,
+  "effortLabel": null,
+  "isDefaultConfig": true,
+  "isBestConfig": true,
+  "specSources": {
+    "releaseDate": "https://x.com/StepFun_ai/status/2127593712020799889",
+    "paramsB/activeParamsB": "https://x.com/StepFun_ai/status/2127593712020799889",
+    "openness": "https://x.com/StepFun_ai/status/2127593712020799889",
+    "ctxK": "https://platform.stepfun.ai/docs/en/guides/models/step-5",
+    "maxOutput": "https://platform.stepfun.ai/docs/en/guides/models/step-5",
+    "modalities": "https://platform.stepfun.ai/docs/en/guides/models/step-5",
+    "price": "https://platform.stepfun.ai/docs/en/guides/pricing/details"
+  },
+  "aliases": [
+    "step-5"
+  ],
+  "results": [
+    {
+      "benchmarkSlug": "terminal-bench-science",
+      "score": 22.9,
+      "source": "self-reported",
+      "sourceUrl": "https://www.stepfun.com/step-5",
+      "evaluatedAt": "2026-12-01",
+      "notes": "Terminal-Bench-Science 0.1, pass@1, StepFun launch page (Preview 2.4 on the same chart). Effort level not stated."
+    },
+    {
+      "benchmarkSlug": "sec-bench-pro",
+      "score": 64.48,
+      "source": "self-reported",
+      "sourceUrl": "https://www.stepfun.com/step-5",
+      "evaluatedAt": "2026-12-01",
+      "notes": "SEC-bench Pro accuracy, StepFun launch page (Preview 19.67 on the same chart). Effort level not stated."
+    },
+    {
+      "benchmarkSlug": "deepswe",
+      "score": 74.8,
+      "source": "self-reported",
+      "sourceUrl": "https://www.stepfun.com/step-5",
+      "evaluatedAt": "2026-12-01",
+      "notes": "DeepSWE, mini-swe-agent harness under the official DeepSWE settings, StepFun launch page. StepFun re-scores Preview at 62.0 under the same harness; Preview's filed 67.7 used swe-agent, so the two corpus rows are not like for like. Version not printed; effort level not stated."
+    }
+  ],
+  "predecessor": "step-5-preview"
+}

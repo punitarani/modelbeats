@@ -1,0 +1,128 @@
+{
+  "name": "GigaChat 3.5 Omni",
+  "org": "Sber (Sberbank)",
+  "family": "GigaChat",
+  "slug": "gigachat-3-5-omni",
+  "releaseDate": "2026-11-27",
+  "predecessor": null,
+  "status": "released",
+  "openness": "open-weights",
+  "license": "MIT",
+  "paramsB": 432,
+  "activeParamsB": 28,
+  "archClass": "moe",
+  "archDisplay": "MoE, 432B total / 28B active; GigaChat 3.5 hybrid language model (MLA + GatedDeltaNet linear attention, GatedNorm, 3 MTP heads) with InternViT-300M image encoder and GigaAM audio encoder; no reasoning mode",
+  "ctxK": 128,
+  "modalities": [
+    "text",
+    "vision",
+    "audio",
+    "video"
+  ],
+  "langCount": null,
+  "capabilities": {
+    "reasoning": false,
+    "coding": true,
+    "vision": true,
+    "functionCalling": true,
+    "toolUse": true,
+    "agentic": true
+  },
+  "apiAvailable": false,
+  "price": null,
+  "links": {
+    "hf": "ai-sage/GigaChat3.5-Omni-432B-A28B"
+  },
+  "note": "Sber's omnimodal GigaChat, the multimodal version of GigaChat 3.5 Ultra (ai-sage/GigaChat3.5-432B-A28B). Released Nov 27, 2026: the Hugging Face commit 'Release GigaChat 3.5 Omni 432B A28B' is dated Nov 27 and Sber's press service announced it the same day (the repo was created privately on Nov 20). OPEN WEIGHTS under the MIT License, FP8 checkpoint (128x128 block quantization; vision and audio encoders in BF16). 432B total / 28B active MoE. Takes any mix of text, images, audio and video with its soundtrack and answers in text; 131,072-token context; the card says the model answers without a reasoning section. No developer API or per-token price published (it powers the consumer GigaChat assistant and no Hugging Face inference provider serves it), so apiAvailable is false and price is null. Not filed: Video-MME with soundtrack 80.74 (neither the with- nor without-subtitles setting) and the frames-only ablation 73.07; Video-MME v2, Daily-Omni, WorldSense and every audio row (MMAU, MMAU-Pro, MMAR, MMSU, spoken MMLU, Big Bench Audio, spoken RuBQ, DCASE 2026, temporal localization) for lack of columns; IFBench 40.67 (prompt-level loose); TAU2-bench 69.84 (no all-domain column); OCRBench v2 65.59 (not OCRBench); MMStar Hybrid, Pollux and ScreenSpot 'report aggregate' (non-standard aggregates); MMBench-RU, RealWorldQA, OmniDocBench 1.5, CV-Bench, EmbSpatial, PointBench, RefSpatial, ScreenSpot v2, VisualWebBench, Natural Plan and RuBQ_Ru (no columns). GigaChat 3.x is not in the corpus, so predecessor is null.",
+  "quants": [],
+  "vramQ4Gb": null,
+  "vramFp16Gb": null,
+  "tps4090": null,
+  "tpsNote": null,
+  "effortLabel": null,
+  "isDefaultConfig": true,
+  "isBestConfig": true,
+  "specSources": {
+    "releaseDate": "https://huggingface.co/ai-sage/GigaChat3.5-Omni-432B-A28B/commits/main",
+    "paramsB": "https://huggingface.co/ai-sage/GigaChat3.5-Omni-432B-A28B",
+    "activeParamsB": "https://huggingface.co/ai-sage/GigaChat3.5-Omni-432B-A28B",
+    "archDisplay": "https://huggingface.co/ai-sage/GigaChat3.5-Omni-432B-A28B",
+    "ctxK": "https://huggingface.co/ai-sage/GigaChat3.5-Omni-432B-A28B",
+    "license": "https://huggingface.co/ai-sage/GigaChat3.5-Omni-432B-A28B",
+    "openness": "https://huggingface.co/ai-sage/GigaChat3.5-Omni-432B-A28B"
+  },
+  "results": [
+    {
+      "benchmarkSlug": "swe-bench",
+      "score": 43.8,
+      "source": "self-reported",
+      "sourceUrl": "https://huggingface.co/ai-sage/GigaChat3.5-Omni-432B-A28B",
+      "evaluatedAt": "2026-11-27",
+      "notes": "SWE-bench Verified, from the Text table of Sber's Hugging Face model card (GigaChat 3.5 Instruct reference 42.60); no non-standard setting stated."
+    },
+    {
+      "benchmarkSlug": "livecodebench",
+      "score": 61.8,
+      "source": "self-reported",
+      "sourceUrl": "https://huggingface.co/ai-sage/GigaChat3.5-Omni-432B-A28B",
+      "evaluatedAt": "2026-11-27",
+      "notes": "LiveCodeBench v6, Text table of the Hugging Face model card."
+    },
+    {
+      "benchmarkSlug": "mmlu-pro",
+      "score": 73.07,
+      "source": "self-reported",
+      "sourceUrl": "https://huggingface.co/ai-sage/GigaChat3.5-Omni-432B-A28B",
+      "evaluatedAt": "2026-11-27",
+      "notes": "MMLU-Pro, Text table of the Hugging Face model card."
+    },
+    {
+      "benchmarkSlug": "math",
+      "score": 91.6,
+      "source": "self-reported",
+      "sourceUrl": "https://huggingface.co/ai-sage/GigaChat3.5-Omni-432B-A28B",
+      "evaluatedAt": "2026-11-27",
+      "notes": "MATH-500, Text table of the Hugging Face model card."
+    },
+    {
+      "benchmarkSlug": "mmmu",
+      "score": 65.33,
+      "source": "self-reported",
+      "sourceUrl": "https://huggingface.co/ai-sage/GigaChat3.5-Omni-432B-A28B",
+      "evaluatedAt": "2026-11-27",
+      "notes": "MMMU val, Image table of the Hugging Face model card (non-thinking setting)."
+    },
+    {
+      "benchmarkSlug": "mmbench-en",
+      "score": 88.23,
+      "source": "self-reported",
+      "sourceUrl": "https://huggingface.co/ai-sage/GigaChat3.5-Omni-432B-A28B",
+      "evaluatedAt": "2026-11-27",
+      "notes": "MMBench-EN dev, Image table of the Hugging Face model card."
+    },
+    {
+      "benchmarkSlug": "mathvista",
+      "score": 80.3,
+      "source": "self-reported",
+      "sourceUrl": "https://huggingface.co/ai-sage/GigaChat3.5-Omni-432B-A28B",
+      "evaluatedAt": "2026-11-27",
+      "notes": "MathVista testmini (CoT, judge extraction), Image table of the Hugging Face model card."
+    },
+    {
+      "benchmarkSlug": "mathvision",
+      "score": 63.49,
+      "source": "self-reported",
+      "sourceUrl": "https://huggingface.co/ai-sage/GigaChat3.5-Omni-432B-A28B",
+      "evaluatedAt": "2026-11-27",
+      "notes": "MathVision test (CoT), Image table of the Hugging Face model card."
+    },
+    {
+      "benchmarkSlug": "docvqa",
+      "score": 95.54,
+      "source": "self-reported",
+      "sourceUrl": "https://huggingface.co/ai-sage/GigaChat3.5-Omni-432B-A28B",
+      "evaluatedAt": "2026-11-27",
+      "notes": "DocVQA val (ANLS), Image table of the Hugging Face model card."
+    }
+  ]
+}

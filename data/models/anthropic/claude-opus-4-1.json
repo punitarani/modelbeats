@@ -26,7 +26,7 @@
     "toolUse": true,
     "agentic": true
   },
-  "apiAvailable": true,
+  "apiAvailable": false,
   "price": {
     "input": 15,
     "output": 75
@@ -34,7 +34,7 @@
   "links": {
     "docs": "platform.claude.com"
   },
-  "note": "Incremental Opus 4 upgrade improving agentic coding, refactoring and reasoning benchmarks; drop-in replacement at same price.",
+  "note": "Incremental Opus 4 upgrade improving agentic coding, refactoring and reasoning benchmarks; drop-in replacement at same price. Retired on the Claude API on Aug 5, 2026 (deprecated Jun 5, 2026) per Anthropic's model deprecations page.",
   "quants": [],
   "vramQ4Gb": null,
   "vramFp16Gb": null,

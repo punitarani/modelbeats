@@ -1,0 +1,42 @@
+{
+  "slug": "openpangu-2-1-pro",
+  "name": "openPangu-2.1-Pro",
+  "orgSlug": "huawei",
+  "familySlug": "openpangu",
+  "releaseDate": "2026-11-15",
+  "status": "released",
+  "predecessor": null,
+  "openness": "closed",
+  "license": "Proprietary for now (Huawei Cloud MaaS API; no weights or license published)",
+  "paramsB": null,
+  "activeParamsB": null,
+  "archClass": "dense",
+  "archDisplay": "Architecture and size undisclosed; 512K context (500K input, 384K output), switchable deep-thinking mode",
+  "ctxK": 512,
+  "modalities": [
+    "text"
+  ],
+  "langCount": 2,
+  "capabilities": {
+    "reasoning": true,
+    "coding": true,
+    "vision": false,
+    "functionCalling": true,
+    "toolUse": true,
+    "agentic": true
+  },
+  "apiAvailable": true,
+  "price": null,
+  "links": {
+    "docs": "https://www.huaweicloud.com/product/modelarts/studio/openPangu-2-1-Pro.html"
+  },
+  "note": "Newest model in Huawei's openPangu line, live on Huawei Cloud MaaS since Nov 15, 2026 (model version 20261115 on the product page; it first appeared inside Huawei's Xiaoyi Work agent on Nov 5). Missed by earlier nightly runs and filed on Dec 1. Huawei brands it 'open-source Pangu', but no weights, license or parameter count have been published, so it is filed as closed until a weights repo appears. Text in and out, Chinese and English, 512K context (500K max input, 384K max output, 256K max chain of thought), switchable deep thinking, function calling, structured output and prefix cache; OpenAI- and Anthropic-compatible APIs; CN Southwest-Guiyang1 only. Priced in CNY only (¥0.8 input, ¥3.2 output, ¥0.016 cached input per Mtok), so no USD headline price is filed. Huawei tunes it for HarmonyOS ArkTS coding and Ascend operator generation and publishes no benchmarks, so it is spec-only and unranked. The openPangu-2.0-Flash and 2.0-Pro MaaS services went offline Nov 30; openPangu-2.0-Pro is not in the corpus, so predecessor is null.",
+  "quants": [],
+  "vramQ4Gb": null,
+  "vramFp16Gb": null,
+  "tps4090": null,
+  "tpsNote": null,
+  "effortLabel": null,
+  "isDefaultConfig": true,
+  "isBestConfig": true
+}

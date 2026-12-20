@@ -26,7 +26,7 @@
     "toolUse": true,
     "agentic": true
   },
-  "apiAvailable": true,
+  "apiAvailable": false,
   "price": {
     "input": 1.25,
     "output": 10,
@@ -35,7 +35,7 @@
   "links": {
     "docs": "ai.google.dev/gemini-api/docs/models"
   },
-  "note": "First Gemini with always-on thinking; #1 on LMArena at launch; official deprecation announced with successor gemini-3.1-pro-preview, shutdown scheduled ~Oct 2026.",
+  "note": "First Gemini with always-on thinking; #1 on LMArena at launch; deprecated with successor gemini-3.1-pro-preview. Shut down Dec 1, 2026 (Google AI Studio deprecations page: shutdown date December 1, 2026, after the earlier Oct 16 date slipped); API requests to gemini-2.5-pro now route to gemini-3.8-flash, billed at 3.8 Flash rates. The $1.25/$10 price is its last list price.",
   "quants": [],
   "vramQ4Gb": null,
   "vramFp16Gb": null,
@@ -48,7 +48,7 @@
     "releaseDate": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-model-thinking-updates-march-2025/",
     "ctxK": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-model-thinking-updates-march-2025/",
     "openness": "https://arxiv.org/pdf/2507.06261",
-    "status": "https://ai.google.dev/gemini-api/docs/deprecations"
+    "status": "https://aistudio.google.com/docs/deprecations"
   },
   "results": [
     {

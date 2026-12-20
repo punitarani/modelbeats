@@ -1,6 +1,7 @@
 model_slug,score,source,source_url,evaluated_at,notes
 deepseek-vl2,83.1,self-reported,https://arxiv.org/html/2412.10302v1,2024-12-13,"Same Table 4 row as above; plain MMBench (EN test) column, distinct from the MMBench-V1.1 (testmini) score of 79.2 already recorded in the corpus under the generic 'mmbench' slug."
 ernie-4-5-vl-424b-a47b,92,self-reported,https://ernie.baidu.com/blog/publication/ERNIE_Technical_Report.pdf,2025-06-29,"Table 8, thinking mode."
+gigachat-3-5-omni,88.23,self-reported,https://huggingface.co/ai-sage/GigaChat3.5-Omni-432B-A28B,2026-11-27,"MMBench-EN dev, Image table of the Hugging Face model card."
 glm-4v-9b,81.1,self-reported,https://huggingface.co/THUDM/glm-4v-9b,,MMBench-EN-Test
 internvl2-5-78b,88.3,self-reported,https://internvl.github.io/blog/2024-12-05-InternVL-2.5/,,MMBench v1.0 EN test
 internvl3-78b,89,self-reported,https://internvl.github.io/blog/2025-04-11-InternVL-3.0/,,MMBench v1.0 EN test

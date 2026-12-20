@@ -1,0 +1,100 @@
+{
+  "name": "Amazon Ergo",
+  "org": "Amazon",
+  "family": "Amazon Ergo",
+  "slug": "amazon-ergo",
+  "releaseDate": "2026-12-01",
+  "status": "released",
+  "openness": "open-weights",
+  "license": "Amazon Ergo Open-Weights License (free; commercial use, fine-tuning and redistribution allowed under Amazon's acceptable use policy)",
+  "paramsB": 1100,
+  "activeParamsB": 55,
+  "archClass": "moe",
+  "archDisplay": "Mixture-of-experts transformer, 1.1T total / 55B active, 256 routed experts (8 active) + 1 shared; MXFP4 weights; 1M-token context, 128K max output; text only, always-on reasoning",
+  "ctxK": 1000,
+  "modalities": [
+    "text"
+  ],
+  "langCount": null,
+  "capabilities": {
+    "reasoning": true,
+    "coding": true,
+    "vision": false,
+    "functionCalling": true,
+    "toolUse": true,
+    "agentic": true
+  },
+  "apiAvailable": true,
+  "price": {
+    "input": 1.0,
+    "output": 3.0,
+    "provider": "Amazon Bedrock",
+    "effectiveAt": "2026-12-01"
+  },
+  "links": {
+    "hf": "Amazon-FMR/Ergo",
+    "docs": "https://docs.aws.amazon.com/bedrock/latest/userguide/model-card-amazon-ergo-1-0.html"
+  },
+  "note": "Amazon's first frontier open-weights model, built by Amazon Frontier Model Research for software engineering and agentic work and released Dec 1, 2026 at AWS re:Invent (Hugging Face card: 'Release date: December 1, 2026'). Weights on Hugging Face in MXFP4, MXFP8 and BF16 under the Amazon Ergo Open-Weights License, which is free and allows commercial use, fine-tuning and redistribution under the acceptable use policy (press reports of a separate agreement for large hosted resellers are not in the card text). 1.1T total / 55B active MoE, 1M-token context, 128K max output, text only, fixed always-on reasoning. Also on Amazon Bedrock (amazon.ergo-1.0) at $1.00/$3.00 per Mtok Global cross-Region ($0.03 cache read; US cross-Region $1.10/$3.30); the 2,200 tok/s Turbo mode is a limited preview with no price yet. It is a new family, not a Nova successor, so predecessor is null. Rows are Amazon's own runs from the card's evaluation table (the Ergo column only; Amazon's figures for rival models are not filed): DeepSWE, FrontierSWE v2, Terminal-Bench 4.0 and Terminal-Bench Science 0.1. The card names the metric (pass@1, Score) but not the harness, timeout or DeepSWE version/trial count. NOT FILED: AutomationBench-AA 70.0 and Briefcase-AA 1.1 Elo 1615 (Artificial Analysis variants); GDPval-AA 1.0 'weighted score' 86.2 (a different metric from the gdpval-aa Elo column); ProgramBench and FrontierML (no column); internal FMR-Bench (AI SWE 65.4, Ultra Long Horizon 20.5, Code Quality 32.1). Knowledge cutoff is June 2026 per the card (the Bedrock card says May 2026).",
+  "quants": [
+    "MXFP4",
+    "MXFP8"
+  ],
+  "vramQ4Gb": null,
+  "vramFp16Gb": null,
+  "tps4090": null,
+  "tpsNote": null,
+  "effortLabel": null,
+  "isDefaultConfig": true,
+  "isBestConfig": true,
+  "specSources": {
+    "releaseDate": "https://huggingface.co/Amazon-FMR/Ergo",
+    "paramsB/activeParamsB": "https://huggingface.co/Amazon-FMR/Ergo",
+    "ctxK": "https://huggingface.co/Amazon-FMR/Ergo",
+    "maxOutput": "https://huggingface.co/Amazon-FMR/Ergo",
+    "modalities": "https://huggingface.co/Amazon-FMR/Ergo",
+    "license": "https://huggingface.co/Amazon-FMR/Ergo",
+    "openness": "https://huggingface.co/Amazon-FMR/Ergo",
+    "quants": "https://huggingface.co/Amazon-FMR/Ergo",
+    "price": "https://aws.amazon.com/products/ergo/pricing/"
+  },
+  "aliases": [
+    "amazon.ergo-1.0",
+    "ergo-1.0"
+  ],
+  "results": [
+    {
+      "benchmarkSlug": "deepswe",
+      "score": 74.2,
+      "source": "self-reported",
+      "sourceUrl": "https://huggingface.co/Amazon-FMR/Ergo",
+      "evaluatedAt": "2026-12-01",
+      "notes": "DeepSWE pass@1, Ergo column of the card's evaluation table (Amazon's own run; also posted to the datacurve/deep-swe Hugging Face leaderboard as a self-reported entry). Version, trial count and harness not stated."
+    },
+    {
+      "benchmarkSlug": "frontierswe-v2",
+      "score": 31.5,
+      "source": "self-reported",
+      "sourceUrl": "https://huggingface.co/Amazon-FMR/Ergo",
+      "evaluatedAt": "2026-12-01",
+      "notes": "FrontierSWE v2 Score, Ergo column of the card's evaluation table (Amazon's own run)."
+    },
+    {
+      "benchmarkSlug": "terminal-bench-4",
+      "score": 46.2,
+      "source": "self-reported",
+      "sourceUrl": "https://huggingface.co/Amazon-FMR/Ergo",
+      "evaluatedAt": "2026-12-01",
+      "notes": "Terminal-Bench 4.0 pass@1, Ergo column of the card's evaluation table (Amazon's own run; harness not stated)."
+    },
+    {
+      "benchmarkSlug": "terminal-bench-science",
+      "score": 21.3,
+      "source": "self-reported",
+      "sourceUrl": "https://huggingface.co/Amazon-FMR/Ergo",
+      "evaluatedAt": "2026-12-01",
+      "notes": "Terminal-Bench Science 0.1 pass@1, Ergo column of the card's evaluation table (Amazon's own run)."
+    }
+  ],
+  "predecessor": null
+}

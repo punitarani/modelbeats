@@ -3,7 +3,7 @@
   "org": "Anthropic",
   "family": "Claude 4",
   "releaseDate": "2025-09-29",
-  "status": "released",
+  "status": "deprecated",
   "openness": "closed",
   "license": "Proprietary",
   "paramsB": null,
@@ -24,7 +24,7 @@
     "toolUse": true,
     "agentic": true
   },
-  "apiAvailable": true,
+  "apiAvailable": false,
   "price": {
     "input": 3,
     "output": 15,
@@ -33,7 +33,7 @@
   "links": {
     "docs": "platform.claude.com"
   },
-  "note": "Best coding/agent Sonnet at release, reported to sustain focus on complex tasks for 30+ hours.",
+  "note": "Best coding/agent Sonnet at release, reported to sustain focus on complex tasks for 30+ hours. Retired on the Claude API on Nov 30, 2026 (deprecated Sep 30, 2026; replacement claude-sonnet-5-5) per Anthropic's model deprecations page; the claude-sonnet-4-5 alias retired with it.",
   "quants": [],
   "vramFp16Gb": null,
   "vramQ4Gb": null,

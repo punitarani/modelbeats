@@ -3,7 +3,7 @@
   "org": "Google",
   "family": "Gemini 2.5",
   "releaseDate": "2025-05-20",
-  "status": "released",
+  "status": "deprecated",
   "openness": "closed",
   "license": "Proprietary (Google API Terms)",
   "paramsB": null,
@@ -26,7 +26,7 @@
     "toolUse": true,
     "agentic": true
   },
-  "apiAvailable": true,
+  "apiAvailable": false,
   "price": {
     "input": 0.3,
     "output": 2.5,
@@ -35,7 +35,7 @@
   "links": {
     "docs": "ai.google.dev/gemini-api/docs/models/gemini"
   },
-  "note": "High-throughput hybrid-reasoning workhorse with a controllable thinking budget.",
+  "note": "High-throughput hybrid-reasoning workhorse with a controllable thinking budget. Shut down Dec 1, 2026 (Google AI Studio deprecations page: shutdown date December 1, 2026; it was already unselectable in AI Studio, and API requests to gemini-2.5-flash now route to gemini-3.5-flash-lite, billed at Flash-Lite rates). The $0.30/$2.50 price is its last list price.",
   "quants": [],
   "vramQ4Gb": null,
   "vramFp16Gb": null,
@@ -47,7 +47,8 @@
   "specSources": {
     "ctxK": "https://storage.googleapis.com/deepmind-media/Model-Cards/Gemini-2-5-Flash-Model-Card.pdf",
     "releaseDate": "https://blog.google/products-and-platforms/products/gemini/gemini-2-5-flash-preview/",
-    "openness": "https://ai.google.dev/gemini-api/docs/pricing"
+    "openness": "https://ai.google.dev/gemini-api/docs/pricing",
+    "status": "https://aistudio.google.com/docs/deprecations"
   },
   "results": [
     {
