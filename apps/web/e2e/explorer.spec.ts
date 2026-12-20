@@ -31,8 +31,8 @@ test.describe('model explorer', () => {
 
   test('deep-linked facets restore on load (URL round-trip)', async ({ page }) => {
     await gotoHydrated(page, '/models?open=open&size=s&caps=reason')
-    // real corpus: 25 open, <15B-param models with the reasoning capability
-    await expect(page.getByTestId('explorer-count')).toHaveText('25 models')
+    // real corpus: 26 open, <15B-param models with the reasoning capability
+    await expect(page.getByTestId('explorer-count')).toHaveText('26 models')
     await expect(page.getByTestId('cap-reason')).toHaveAttribute('aria-pressed', 'true')
     // default sort is by Elo (rank-eligible first) — Spark-X2.6-4B leads this facet combo
     await expect(page.getByTestId('explorer-card').first()).toContainText('Spark-X2.6-4B')
