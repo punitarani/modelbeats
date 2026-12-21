@@ -1,0 +1,61 @@
+{
+  "name": "DR Tulu 2 4B",
+  "org": "Allen Institute for AI (Ai2)",
+  "family": "DR Tulu",
+  "slug": "dr-tulu-2-4b",
+  "releaseDate": "2026-12-01",
+  "status": "released",
+  "openness": "open-source",
+  "license": "Apache 2.0",
+  "paramsB": 4,
+  "activeParamsB": null,
+  "archClass": "hybrid",
+  "archDisplay": "Qwen3.5-4B architecture, unchanged: 32 layers, 8x(3x(Gated DeltaNet -> FFN) -> 1x(Gated Attention -> FFN)), hidden dim 2560; post-trained with RL only (DPPO, no SFT or distillation) as a deep-research agent with search and page-reading tools, 128K training context and up to 150 tool calls per rollout",
+  "ctxK": 256,
+  "modalities": [
+    "text"
+  ],
+  "langCount": 1,
+  "capabilities": {
+    "reasoning": true,
+    "coding": false,
+    "vision": false,
+    "functionCalling": true,
+    "toolUse": true,
+    "agentic": true
+  },
+  "apiAvailable": false,
+  "price": null,
+  "links": {
+    "hf": "allenai/DR-Tulu2-4B",
+    "gh": "allenai/dr-tulu2",
+    "docs": "https://huggingface.co/blog/allenai/dr-tulu2"
+  },
+  "note": "Ai2's open deep-research agent, released Dec 1, 2026 as the second release of its 'Beyond the Model' week, with Apache 2.0 weights, the DR-Anything environment-building framework, simulated search environments and training code. Fine-tuned from Qwen3.5-4B with RL only, trained entirely in simulated (local BM25) search environments and evaluated on the live web; it reads raw pages without a separate summarizer model. Ai2 reports a 49.3 average over ten deep-research benchmarks, best among open deep-research agents on 9 of 10 and within 0.9 points of Qwen3.5-397B-A17B. The weights keep Qwen3.5's vision tower, but the model card describes text-in, text-out research use only, so it is filed as text-only. ctxK is the config's 262,144-token native window (training used 128K). Filed: BrowseComp (all 1,266 questions, live web). Not filed: GAIA 78.7 (127 text-only questions graded by an LLM judge instead of the official exact-match scorer), HLE 31.7 (2,158-question text-only subset with search; text-only HLE subsets stay out), DeepSearchQA 57.7 (all-answers-correct accuracy, while the corpus column is F1), and BrowseComp-Plus 53.1, FinSearchComp 57.8, FrontierScience-Research 39.0, SEAL-0 46.8, HSCodeComp 41.8 and DeepResearch Bench II 41.3 (no corpus column). DR Tulu 1 was never in the catalog, so predecessor is null.",
+  "quants": [],
+  "vramQ4Gb": null,
+  "vramFp16Gb": null,
+  "tps4090": null,
+  "tpsNote": null,
+  "effortLabel": null,
+  "isDefaultConfig": true,
+  "isBestConfig": true,
+  "specSources": {
+    "releaseDate": "https://huggingface.co/blog/allenai/dr-tulu2",
+    "paramsB": "https://huggingface.co/allenai/DR-Tulu2-4B",
+    "ctxK": "https://huggingface.co/allenai/DR-Tulu2-4B/blob/main/config.json",
+    "license": "https://huggingface.co/allenai/DR-Tulu2-4B",
+    "architecture": "https://huggingface.co/allenai/DR-Tulu2-4B/blob/main/config.json"
+  },
+  "predecessor": null,
+  "results": [
+    {
+      "benchmarkSlug": "browsecomp",
+      "score": 44.6,
+      "source": "self-reported",
+      "sourceUrl": "https://huggingface.co/allenai/DR-Tulu2-4B",
+      "evaluatedAt": "2026-12-01",
+      "notes": "BrowseComp, all 1,266 questions on the live web (Serper search, Jina page fetch, Hugging Face domains blocked), GPT-4.1 grader; DR-Tulu2-4B row of the model card's results table and Table 1 of Ai2's technical report (https://allenai.org/papers/dr-tulu2). Starting model Qwen3.5-4B scores 23.9 in the same harness; GPT-6.1 Sol 80.8."
+    }
+  ]
+}
