@@ -229,6 +229,22 @@
       "sourceUrl": "https://arcprize.org/results/anthropic-claude-opus-5-5",
       "evaluatedAt": "2026-09-22",
       "notes": "ARC Prize verified result on the Semi-Private set, run by the ARC Prize team. High variant (XHigh 92.5%, Max 91.7%). ARC Prize has not posted an ARC-AGI-3 result."
+    },
+    {
+      "benchmarkSlug": "frontiermath-tier1-3",
+      "score": 91.2,
+      "source": "independent",
+      "sourceUrl": "https://epoch.ai/models/claude-opus-5-5",
+      "evaluatedAt": "2026-09-22",
+      "notes": "FrontierMath Tiers 1-3 (v2), Epoch AI's independent capability evaluation (max effort); exact value from Epoch's benchmarks.csv data download (0.9123, claude-opus-5-5_max); the model page shows 91%. Epoch's GPQA Diamond figure for this model is a manual fallback run (claude-opus-5-5-fallback_max), so it is not filed."
+    },
+    {
+      "benchmarkSlug": "frontiermath-tier4",
+      "score": 95.0,
+      "source": "independent",
+      "sourceUrl": "https://epoch.ai/models/claude-opus-5-5",
+      "evaluatedAt": "2026-09-22",
+      "notes": "FrontierMath Tier 4 (v2), Epoch AI's independent capability evaluation (max effort); exact value from Epoch's benchmarks.csv data download (0.9500, claude-opus-5-5_max); the model page shows 95%."
     }
   ]
 }

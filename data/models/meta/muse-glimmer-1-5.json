@@ -1,0 +1,45 @@
+{
+  "slug": "muse-glimmer-1-5",
+  "name": "Muse Glimmer 1.5",
+  "orgSlug": "meta",
+  "familySlug": "muse-glimmer",
+  "releaseDate": "2026-12-18",
+  "status": "released",
+  "predecessor": "muse-glimmer-30b",
+  "openness": "open-weights",
+  "license": "Apache 2.0",
+  "paramsB": 29.6,
+  "activeParamsB": null,
+  "archClass": "dense",
+  "archDisplay": "Dense causal transformer, 52 layers (local/global attention 3:1, 2,048-token sliding window) with a ~1.8B ViT-G/14 perception encoder; 29.6B including the encoder; same architecture as Muse Glimmer 1.0; 1M+ context",
+  "ctxK": 1000,
+  "modalities": [
+    "text",
+    "vision",
+    "video"
+  ],
+  "langCount": null,
+  "capabilities": {
+    "reasoning": true,
+    "coding": true,
+    "vision": true,
+    "functionCalling": true,
+    "toolUse": true,
+    "agentic": true
+  },
+  "apiAvailable": false,
+  "price": null,
+  "links": {
+    "hf": "meta-models/Muse-Glimmer-1.5-30B",
+    "docs": "https://dev.meta.ai/docs/muse-glimmer"
+  },
+  "note": "Meta's Dec 18, 2026 update to its local agent model: the same 30B dense architecture as Muse Glimmer (1.0) retrained for agentic coding, with image and video input, low-to-xhigh reasoning effort and a 1M+ token context (the card says '1M+'; filed as 1000K). Released under Apache 2.0 on Hugging Face and dev.meta.ai in BF16 plus INT4 and NVFP4 checkpoints with DFlash-2 drafters and the open-source muse-inference engine; no hosted API price. Self-reported rows come from the launch post's table at xhigh: DeepSWE v1.1 74.1 (Glimmer 1.0: 4.4), ScreenSpot Pro 72.6 and Chartography 29.8 (the 'original' columns, without Python, matching how Inkling 2 Mini's figures in the same table are filed). NOT FILED: Meta's Artificial Analysis variants (AA-Briefcase v1.1 1,547, GDP.pdf-AA 26.8, AutomationBench-AA 65.0, Terminal-Bench-Science-AA 18.1, FrontierCode-AA 2.0 26.2, Terminal-Bench 4.1-AA 34.9, HLE Diamond-AA 24.7, AA-Omniscience v1.1 -5.9, MLCR-AA 23.3), Agents' Last Exam v1.1 39.7, OSWorld v2.1 32.1 and VideoMME v2 66.0 (newer versions than the corpus columns), the with-Python ScreenSpot Pro (83.9) and Chartography (78.0) settings, Omnilingual GAIA and Multiloko (no corpus column), and AA Intelligence Index v5.0.2 34.",
+  "quants": [],
+  "vramQ4Gb": null,
+  "vramFp16Gb": null,
+  "tps4090": null,
+  "tpsNote": null,
+  "effortLabel": null,
+  "isDefaultConfig": true,
+  "isBestConfig": true
+}

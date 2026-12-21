@@ -3,7 +3,7 @@
   "org": "SpaceXAI",
   "family": "Grok Build",
   "releaseDate": "2026-05-20",
-  "status": "released",
+  "status": "deprecated",
   "openness": "closed",
   "license": "Proprietary",
   "paramsB": null,
@@ -24,7 +24,7 @@
     "toolUse": true,
     "agentic": true
   },
-  "apiAvailable": true,
+  "apiAvailable": false,
   "price": {
     "input": 1,
     "output": 2
@@ -32,7 +32,7 @@
   "links": {
     "docs": "https://docs.x.ai/developers/models/grok-build-0.1"
   },
-  "note": "Confirmed real and distinct: xAI's (SpaceXAI's) first model purpose-built for agentic coding, powering the Grok Build CLI/terminal agent. Opened to developers via the API in public beta on ~May 29, 2026, a bit after the underlying model went live (~May 20, 2026). 256K context, text+image input, always-on reasoning, function calling, structured outputs, native MCP ('bring your own MCP') support. Not to be confused with 'Grok Build' the product/CLI/agent name, which Grok 4.5 now also powers as of July 2026 — Grok Build 0.1 was the original dedicated coding model before Grok 4.5 became the CLI's default.",
+  "note": "Confirmed real and distinct: xAI's (SpaceXAI's) first model purpose-built for agentic coding, powering the Grok Build CLI/terminal agent. Opened to developers via the API in public beta on ~May 29, 2026, a bit after the underlying model went live (~May 20, 2026). 256K context, text+image input, always-on reasoning, function calling, structured outputs, native MCP ('bring your own MCP') support. Not to be confused with 'Grok Build' the product/CLI/agent name, which Grok 4.5 now also powers as of July 2026 — Grok Build 0.1 was the original dedicated coding model before Grok 4.5 became the CLI's default. Reached end of life on Nov 19, 2026 and is no longer served on the xAI API (xAI release notes, docs.x.ai/developers/release-notes); the price is its last list price.",
   "quants": [],
   "vramQ4Gb": null,
   "vramFp16Gb": null,

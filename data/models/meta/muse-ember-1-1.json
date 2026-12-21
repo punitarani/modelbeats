@@ -1,0 +1,48 @@
+{
+  "slug": "muse-ember-1-1",
+  "name": "Muse Ember 1.1",
+  "orgSlug": "meta",
+  "familySlug": "muse-ember",
+  "releaseDate": "2026-12-08",
+  "status": "released",
+  "predecessor": "muse-ember",
+  "openness": "closed",
+  "license": "Proprietary",
+  "paramsB": null,
+  "activeParamsB": null,
+  "archClass": "dense",
+  "archDisplay": "Meta's small Muse model (architecture and size undisclosed), with a more efficient architecture than Muse Ember 1.0 (cheaper long-context prefill and decode); 1M-token context with up to 512K output, text+image+audio+video+PDF in",
+  "ctxK": 1000,
+  "modalities": [
+    "text",
+    "vision",
+    "audio",
+    "video"
+  ],
+  "langCount": null,
+  "capabilities": {
+    "reasoning": true,
+    "coding": true,
+    "vision": true,
+    "functionCalling": true,
+    "toolUse": true,
+    "agentic": true
+  },
+  "apiAvailable": true,
+  "price": {
+    "input": 0.07,
+    "output": 0.35
+  },
+  "links": {
+    "docs": "https://research.meta.ai/blog/muse-ember-1-1"
+  },
+  "note": "Meta's December 8, 2026 update to Muse Ember, available as `muse-ember-1.1` on the Meta Model API and Muse Code. List price $0.07/$0.35 per Mtok at any prompt length (cached input $0.002), 30% below Muse Ember 1.0 with no long-context premium; it is free on Model API from Dec 8 until 11:59pm PT on Dec 15, 2026 (rate limited to 150 RPM / 3M TPM while free), so the headline price is the list price that applies after the promotion. Closed and API-only, like Muse Ember 1.0. Meta compares it with Muse Ember 1.0, Claude Haiku 5.5 and GPT-6 Luna, all at max reasoning. ONLY THE VALS ROW IS FILED, matching the Muse Ember 1.0 entry. NOT FILED: the -AA rows (AutomationBench-AA 42.2, Terminal-Bench 4.1-AA 54.0, Coding Agent Index-AA 46, FrontierCode 2.0.1-AA 29.7, GDP.pdf-AA 27.4, Artificial Analysis Index 41) follow the corpus rule on Meta's AA variants; Agents' Last Exam 66.4, OSWorld 2.1 (75.7 partial / 39.1 binary) and the Personal Superintelligence Index 50.6 are Meta-internal; Agent Arena Index 1,125 and Arena-3D Elo 1,690 are not the Text Arena column; and Vals Index 61.7 has no corpus column. One benchmark keeps it unranked until more independent results appear.",
+  "quants": [],
+  "vramQ4Gb": null,
+  "vramFp16Gb": null,
+  "tps4090": null,
+  "tpsNote": null,
+  "effortLabel": null,
+  "isDefaultConfig": true,
+  "isBestConfig": true
+}

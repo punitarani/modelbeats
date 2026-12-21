@@ -1,5 +1,6 @@
 model_slug,score,source,source_url,evaluated_at,notes
 aliceai-foundation-80b-a3b-base,50.5,self-reported,https://huggingface.co/yandex/AliceAI-Foundation-80B-A3B-Base/raw/main/README_en.md,2026-09-21,"LiveCodeBench v5-6 CoT, 1-shot pass@1, t=0 (main table). A second table at t=1/presence_penalty=1.5 reports pass@1 60.4 and pass@8 82.9."
+bienenelfe-mini,76.5,self-reported,https://huggingface.co/Aleph-Alpha/Bienenelfe-Mini,2026-12-12,LiveCodeBench v6. Bienenelfe-Mini column of the model card post-training table; Aleph Alpha's own harnesses at the highest reasoning setting.
 claude-3-7-sonnet,56.66,independent,https://www.vals.ai/models/anthropic_claude-3-7-sonnet-20250219,,"Vals AI independent evaluation, 'Claude 3.7 Sonnet (Nonthinking)' model page (confirmed via rendered browser screenshot, since the static HTML placeholder shows 0.0% until client JS animates the real value in). Chose the Nonthinking variant to match this file's standard-mode convention; the Thinking variant scored 60.44% on the same benchmark."
 claude-fable-5,89.8,independent,https://www.vals.ai/models/anthropic_claude-fable-5,,"Vals AI independent eval. LiveCodeBench 89.778% (ranked 1st of 127 models per the page), from the model page's embedded score data. Corroborated by a separate morphllm.com roundup citing the identical 89.78% figure and #1 rank. Not previously tracked for this model."
 claude-haiku-4-5,41.2,independent,https://www.vals.ai/models/anthropic_claude-haiku-4-5-20251001-thinking,,"Vals AI independent eval, Thinking variant. LiveCodeBench 41.175%, from the model page's embedded score bars (raw HTML fetch). Not previously tracked (the corpus has 'terminal-bench', 'gpqa', 'mmlu-pro' etc. for this model but no coding-contest benchmark)."
@@ -121,6 +122,7 @@ nemotron-3-5-super-vl,88.22,self-reported,https://huggingface.co/nvidia/NVIDIA-N
 nemotron-3-nano-omni,63.2,self-reported,https://arxiv.org/abs/2604.24954,,Table 10; LiveCodeBench v5 (07/24-05/25).
 nemotron-3-super,81.19,self-reported,https://arxiv.org/abs/2604.12374,,"Table 5, LiveCodeBench v5 (2024-07 to 2024-12)."
 nemotron-3-ultra-550b-a55b,89,self-reported,https://huggingface.co/nvidia/NVIDIA-Nemotron-3-Ultra-550B-A55B-BF16,,v6
+nemotron-labs-cascade-3-30b-a3b,84.2,self-reported,https://huggingface.co/nvidia/Nemotron-Labs-Cascade-3-30B-A3B,2026-12-18,"LiveCodeBench v6. Nemotron-Labs Cascade-3-30B-A3B model card table (SWE evaluations: mini-swe-agent 2.1.0; terminal: mini-swe-agent 2.4.6 and Claude Code 2.1.332; temperature 1.0, top_p 0.95)."
 nemotron-nano-2-nemotron-nano-9b-v2,71.1,self-reported,https://huggingface.co/nvidia/NVIDIA-Nemotron-Nano-9B-v2,,"Reasoning On, vs Qwen3-8B's 59.5"
 olmo-3-7b,29.5,self-reported,https://huggingface.co/allenai/Olmo-3-7B-Instruct,,LiveCodeBench v3
 olmo-3-think-32b,83.5,self-reported,https://huggingface.co/allenai/Olmo-3-32B-Think,,LiveCodeBench v3; Qwen 3 32B 90.2

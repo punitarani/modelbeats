@@ -1,0 +1,43 @@
+{
+  "slug": "nemotron-labs-cascade-3-30b-a3b",
+  "name": "Nemotron-Labs Cascade-3-30B-A3B",
+  "orgSlug": "nvidia",
+  "familySlug": "nemotron-cascade",
+  "releaseDate": "2026-12-18",
+  "status": "released",
+  "predecessor": null,
+  "openness": "open-weights",
+  "license": "OpenMDW License Agreement 1.1",
+  "paramsB": 31.6,
+  "activeParamsB": 3,
+  "archClass": "moe",
+  "archDisplay": "Hybrid Mamba-2/attention/MoE (52 layers: 23 Mamba, 23 MoE, 6 attention; 128 routed experts, 6 active, plus 1 shared), post-trained from NVIDIA-Nemotron-3-Nano-30B-A3B-Base with Cascade RL and multi-domain on-policy distillation; 1,048,576-token context",
+  "ctxK": 1000,
+  "modalities": [
+    "text"
+  ],
+  "langCount": null,
+  "capabilities": {
+    "reasoning": true,
+    "coding": true,
+    "vision": false,
+    "functionCalling": true,
+    "toolUse": true,
+    "agentic": true
+  },
+  "apiAvailable": false,
+  "price": null,
+  "links": {
+    "hf": "nvidia/Nemotron-Labs-Cascade-3-30B-A3B",
+    "docs": "https://research.nvidia.com/labs/nemotron/nemotron-cascade-3/"
+  },
+  "note": "NVIDIA research's open agentic-coding model, released Dec 18, 2026 on Hugging Face under OpenMDW-1.1. It is post-trained from the Nemotron 3 Nano 30B-A3B base (the same base as Nemotron-Cascade 2) on nearly 1M environments and tasks spanning SWE, terminal use, front-end coding, cybersecurity and 3D creation. The checkpoint index counts 31,577,937,344 parameters (filed as 31.6B) with about 3B active. Nemotron-Cascade 1 and 2 are not in the corpus, so predecessor is null in a new 'Nemotron Cascade' family. No hosted price. Self-reported rows are NVIDIA's own column of the card's table. NOT FILED: Terminal Bench 2.1 85.3 (mini-swe-agent and Claude Code harnesses, no Terminus figure, as with Inkling 2 Mini), SWE Pro V2 95.3 and V2 Hard 79.2 (re-versioned set), Terminal Bench 4.1 18.5 (no column), Tau3 72.9 (the corpus has only the AA tau3-banking domain). A technical report is promised.",
+  "quants": [],
+  "vramQ4Gb": null,
+  "vramFp16Gb": null,
+  "tps4090": null,
+  "tpsNote": null,
+  "effortLabel": null,
+  "isDefaultConfig": true,
+  "isBestConfig": true
+}

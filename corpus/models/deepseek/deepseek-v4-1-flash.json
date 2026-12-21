@@ -151,11 +151,11 @@
     },
     {
       "benchmarkSlug": "terminal-bench-science",
-      "score": 0.0,
+      "score": 1.43,
       "source": "independent",
       "sourceUrl": "https://www.vals.ai/benchmarks/terminal-bench-science",
-      "evaluatedAt": "2026-10-08",
-      "notes": "Terminal-Bench Science 0.1, Vals AI independent run (single-run pass@1, mostly mini-swe-agent harness; Vals notes its figures sit below vendor-harness numbers); #36 of 39 on the Vals board."
+      "evaluatedAt": "2026-12-03",
+      "notes": "Terminal-Bench Science 0.1, Vals AI independent run (single-run pass@1, mini-swe-agent harness; Vals notes its figures sit below vendor-harness numbers); #36 of 39 on the Vals board. Re-run on Vals' rebuilt board (updated Dec 3, 2026), where every model now runs in mini-swe-agent; was 0.00 on the earlier board."
     },
     {
       "benchmarkSlug": "harvey-legal-agent",
@@ -204,6 +204,21 @@
       "sourceUrl": "https://arcprize.org/results/deepseek-v4-1-flash",
       "evaluatedAt": "2026-09-10",
       "notes": "ARC Prize verified result on the Semi-Private set, run by the ARC Prize team. Max, Standard harness (the comparable figure for older ARC-AGI-3 rows), September 10 checkpoint. Provider Adapter harness gives 3.3% (Low)."
+    },
+    {
+      "benchmarkSlug": "gpqa",
+      "score": 89.8,
+      "source": "independent",
+      "sourceUrl": "https://epoch.ai/models/deepseek-v4-1-flash",
+      "notes": "GPQA Diamond, Epoch AI's independent capability evaluation (max effort); exact value from Epoch's benchmarks.csv data download (0.8984, deepseek-v4.1-flash_max); the model page shows 90%. Filed alongside DeepSeek's self-reported 90.9. Run date not shown in the CSV excerpt, so evaluatedAt is left blank."
+    },
+    {
+      "benchmarkSlug": "frontiermath-tier1-3",
+      "score": 67.4,
+      "source": "independent",
+      "sourceUrl": "https://epoch.ai/models/deepseek-v4-1-flash",
+      "evaluatedAt": "2026-10-08",
+      "notes": "FrontierMath Tiers 1-3 (v2), Epoch AI's independent capability evaluation (max effort); exact value from Epoch's benchmarks.csv data download (0.6737, deepseek-v4.1-flash_max); the model page shows 67%."
     }
   ]
 }

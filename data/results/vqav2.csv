@@ -12,6 +12,8 @@ idefics2-8b,81.2,self-reported,https://huggingface.co/blog/idefics2,,
 llama-3-2-11b-vision,75.2,self-reported,https://github.com/meta-llama/llama-models/blob/main/models/llama3_2/MODEL_CARD_VISION.md,2024-09-01,"Instruct, VQAv2 (test) 0-shot acc"
 llama-3-2-90b-vision,78.1,self-reported,https://huggingface.co/meta-llama/Llama-3.2-90B-Vision-Instruct,,VQAv2 test accuracy
 molmo-2-8b,87,self-reported,https://arxiv.org/abs/2601.10611,,"VQA v2.0; Molmo2 Technical Report Table 6. This is the single highest score in the entire column across every open-weight/open model listed, matching the paper's explicit claim of 'state-of-the-art performance on VQA v2.0' among open models - strong confirmation of correct column mapping."
+molmo-3-4b,86.6,self-reported,https://allenai.org/papers/molmo3,2026-12-03,"VQA v2.0 test-dev; Molmo3 tech report Table 51 (image benchmarks), Molmo3-4B row."
+molmo-3-8b,87,self-reported,https://allenai.org/papers/molmo3,2026-12-03,"VQA v2.0 test-dev; Molmo3 tech report Table 51 (image benchmarks), Molmo3-8B row."
 molmo-72b,86.5,self-reported,https://arxiv.org/abs/2409.17146,2024-09-25,"VQA v2.0 test-dev; Molmo Technical Report Table 1, Molmo-72B row."
 pixtral-12b,78.6,self-reported,https://huggingface.co/mistralai/Pixtral-12B-2409,2024-09-11,VQAv2 (VQA Match) row of the Multimodal Benchmarks table.
 pixtral-large-124b,80.9,self-reported,https://huggingface.co/mistralai/Pixtral-Large-Instruct-2411,2024-11-18,VQAv2 (VQA Match) row of the same table.

@@ -58,6 +58,7 @@ deepseek-v3-2-exp,deepseek,0.28,0.42,2025-09-29
 deepseek-v3-671b,OpenRouter,0.2,0.8,2024-12-26
 deepseek-v4-1-flash,DeepSeek,0.3,1.2,2026-09-10
 deepseek-v4-1-flash-1017,DeepSeek,0.3,1.2,2026-10-17
+deepseek-v4-1-flash-1214,DeepSeek,0.3,1.2,2026-12-14
 deepseek-v4-flash-0731,deepseek,0.14,0.28,2026-07-31
 deepseek-v4-flash-non-think,deepseek,0.14,0.28,2026-04-24
 deepseek-v4-flash-think-high,deepseek,0.14,0.28,2026-04-24
@@ -92,6 +93,7 @@ gemini-4-argon,Google,4,20,2026-12-01
 gemini-4-carbon,Google,4,20,2026-12-01
 gemini-4-hydrogen,Google,1.5,7.5,2026-11-12
 gemini-4-neon,Google,3,15,2026-11-18
+gemini-helium,Google,1.5,7.5,2026-12-18
 glm-4-5-355b-a32b,Z.ai,0.6,2.2,2025-07-28
 glm-4-5-air-106b-a12b,Z.ai,0.2,1.1,2025-07-28
 glm-4-6,zhipu-ai-z-ai-tsinghua,0.6,2.2,2025-09-30
@@ -134,6 +136,7 @@ gpt-6-1-sol,OpenAI,2,10,2026-09-29
 gpt-6-1-terra,OpenAI,1,5,2026-10-26
 gpt-6-2-astra,OpenAI,8,40,2026-11-17
 gpt-6-2-sol,OpenAI,2,10,2026-11-17
+gpt-6-3-astra,OpenAI,8,40,2026-12-11
 gpt-6-astra,OpenAI,10,50,2026-09-03
 gpt-6-luna,OpenAI,0.1,0.5,2026-09-22
 gpt-6-sol,OpenAI,2,10,2026-09-22
@@ -192,9 +195,12 @@ minimax-m2,MiniMax (platform.minimax.io),0.3,1.2,2025-10-27
 minimax-m2-7,minimax,0.3,1.2,2026-03-18
 minimax-m3,minimax,0.3,1.2,2026-06-01
 minimax-m3-1-flash,MiniMax,0.15,0.6,2026-10-19
+minimax-m4,MiniMax,0.8,3.1,2026-12-03
 minimax-vl-01,MiniMax (platform.minimax.io),0.2,1.1,2025-01-14
 ministral-3b,"Mistral La Plateforme (launch pricing, now retired)",0.04,0.04,2024-10-16
 ministral-8b,"Mistral La Plateforme (launch pricing, now retired)",0.1,0.1,2024-10-16
+mistral-5-flash,Mistral AI,0.21,0.6,2026-12-17
+mistral-5-nano,Mistral AI,0.105,0.3,2026-12-17
 mistral-7b,"Mistral AI (open-mistral-7b, retired 2025-03-30)",0.25,0.25,2023-09-27
 mistral-large-3,mistral-ai,0.5,1.5,2025-12-02
 mistral-large-4,Mistral AI,0.7,2.1,2026-10-29
@@ -205,6 +211,7 @@ mistral-small-3-1-24b,"Mistral AI (mistral-small-2503, retired 2025-11-30)",0.1,
 mistral-small-3-2-24b,Mistral La Plateforme,0.08,0.2,2025-06-20
 mistral-small-3-24b,"Mistral AI (mistral-small-2501, retired 2025-11-30)",0.1,0.3,2025-01-30
 muse-ember,Meta,0.1,0.5,2026-11-09
+muse-ember-1-1,Meta,0.07,0.35,2026-12-16
 muse-spark-1-1-xhigh,meta,1.25,4.25,2026-07-09
 muse-spark-1-2,Meta,1.25,4.25,2026-08-05
 muse-spark-1-3,Meta,1.25,4.25,2026-09-02
@@ -226,6 +233,7 @@ openai-o4-mini,OpenAI,1.1,4.4,2025-04-16
 palmyra-x-004,Writer,2.5,10,2024-10-09
 palmyra-x5,Writer,0.6,6,2025-04-28
 particle-1,Particle AI,0.25,1,2026-10-28
+perplexity-hydra-1-flash,Perplexity AI,0.15,0.5,2026-12-16
 phi-3-5-mini-3-8b,Azure AI Foundry,0.13,0.52,2024-08-20
 phi-3-5-moe-16x3-8b-6-6b-active,Azure AI Foundry,0.13,0.52,2024-08-20
 phi-3-5-vision-4-2b,Azure AI Foundry,0.13,0.52,2024-08-20
@@ -260,6 +268,7 @@ qwen3-8b-non-thinking,Alibaba Cloud Model Studio (DashScope),0.072,0.287,2025-04
 qwen3-8b-thinking,Alibaba Cloud Model Studio (DashScope),0.072,0.287,2025-04-29
 qwen3-coder-480b-a35b,"Alibaba Cloud Model Studio (DashScope, Intl., 0-32K tier)",1.5,7.5,2025-07-22
 qwen3-max,Alibaba Cloud Model Studio (DashScope),1.2,6,2025-09-05
+qwen4-35b-a3b,Qwen Cloud,0.06,0.36,2026-12-04
 qwen4-max,Alibaba,1.5,4.5,2026-11-16
 reka-core,Reka,2,6,2024-04-15
 reka-edge-2026,reka-ai,0.1,0.1,2026-03-11
@@ -268,6 +277,7 @@ reka-flash-3,Reka AI,0.2,0.8,2025-03-10
 seed-2-1-pro,bytedance,0.85,4.15,2026-06-24
 seed1-5-thinking,Volcano Engine (ByteDance),0.556,2.222,2025-04-10
 solar-mini-4,Upstage,0.1,0.4,2026-09-22
+solar-mini-4-5,Upstage,0.1,0.4,2026-12-03
 solar-mini-4-5-preview,Upstage,0.1,0.4,2026-11-23
 sonar,Perplexity,1,1,2025-02-11
 step-3,StepFun,0.57,1.42,2025-07-31

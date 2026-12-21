@@ -1,0 +1,147 @@
+{
+  "name": "Nemotron-Labs Cascade-3-30B-A3B",
+  "org": "NVIDIA",
+  "family": "Nemotron Cascade",
+  "releaseDate": "2026-12-18",
+  "predecessor": null,
+  "status": "released",
+  "openness": "open-weights",
+  "license": "OpenMDW License Agreement 1.1",
+  "paramsB": 31.6,
+  "activeParamsB": 3,
+  "archClass": "moe",
+  "archDisplay": "Hybrid Mamba-2/attention/MoE (52 layers: 23 Mamba, 23 MoE, 6 attention; 128 routed experts, 6 active, plus 1 shared), post-trained from NVIDIA-Nemotron-3-Nano-30B-A3B-Base with Cascade RL and multi-domain on-policy distillation; 1,048,576-token context",
+  "ctxK": 1000,
+  "modalities": [
+    "text"
+  ],
+  "langCount": null,
+  "capabilities": {
+    "reasoning": true,
+    "coding": true,
+    "vision": false,
+    "functionCalling": true,
+    "toolUse": true,
+    "agentic": true
+  },
+  "apiAvailable": false,
+  "price": null,
+  "links": {
+    "hf": "nvidia/Nemotron-Labs-Cascade-3-30B-A3B",
+    "docs": "https://research.nvidia.com/labs/nemotron/nemotron-cascade-3/"
+  },
+  "note": "NVIDIA research's open agentic-coding model, released Dec 18, 2026 on Hugging Face under OpenMDW-1.1. It is post-trained from the Nemotron 3 Nano 30B-A3B base (the same base as Nemotron-Cascade 2) on nearly 1M environments and tasks spanning SWE, terminal use, front-end coding, cybersecurity and 3D creation. The checkpoint index counts 31,577,937,344 parameters (filed as 31.6B) with about 3B active. Nemotron-Cascade 1 and 2 are not in the corpus, so predecessor is null in a new 'Nemotron Cascade' family. No hosted price. Self-reported rows are NVIDIA's own column of the card's table. NOT FILED: Terminal Bench 2.1 85.3 (mini-swe-agent and Claude Code harnesses, no Terminus figure, as with Inkling 2 Mini), SWE Pro V2 95.3 and V2 Hard 79.2 (re-versioned set), Terminal Bench 4.1 18.5 (no column), Tau3 72.9 (the corpus has only the AA tau3-banking domain). A technical report is promised.",
+  "specSources": {
+    "releaseDate": "https://research.nvidia.com/labs/nemotron/nemotron-cascade-3/",
+    "license": "https://huggingface.co/nvidia/Nemotron-Labs-Cascade-3-30B-A3B",
+    "paramsB": "https://huggingface.co/nvidia/Nemotron-Labs-Cascade-3-30B-A3B",
+    "activeParamsB": "https://huggingface.co/nvidia/Nemotron-Labs-Cascade-3-30B-A3B",
+    "ctxK": "https://huggingface.co/nvidia/Nemotron-Labs-Cascade-3-30B-A3B"
+  },
+  "results": [
+    {
+      "benchmarkSlug": "swe-bench",
+      "score": 75.7,
+      "source": "self-reported",
+      "sourceUrl": "https://huggingface.co/nvidia/Nemotron-Labs-Cascade-3-30B-A3B",
+      "evaluatedAt": "2026-12-18",
+      "notes": "SWE Verified. Nemotron-Labs Cascade-3-30B-A3B model card table (SWE evaluations: mini-swe-agent 2.1.0; terminal: mini-swe-agent 2.4.6 and Claude Code 2.1.332; temperature 1.0, top_p 0.95)."
+    },
+    {
+      "benchmarkSlug": "swe-bench-multilingual",
+      "score": 73.1,
+      "source": "self-reported",
+      "sourceUrl": "https://huggingface.co/nvidia/Nemotron-Labs-Cascade-3-30B-A3B",
+      "evaluatedAt": "2026-12-18",
+      "notes": "SWE Multilingual. Nemotron-Labs Cascade-3-30B-A3B model card table (SWE evaluations: mini-swe-agent 2.1.0; terminal: mini-swe-agent 2.4.6 and Claude Code 2.1.332; temperature 1.0, top_p 0.95)."
+    },
+    {
+      "benchmarkSlug": "swe-bench-pro",
+      "score": 59.4,
+      "source": "self-reported",
+      "sourceUrl": "https://huggingface.co/nvidia/Nemotron-Labs-Cascade-3-30B-A3B",
+      "evaluatedAt": "2026-12-18",
+      "notes": "SWE Pro V1 (the original public set). Nemotron-Labs Cascade-3-30B-A3B model card table (SWE evaluations: mini-swe-agent 2.1.0; terminal: mini-swe-agent 2.4.6 and Claude Code 2.1.332; temperature 1.0, top_p 0.95)."
+    },
+    {
+      "benchmarkSlug": "deepswe",
+      "score": 55.4,
+      "source": "self-reported",
+      "sourceUrl": "https://huggingface.co/nvidia/Nemotron-Labs-Cascade-3-30B-A3B",
+      "evaluatedAt": "2026-12-18",
+      "notes": "DeepSWE v1.1. Nemotron-Labs Cascade-3-30B-A3B model card table (SWE evaluations: mini-swe-agent 2.1.0; terminal: mini-swe-agent 2.4.6 and Claude Code 2.1.332; temperature 1.0, top_p 0.95)."
+    },
+    {
+      "benchmarkSlug": "terminal-bench-4",
+      "score": 19.1,
+      "source": "self-reported",
+      "sourceUrl": "https://huggingface.co/nvidia/Nemotron-Labs-Cascade-3-30B-A3B",
+      "evaluatedAt": "2026-12-18",
+      "notes": "Terminal Bench 4.0. Nemotron-Labs Cascade-3-30B-A3B model card table (SWE evaluations: mini-swe-agent 2.1.0; terminal: mini-swe-agent 2.4.6 and Claude Code 2.1.332; temperature 1.0, top_p 0.95)."
+    },
+    {
+      "benchmarkSlug": "nl2repo",
+      "score": 55.6,
+      "source": "self-reported",
+      "sourceUrl": "https://huggingface.co/nvidia/Nemotron-Labs-Cascade-3-30B-A3B",
+      "evaluatedAt": "2026-12-18",
+      "notes": "NL2Repo. Nemotron-Labs Cascade-3-30B-A3B model card table (SWE evaluations: mini-swe-agent 2.1.0; terminal: mini-swe-agent 2.4.6 and Claude Code 2.1.332; temperature 1.0, top_p 0.95)."
+    },
+    {
+      "benchmarkSlug": "cybergym",
+      "score": 74.5,
+      "source": "self-reported",
+      "sourceUrl": "https://huggingface.co/nvidia/Nemotron-Labs-Cascade-3-30B-A3B",
+      "evaluatedAt": "2026-12-18",
+      "notes": "CyberGym. Nemotron-Labs Cascade-3-30B-A3B model card table (SWE evaluations: mini-swe-agent 2.1.0; terminal: mini-swe-agent 2.4.6 and Claude Code 2.1.332; temperature 1.0, top_p 0.95)."
+    },
+    {
+      "benchmarkSlug": "browsecomp",
+      "score": 70.5,
+      "source": "self-reported",
+      "sourceUrl": "https://huggingface.co/nvidia/Nemotron-Labs-Cascade-3-30B-A3B",
+      "evaluatedAt": "2026-12-18",
+      "notes": "BrowseComp. Nemotron-Labs Cascade-3-30B-A3B model card table (SWE evaluations: mini-swe-agent 2.1.0; terminal: mini-swe-agent 2.4.6 and Claude Code 2.1.332; temperature 1.0, top_p 0.95)."
+    },
+    {
+      "benchmarkSlug": "aime",
+      "score": 93.8,
+      "source": "self-reported",
+      "sourceUrl": "https://huggingface.co/nvidia/Nemotron-Labs-Cascade-3-30B-A3B",
+      "evaluatedAt": "2026-12-18",
+      "notes": "AIME 2026. Nemotron-Labs Cascade-3-30B-A3B model card table (SWE evaluations: mini-swe-agent 2.1.0; terminal: mini-swe-agent 2.4.6 and Claude Code 2.1.332; temperature 1.0, top_p 0.95)."
+    },
+    {
+      "benchmarkSlug": "livecodebench",
+      "score": 84.2,
+      "source": "self-reported",
+      "sourceUrl": "https://huggingface.co/nvidia/Nemotron-Labs-Cascade-3-30B-A3B",
+      "evaluatedAt": "2026-12-18",
+      "notes": "LiveCodeBench v6. Nemotron-Labs Cascade-3-30B-A3B model card table (SWE evaluations: mini-swe-agent 2.1.0; terminal: mini-swe-agent 2.4.6 and Claude Code 2.1.332; temperature 1.0, top_p 0.95)."
+    },
+    {
+      "benchmarkSlug": "gpqa",
+      "score": 84.8,
+      "source": "self-reported",
+      "sourceUrl": "https://huggingface.co/nvidia/Nemotron-Labs-Cascade-3-30B-A3B",
+      "evaluatedAt": "2026-12-18",
+      "notes": "GPQA-Diamond. Nemotron-Labs Cascade-3-30B-A3B model card table (SWE evaluations: mini-swe-agent 2.1.0; terminal: mini-swe-agent 2.4.6 and Claude Code 2.1.332; temperature 1.0, top_p 0.95)."
+    },
+    {
+      "benchmarkSlug": "hle",
+      "score": 15.4,
+      "source": "self-reported",
+      "sourceUrl": "https://huggingface.co/nvidia/Nemotron-Labs-Cascade-3-30B-A3B",
+      "evaluatedAt": "2026-12-18",
+      "notes": "HLE without tools. Nemotron-Labs Cascade-3-30B-A3B model card table (SWE evaluations: mini-swe-agent 2.1.0; terminal: mini-swe-agent 2.4.6 and Claude Code 2.1.332; temperature 1.0, top_p 0.95)."
+    }
+  ],
+  "quants": [],
+  "vramQ4Gb": null,
+  "vramFp16Gb": null,
+  "tps4090": null,
+  "tpsNote": null,
+  "effortLabel": null,
+  "isDefaultConfig": true,
+  "isBestConfig": true
+}

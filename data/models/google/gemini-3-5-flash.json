@@ -4,7 +4,7 @@
   "orgSlug": "google",
   "familySlug": "gemini-3-5",
   "releaseDate": "2026-05-19",
-  "status": "released",
+  "status": "deprecated",
   "predecessor": null,
   "openness": "closed",
   "license": "Proprietary",
@@ -28,7 +28,7 @@
     "toolUse": true,
     "agentic": true
   },
-  "apiAvailable": true,
+  "apiAvailable": false,
   "price": {
     "input": 1.5,
     "output": 9
@@ -36,7 +36,7 @@
   "links": {
     "docs": "https://deepmind.google/models/gemini/flash/"
   },
-  "note": "First Flash to beat the prior-gen Pro flagship; I/O 2026 headline, 4x faster output than rival frontier models.",
+  "note": "First Flash to beat the prior-gen Pro flagship; I/O 2026 headline, 4x faster output than rival frontier models. Deprecated: the Google AI Studio deprecations page (checked Dec 3, 2026) says gemini-3.5-flash is no longer available in AI Studio and the endpoint automatically routes API requests to gemini-3.6-flash.",
   "quants": [],
   "vramQ4Gb": null,
   "vramFp16Gb": null,

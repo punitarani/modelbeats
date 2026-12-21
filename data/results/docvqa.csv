@@ -34,6 +34,8 @@ minimax-vl-01,96.4,self-reported,https://huggingface.co/MiniMaxAI/MiniMax-VL-01,
 mistral-small-3-1-24b,94.08,self-reported,https://huggingface.co/mistralai/Mistral-Small-3.1-24B-Instruct-2503,,
 mistral-small-3-2-24b,94.86,self-reported,https://huggingface.co/mistralai/Mistral-Small-3.2-24B-Instruct-2506,,Vision benchmark table on the HF model card.
 molmo-2-8b,93.2,self-reported,https://arxiv.org/abs/2601.10611,,"Molmo2 Technical Report Table 6, Molmo2-8B row; consistent with the paper's text noting Molmo2 is 'a bit behind the best open-weight model' on DocVQA (Qwen3-VL-8B=96.1, PLM-8B=94.6 both higher)."
+molmo-3-4b,95,self-reported,https://allenai.org/papers/molmo3,2026-12-03,"DocVQA test; Molmo3 tech report Table 51 (image benchmarks), Molmo3-4B row."
+molmo-3-8b,94.9,self-reported,https://allenai.org/papers/molmo3,2026-12-03,"DocVQA test; Molmo3 tech report Table 51 (image benchmarks), Molmo3-8B row."
 molmo-72b,93.5,self-reported,https://arxiv.org/abs/2409.17146,2024-09-25,"Molmo Technical Report Table 1, Molmo-72B row."
 naver-hyperclova-x-seed-think-32b,95.5,self-reported,https://arxiv.org/abs/2601.03286,2026-01-03,"Table 5, English vision-to-text benchmarks."
 nemotron-3-nano-omni,95.6,self-reported,https://arxiv.org/abs/2604.24954,,"Table 7, DocVQA Test split, reasoning-on mode; a separate Val-split ablation in Table 11 scores 95.2-95.3."

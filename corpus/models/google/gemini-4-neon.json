@@ -109,11 +109,11 @@
     },
     {
       "benchmarkSlug": "terminal-bench-science",
-      "score": 62.86,
+      "score": 68.57,
       "source": "independent",
-      "sourceUrl": "https://www.vals.ai/models/google_gemini-4-neon",
-      "evaluatedAt": "2026-11-18",
-      "notes": "Terminal-Bench-Science, Vals AI independent run (xhigh reasoning effort; ±5.82); #2 of 48 on the Vals model page dated Nov 18. No fallback rate or fallback model is shown."
+      "sourceUrl": "https://www.vals.ai/benchmarks/terminal-bench-science",
+      "evaluatedAt": "2026-12-03",
+      "notes": "Terminal-Bench-Science, Vals AI independent run (xhigh reasoning effort; ±5.82); #2 of 48 on the Vals model page dated Nov 18. No fallback rate or fallback model is shown. Re-run on Vals' rebuilt board (updated Dec 3, 2026), where every model now runs in mini-swe-agent; was 62.86 on the earlier board."
     },
     {
       "benchmarkSlug": "arena",
@@ -138,6 +138,21 @@
       "sourceUrl": "https://arcprize.org/results/google-gemini-4-neon",
       "evaluatedAt": "2026-11-18",
       "notes": "ARC Prize Verified result on the Semi-Private set, run by the ARC Prize team (results page dated 2026-11-18). Medium reasoning, the best of three variants (Low ties at 98.5 / 93.8; High 96.5 / 90.8). ARC Prize notes one Medium task stayed incomplete because of API issues, and lengthy API response times prevented xhigh runs and any ARC-AGI-3 run."
+    },
+    {
+      "benchmarkSlug": "gpqa",
+      "score": 96.3,
+      "source": "independent",
+      "sourceUrl": "https://epoch.ai/models/gemini-4-neon",
+      "notes": "GPQA Diamond, Epoch AI's independent capability evaluation (xhigh thinking); exact value from Epoch's benchmarks.csv data download (0.9628, gemini-4-neon xhigh); the model page shows 96%. Run date not shown, so evaluatedAt is left blank (the same batch's FrontierMath run is dated 2026-11-19)."
+    },
+    {
+      "benchmarkSlug": "frontiermath-tier1-3",
+      "score": 91.2,
+      "source": "independent",
+      "sourceUrl": "https://epoch.ai/models/gemini-4-neon",
+      "evaluatedAt": "2026-11-19",
+      "notes": "FrontierMath Tiers 1-3 (v2), Epoch AI's independent capability evaluation (xhigh thinking); exact value from Epoch's benchmarks.csv data download (0.9123, gemini-4-neon xhigh); the model page shows 91%. Epoch also lists FrontierMath Tier 4 (v2) at 97.6% (0.9756), which is above the frontiermath-tier4 bound (normMax 88, ceiling 96.8), so that row is not filed; widening the bound is the maintainer's call."
     }
   ]
 }
