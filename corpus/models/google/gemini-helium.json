@@ -54,6 +54,14 @@
       "sourceUrl": "https://deepmind.google/models/model-cards/gemini-helium/",
       "evaluatedAt": "2026-12-18",
       "notes": "Terminal-Bench Science, Gemini Helium model card table, 'Native harness' (Gemini Hydrogen 52.9, GPT-6.1 Terra 58.3, Claude Sonnet 5.5 59.9 in the same table)."
+    },
+    {
+      "benchmarkSlug": "arena",
+      "score": 1496,
+      "source": "independent",
+      "sourceUrl": "https://arena.ai/leaderboard/chat/text/models/gemini-helium-xhigh-u26j",
+      "evaluatedAt": "2026-12-17",
+      "notes": "Text Arena row 'Gemini Helium (xHigh)', 1,496 ± 10 with 5,582 votes, #15 of 431 (rank spread 6-33). Board dated Dec 17 2026 (Arena's changelog lists the addition on Dec 18); the row carries no Preliminary marker. No arena row in the corpus before."
     }
   ],
   "quants": [],
