@@ -2,12 +2,12 @@ import { expect, test } from '@playwright/test'
 import { gotoHydrated } from './helpers'
 
 test.describe('organization + family hubs', () => {
-  test('/organizations/anthropic lists its 33 models with cadence', async ({ page }) => {
+  test('/organizations/anthropic lists its 35 models with cadence', async ({ page }) => {
     await gotoHydrated(page, '/organizations/anthropic')
-    await expect(page.getByTestId('org-meta')).toContainText('33 tracked models · 9 families')
-    await expect(page.getByTestId('org-model-row')).toHaveCount(33)
-    // rows sort by release date desc — Claude Fable 5.2 (2026-11-09, ahead of same-day Mythos 5.2) is Anthropic's newest
-    await expect(page.getByTestId('org-model-row').first()).toContainText('Claude Fable 5.2')
+    await expect(page.getByTestId('org-meta')).toContainText('35 tracked models · 10 families')
+    await expect(page.getByTestId('org-model-row')).toHaveCount(35)
+    // rows sort by release date desc — Claude Opus 5.6 (2026-12-21, ahead of same-day Sonnet 5.6) is Anthropic's newest
+    await expect(page.getByTestId('org-model-row').first()).toContainText('Claude Opus 5.6')
   })
 
   test('/families/claude-4 shows progression and succession deltas', async ({ page }) => {

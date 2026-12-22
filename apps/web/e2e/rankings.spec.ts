@@ -12,7 +12,7 @@ test.describe('rankings', () => {
     // #1 row is the broadly-benchmarked frontier leader (Frontier Elo, D21)
     const first = page.getByTestId('ranking-row').first()
     await expect(first).toContainText('GPT-6.3 Astra')
-    await expect(first).toContainText('3324.6')
+    await expect(first).toContainText('3351.6')
   })
 
   test('column sort click mutates URL and reorders rows', async ({ page }) => {
@@ -52,7 +52,7 @@ test.describe('rankings', () => {
     await gotoHydrated(page, '/rankings')
     await pickOption(page, 'rankings-org', 'Anthropic')
     await expect(page).toHaveURL(/org=anthropic/)
-    await expect(page.getByTestId('rankings-meta')).toContainText('33 models')
+    await expect(page.getByTestId('rankings-meta')).toContainText('35 models')
   })
 
   test('category param filters benchmark columns; bogus category 404s', async ({ page }) => {
