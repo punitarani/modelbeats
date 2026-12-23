@@ -84,18 +84,20 @@ test.describe('dashboard overview', () => {
 
   test('scatter tooltip appears on hover and on keyboard focus', async ({ page }) => {
     await gotoHydrated(page, '/')
-    // Kimi K3.1 Pro is priced + rank-eligible and sits alone at the top, so no neighbour covers it
-    const point = page.locator('a[aria-label^="Kimi K3.1 Pro —"]')
+    // GPT-6.3 Astra is priced + rank-eligible and sits alone at the top of the chart, so no
+    // neighbour covers it (Kimi K3.1 Pro now shares its spot with GPT-6.1 Sol: same $10/M output
+    // price and Elo within 1 point, so the nearest-point tooltip can land on either)
+    const point = page.locator('a[aria-label^="GPT-6.3 Astra —"]')
     await point.hover()
     const tip = page.getByTestId('chart-tip')
     await expect(tip).toBeVisible()
-    await expect(tip).toContainText('Kimi K3.1 Pro')
+    await expect(tip).toContainText('GPT-6.3 Astra')
     await expect(tip).toContainText('Elo')
     await page.mouse.move(0, 0)
     await expect(tip).toHaveCount(0)
     // keyboard parity: the same details on focus (dataviz interaction rule)
     await point.focus()
-    await expect(page.getByTestId('chart-tip')).toContainText('Kimi K3.1 Pro')
+    await expect(page.getByTestId('chart-tip')).toContainText('GPT-6.3 Astra')
   })
 
   test('top-ranked rail is ordered by Elo and quick compare navigates', async ({ page }) => {
@@ -103,7 +105,7 @@ test.describe('dashboard overview', () => {
     const rail = page.getByTestId('arena-rail')
     // rail now leads with the #1 overall model by Elo rating
     await expect(rail).toContainText('GPT-6.3 Astra')
-    await expect(rail).toContainText('3321.7')
+    await expect(rail).toContainText('3315.7')
     await pickOption(page, 'qc-b', 'Llama 3.1 405B — Meta')
     await page.getByTestId('qc-go').click()
     // quick-compare slot A defaults to the #1 rank-eligible model (GPT-6.3 Astra)
