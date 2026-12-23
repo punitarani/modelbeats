@@ -191,11 +191,11 @@ describe('derived scores match the D21 contract (goldens)', () => {
       .filter((m) => m.rankOverall != null && m.rankOverall <= 5)
       .sort((a, b) => (a.rankOverall ?? 0) - (b.rankOverall ?? 0))
     expect(top5.map((m) => [m.slug, m.overallIndex])).toEqual([
-      ['gpt-6-3-astra', 3351.2],
-      ['gemini-4-neon', 3139.5],
-      ['gemini-4-carbon', 3130.8],
-      ['claude-fable-5-2', 3047.3],
-      ['gpt-6-cyber', 3032.1],
+      ['gpt-6-3-astra', 3344.3],
+      ['claude-opus-5-6', 3295.9],
+      ['gemini-4-neon', 3136.4],
+      ['gemini-4-carbon', 3129.1],
+      ['claude-fable-5-2', 3046.1],
     ])
   })
 
@@ -253,7 +253,7 @@ describe('derived scores match the D21 contract (goldens)', () => {
     const llama = models.find((m) => m.slug === 'llama-3-1-405b')
     expect(llama?.ranked).toBe(true)
     expect(llama?.overallIndex).toBe(1015.9)
-    expect(llama?.rankOverall).toBe(250)
+    expect(llama?.rankOverall).toBe(251)
     // categoryIdx stays min-max (D21 keeps the radar on D2 bounds) — unchanged literals
     expect(llama?.categoryIdx).toEqual({
       'human-preference': 68.4,
@@ -280,8 +280,8 @@ describe('derived scores match the D21 contract (goldens)', () => {
     const { models, movers } = await derived()
     expect(movers.map((m) => [m.slug, m.prevSlug, m.delta])).toEqual([
       ['sarvam-105b', 'sarvam-1-2b', 1621.5],
-      ['mistral-large-4', 'mistral-large-3', 1199.6],
-      ['smollm3-3b-think', 'smollm2-1-7b', 1002.5],
+      ['mistral-large-4', 'mistral-large-3', 1199.5],
+      ['smollm3-3b-think', 'smollm2-1-7b', 1002.6],
       ['deepseek-v4-flash-0731', 'deepseek-v4-flash-non-think', 920.8],
       ['hy3', 'hunyuan-a13b', 887],
     ])
