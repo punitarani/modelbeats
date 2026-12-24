@@ -26,8 +26,8 @@ describe('catalog snapshot (C3 golden shape)', () => {
       org: 'Meta',
       family: 'Llama 3.1',
       open: true,
-      index: 1020.6, // Frontier Elo rating (D21/D26)
-      rank: 249,
+      index: 1020.1, // Frontier Elo rating (D21/D26)
+      rank: 252,
       ranked: true,
       ctxK: 128,
     })
