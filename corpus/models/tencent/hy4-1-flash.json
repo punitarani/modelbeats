@@ -1,0 +1,62 @@
+{
+  "name": "Hy4.1 Flash",
+  "org": "Tencent",
+  "family": "Hunyuan",
+  "slug": "hy4-1-flash",
+  "releaseDate": "2026-12-24",
+  "predecessor": "hy4-flash",
+  "status": "released",
+  "openness": "open-weights",
+  "license": "Tencent Hy License",
+  "paramsB": 220,
+  "activeParamsB": 12,
+  "archClass": "moe",
+  "archDisplay": "MoE (LatentMoE, 16 of 512 routed experts + 1 shared), 220B total parameters (including 64B Engram parameters) with 12B active per token; hybrid sparse + sliding-window attention (1:3); natively multimodal, 1M-token context",
+  "ctxK": 1000,
+  "modalities": [
+    "text",
+    "vision"
+  ],
+  "langCount": null,
+  "capabilities": {
+    "reasoning": true,
+    "coding": true,
+    "vision": true,
+    "functionCalling": true,
+    "toolUse": true,
+    "agentic": false
+  },
+  "apiAvailable": true,
+  "price": {
+    "input": 0.07,
+    "output": 0.281,
+    "provider": "Tencent Cloud",
+    "effectiveAt": "2026-12-24"
+  },
+  "links": {
+    "docs": "https://github.com/Tencent-Hunyuan/Hy4.1-flash",
+    "hf": "tencent/Hy4.1-flash"
+  },
+  "note": "Tencent's Hy4.1 Flash, released and open-sourced Dec 24, 2026 (official launch post on Tencent News and the GitHub/Hugging Face READMEs) after a Dec 21-23 WorkBuddy whitelist beta. OPEN WEIGHTS: tencent/Hy4.1-flash (and -INT4) on Hugging Face, ModelScope and AtomGit under the Tencent Hy License. Same size as Hy4 Flash per the card: 220B total including 64B Engram parameters (table: 155.5B + 63.5B Engram + 0.43B ViT + 0.85B DFly2.1 drafter), 11.3B text + 0.43B vision active, 1M context; the HF safetensors index totals 220.26B. Post-training was scaled up with the WorkBuddy Harness in the RL loop. Pricing is unchanged from Hy4 Flash (README: 'priced the same as Hy4 flash'; launch post: CNY 0.5 input / 2 output / 0.02 cached per Mtok), and Tencent Cloud's Dec 24 notice says TokenHub's hy4-flash model ID was silently upgraded to Hy4.1 Flash from 14:00 Beijing time with billing unchanged, so the USD list price filed for Hy4 Flash ($0.07/$0.281) carries over. NOT FILED: OSWorld 2.1 74.9% (newer OSWorld version than the corpus column; WorkBuddy harness); the 27 few-shot rows in the README are for the Base model, not this instruct model; WorkIndex 2.0 is internal and shown only as a chart. Spec-only, so unranked.",
+  "quants": [],
+  "vramQ4Gb": null,
+  "vramFp16Gb": null,
+  "tps4090": null,
+  "tpsNote": null,
+  "effortLabel": null,
+  "isDefaultConfig": true,
+  "isBestConfig": true,
+  "specSources": {
+    "releaseDate": "https://news.qq.com/rain/a/20261224A09H9500",
+    "paramsB": "https://huggingface.co/tencent/Hy4.1-flash",
+    "activeParamsB": "https://huggingface.co/tencent/Hy4.1-flash",
+    "archDisplay": "https://huggingface.co/tencent/Hy4.1-flash",
+    "ctxK": "https://huggingface.co/tencent/Hy4.1-flash",
+    "modalities": "https://huggingface.co/tencent/Hy4.1-flash",
+    "price": "https://cloud.tencent.com/announce/detail/2636",
+    "license": "https://huggingface.co/tencent/Hy4.1-flash",
+    "openness": "https://huggingface.co/tencent/Hy4.1-flash",
+    "apiAvailable": "https://cloud.tencent.com/announce/detail/2636"
+  },
+  "results": []
+}

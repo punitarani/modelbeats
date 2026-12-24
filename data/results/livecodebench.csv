@@ -123,6 +123,7 @@ nemotron-3-nano-omni,63.2,self-reported,https://arxiv.org/abs/2604.24954,,Table 
 nemotron-3-super,81.19,self-reported,https://arxiv.org/abs/2604.12374,,"Table 5, LiveCodeBench v5 (2024-07 to 2024-12)."
 nemotron-3-ultra-550b-a55b,89,self-reported,https://huggingface.co/nvidia/NVIDIA-Nemotron-3-Ultra-550B-A55B-BF16,,v6
 nemotron-labs-cascade-3-30b-a3b,84.2,self-reported,https://huggingface.co/nvidia/Nemotron-Labs-Cascade-3-30B-A3B,2026-12-18,"LiveCodeBench v6. Nemotron-Labs Cascade-3-30B-A3B model card table (SWE evaluations: mini-swe-agent 2.1.0; terminal: mini-swe-agent 2.4.6 and Claude Code 2.1.332; temperature 1.0, top_p 0.95)."
+nemotron-labs-dory2-0-4b,77.4,self-reported,https://huggingface.co/nvidia/NVIDIA-Nemotron-Labs-Dory2.0-4B-BF16,2026-12-22,"LiveCodeBench v6 (454 problems). Dory2.0-4B model card table, K=4 loops column (accuracy measured by NVIDIA with NeMo Gym / NeMo Evaluator SDK, single run; temperature 1.0, top_p 0.95)."
 nemotron-nano-2-nemotron-nano-9b-v2,71.1,self-reported,https://huggingface.co/nvidia/NVIDIA-Nemotron-Nano-9B-v2,,"Reasoning On, vs Qwen3-8B's 59.5"
 olmo-3-7b,29.5,self-reported,https://huggingface.co/allenai/Olmo-3-7B-Instruct,,LiveCodeBench v3
 olmo-3-think-32b,83.5,self-reported,https://huggingface.co/allenai/Olmo-3-32B-Think,,LiveCodeBench v3; Qwen 3 32B 90.2

@@ -108,6 +108,7 @@ muse-glimmer-30b,94.7,self-reported,https://huggingface.co/meta-models/Muse-Glim
 nemotron-3-nano-omni,82.1,self-reported,https://arxiv.org/abs/2604.24954,,"Table 10; AIME25, no tools, Pass@1 average of 8 runs."
 nemotron-3-super,90.21,self-reported,https://arxiv.org/abs/2604.12374,,"Table 5, AIME25 no tools."
 nemotron-labs-cascade-3-30b-a3b,93.8,self-reported,https://huggingface.co/nvidia/Nemotron-Labs-Cascade-3-30B-A3B,2026-12-18,"AIME 2026. Nemotron-Labs Cascade-3-30B-A3B model card table (SWE evaluations: mini-swe-agent 2.1.0; terminal: mini-swe-agent 2.4.6 and Claude Code 2.1.332; temperature 1.0, top_p 0.95)."
+nemotron-labs-dory2-0-4b,93.4,self-reported,https://huggingface.co/nvidia/NVIDIA-Nemotron-Labs-Dory2.0-4B-BF16,2026-12-22,"AIME 2026. Dory2.0-4B model card table, K=4 loops column (accuracy measured by NVIDIA with NeMo Gym / NeMo Evaluator SDK, single run; temperature 1.0, top_p 0.95). AIME25 is 94.6."
 nemotron-nano-2-nemotron-nano-9b-v2,72.1,self-reported,https://huggingface.co/nvidia/NVIDIA-Nemotron-Nano-9B-v2,,"AIME25, Reasoning On, vs Qwen3-8B's 69.3"
 olala-v1-0-mini-7a1b,61.3,self-reported,https://huggingface.co/OVHaiLLM/Olala-v1.0-mini-7A1B,2026-11-19,"Olala v1.0 mini 7A1B column of the comparison table on the OVHaiLLM Hugging Face model card (zero-shot, reasoning effort high; pass@1 averaged over 5 samples); AIME 2025 row (AIME 2024 60.7 not filed)."
 olmo-3-7b,44.3,self-reported,https://huggingface.co/allenai/Olmo-3-7B-Instruct,,AIME 2024
