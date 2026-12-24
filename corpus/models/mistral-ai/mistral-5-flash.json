@@ -36,7 +36,7 @@
     "docs": "https://docs.mistral.ai/models/mistral-5-flash",
     "hf": "mistralai/NemoChonk-Flash-422B-A24B-Preview"
   },
-  "note": "Mistral's December 17, 2026 public preview of the Mistral 5 family (nicknamed the NemoChonks). Flash is the larger of the two, built for agentic and coding workloads; Mistral's post cites 40.4 on the Artificial Analysis Intelligence Index. The docs list it as mistral-5-flash (mistral-5-0-flash), 422.1B total / 24.1B active parameters with a 1.6B vision encoder, 1M context and 256K max output. Preview API price is $0.21 input / $0.025 cached input / $0.6 output per Mtok. Not filed: the card's benchmark tables are Artificial Analysis Intelligence Index v5.0.2 and Cyber Index components run on AA's harness (AA-Briefcase v1.1 is an excluded launch figure; AutomationBench-AA, GDP.pdf all-pass, Terminal-Bench-Science, CWE-Bench-AA and CyberGym-E2E are AA variants not comparable with the lab- or Collinear-reported columns; FrontierCode 2.0, Terminal-Bench 4.1, CritPt v2 Hard, AA-Omniscience, HLE-Diamond and DeepsecBench have no corpus column), plus Mistral's internal and Surge AI win-rate evaluations. Spec-only, so unranked. Predecessor is null: Mistral 5 is a new family, not a Mistral Large successor.",
+  "note": "Mistral's December 17, 2026 public preview of the Mistral 5 family (nicknamed the NemoChonks). Flash is the larger of the two, built for agentic and coding workloads; Mistral's post cites 40.4 on the Artificial Analysis Intelligence Index. The docs list it as mistral-5-flash (mistral-5-0-flash), 422.1B total / 24.1B active parameters with a 1.6B vision encoder, 1M context and 256K max output. Preview API price is $0.21 input / $0.025 cached input / $0.6 output per Mtok. Not filed: the card's benchmark tables are Artificial Analysis Intelligence Index v5.0.2 and Cyber Index components run on AA's harness (AA-Briefcase v1.1 is an excluded launch figure; AutomationBench-AA, GDP.pdf all-pass, Terminal-Bench-Science, CWE-Bench-AA and CyberGym-E2E are AA variants not comparable with the lab- or Collinear-reported columns; FrontierCode 2.0, Terminal-Bench 4.1, CritPt v2 Hard, AA-Omniscience, HLE-Diamond and DeepsecBench have no corpus column), plus Mistral's internal and Surge AI win-rate evaluations. Epoch AI's independent runs of the preview (max) add GPQA Diamond 93.6, FrontierMath Tiers 1-3 82.1 and Tier 4 56.1 (Dec 18), so with the Text Arena row it is now ranked; Epoch's CritPt v2, SimpleQA Verified, EBR-bench and Mystery Game Puzzles runs have no corpus column. Predecessor is null: Mistral 5 is a new family, not a Mistral Large successor.",
   "quants": [],
   "vramQ4Gb": null,
   "vramFp16Gb": null,
@@ -55,5 +55,38 @@
     "license": "https://mistral.ai/news/mistral-5/",
     "openness": "https://huggingface.co/mistralai/NemoChonk-Flash-422B-A24B-Preview"
   },
-  "results": []
+  "results": [
+    {
+      "benchmarkSlug": "arena",
+      "score": 1443,
+      "source": "arena",
+      "sourceUrl": "https://arena.ai/leaderboard/chat/text/models/mistral-5-flash-max-gc9f",
+      "evaluatedAt": "2026-12-21",
+      "notes": "Text Arena row 'Mistral 5 Flash (max)', 1,443 ± 12 with 3,501 votes, #100 of 433 (rank spread 71-134). Board dated Dec 21 2026 (Arena's changelog lists the addition the same day); the row carries no Preliminary marker. No arena row in the corpus before."
+    },
+    {
+      "benchmarkSlug": "gpqa",
+      "score": 93.6,
+      "source": "independent",
+      "sourceUrl": "https://epoch.ai/models/mistral-5-flash-preview",
+      "evaluatedAt": "2026-12-18",
+      "notes": "GPQA Diamond, Epoch AI's independent capability evaluation (max, Mistral 5 Flash Preview); exact value from Epoch's benchmarks.csv data download (0.9362, ±0.01); the model page rounds it to 94%."
+    },
+    {
+      "benchmarkSlug": "frontiermath-tier1-3",
+      "score": 82.1,
+      "source": "independent",
+      "sourceUrl": "https://epoch.ai/models/mistral-5-flash-preview",
+      "evaluatedAt": "2026-12-18",
+      "notes": "FrontierMath Tiers 1-3 (v2), Epoch AI's independent capability evaluation (max, Mistral 5 Flash Preview); exact value from Epoch's benchmarks.csv data download (0.8211, ±0.02); the model page rounds it to 82%."
+    },
+    {
+      "benchmarkSlug": "frontiermath-tier4",
+      "score": 56.1,
+      "source": "independent",
+      "sourceUrl": "https://epoch.ai/models/mistral-5-flash-preview",
+      "evaluatedAt": "2026-12-18",
+      "notes": "FrontierMath Tier 4 (v2), Epoch AI's independent capability evaluation (max, Mistral 5 Flash Preview); exact value from Epoch's benchmarks.csv data download (0.5610, ±0.08); the model page rounds it to 56%."
+    }
+  ]
 }
