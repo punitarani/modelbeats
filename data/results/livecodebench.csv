@@ -172,6 +172,7 @@ qwen3-max,57.5,self-reported,https://felloai.com/qwen-3-max-ai-all-you-need-to-k
 qwq-32b,63.4,self-reported,https://www.datacamp.com/blog/qwq-32b,,
 qwq-32b-preview,50,self-reported,https://qwenlm.github.io/blog/qwq-32b-preview/,,
 reka-flash-3,62,self-reported,https://reka.ai/news/introducing-reka-flash,2025-03-10,Labeled 'LiveCodeBench V5' in the official launch blog's benchmark chart
+sage-ncp-preview-9b-instruct,66.07,self-reported,https://huggingface.co/internlm/Sage-NCP-Preview-9B-Instruct,2026-12-23,"LiveCodeBench v6 (release_v6 code_generation_lite, all 1,055 problems), pass@1. Sage 9B column of the official model card table, thinking enabled."
 sarvam-105b,71.7,self-reported,https://huggingface.co/sarvamai/sarvam-105b,2026-02-18,LiveCodeBench v6
 sarvam-105b-1711,75.3,self-reported,https://huggingface.co/sarvamai/sarvam-105b-1711,2026-11-22,"LiveCodeBench v6 (Aug 2024-May 2025 problems), mean@8. BF16 column of the Hugging Face model card's benchmark table (thinking mode)."
 seed-oss-36b,67.4,self-reported,https://huggingface.co/ByteDance-Seed/Seed-OSS-36B-Instruct,,LiveCodeBench v6

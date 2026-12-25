@@ -34,6 +34,7 @@ qwen2-5-32b,67.2,self-reported,https://qwenlm.github.io/blog/qwen2.5-llm/,2024-0
 qwen2-5-72b,69.2,self-reported,https://qwenlm.github.io/blog/qwen2.5-llm/,2024-09-19,Base model
 qwen2-5-7b,62.9,self-reported,https://qwenlm.github.io/blog/qwen2.5-llm/,2024-09-19,Base model
 qwen2-5-coder-32b,68.2,self-reported,https://arxiv.org/abs/2409.12186,2024-11-12,"Base model, Table 5; this is the value that was previously mislabeled under the bigcodebench slug (see corrections)"
+sage-ncp-preview-9b-instruct,70.9,self-reported,https://huggingface.co/internlm/Sage-NCP-Preview-9B-Instruct,2026-12-23,"MBPP+ pass@1. Sage 9B column of the official model card table, thinking enabled."
 skywork-o1-open-llama-3-1-8b,65.2,self-reported,https://huggingface.co/Skywork/Skywork-o1-Open-Llama-3.1-8B,2024-11-26,"MBPP+ column, official HF model card table (row 'Skywork-o1-Open-8B')."
 starcoder-15-5b,46.1,independent,https://evalplus.github.io/leaderboard.html,,"EvalPlus leaderboard row 'StarCoder-15B' (linked to huggingface.co/bigcode/starcoder, confirming same model), MBPP+ pass@1 greedy decoding, non-prompted/completion mode. Cross-checked against the underlying results.json backing the public leaderboard. Not previously tracked (only base MBPP was)."
 starcoder2-15b,53.1,curated,https://arxiv.org/abs/2402.19173,2024-02-28,"MBPP+ pass@1, from Table 9 of the StarCoder2 & The Stack v2 paper (Lozhkov et al., 2024), EvalPlus methodology, greedy decoding."

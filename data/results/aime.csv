@@ -149,6 +149,7 @@ qwen3-max,80.6,self-reported,https://felloai.com/qwen-3-max-ai-all-you-need-to-k
 qwq-32b,79.5,self-reported,https://www.datacamp.com/blog/qwq-32b,,"AIME24; DeepSeek-R1 79.8, o1-mini 63.6"
 qwq-32b-preview,50,self-reported,https://qwenlm.github.io/blog/qwq-32b-preview/,,AIME 2024
 r1-1776,79.8,self-reported,https://www.deeplearning.ai/the-batch/perplexity-launches-uncensored-version-of-deepseek-r1-ai-model,,"AIME 2024 pass@1, relaying Perplexity's own launch benchmark chart (original R1-1776 base model scored 80.96 on the same eval) [score corrected during round-5 full-corpus accuracy re-verify: 80.96 -> 79.8]"
+sage-ncp-preview-9b-instruct,76.88,self-reported,https://huggingface.co/internlm/Sage-NCP-Preview-9B-Instruct,2026-12-23,"AIME 2026, mean accuracy over 32 samples (avg@32). Sage 9B column of the official model card table, thinking enabled."
 sarvam-105b,88.3,self-reported,https://huggingface.co/sarvamai/sarvam-105b,2026-02-18,"AIME 2025, without tools (96.7 with tools)"
 sarvam-105b-1711,87.9,self-reported,https://huggingface.co/sarvamai/sarvam-105b-1711,2026-11-22,"AIME 2025, no tools, mean@64. BF16 column of the Hugging Face model card's benchmark table (thinking mode)."
 seed-oss-36b,91.7,self-reported,https://huggingface.co/ByteDance-Seed/Seed-OSS-36B-Instruct,,AIME24
