@@ -123,6 +123,7 @@ nemotron-3-nano-omni,63.2,self-reported,https://arxiv.org/abs/2604.24954,,Table 
 nemotron-3-super,81.19,self-reported,https://arxiv.org/abs/2604.12374,,"Table 5, LiveCodeBench v5 (2024-07 to 2024-12)."
 nemotron-3-ultra-550b-a55b,89,self-reported,https://huggingface.co/nvidia/NVIDIA-Nemotron-3-Ultra-550B-A55B-BF16,,v6
 nemotron-labs-cascade-3-30b-a3b,84.2,self-reported,https://huggingface.co/nvidia/Nemotron-Labs-Cascade-3-30B-A3B,2026-12-18,"LiveCodeBench v6. Nemotron-Labs Cascade-3-30B-A3B model card table (SWE evaluations: mini-swe-agent 2.1.0; terminal: mini-swe-agent 2.4.6 and Claude Code 2.1.332; temperature 1.0, top_p 0.95)."
+nemotron-labs-dory2-0-4b,77.4,self-reported,https://huggingface.co/nvidia/NVIDIA-Nemotron-Labs-Dory2.0-4B-BF16,2026-12-22,"LiveCodeBench v6 (454 problems). Dory2.0-4B model card table, K=4 loops column (accuracy measured by NVIDIA with NeMo Gym / NeMo Evaluator SDK, single run; temperature 1.0, top_p 0.95)."
 nemotron-nano-2-nemotron-nano-9b-v2,71.1,self-reported,https://huggingface.co/nvidia/NVIDIA-Nemotron-Nano-9B-v2,,"Reasoning On, vs Qwen3-8B's 59.5"
 olmo-3-7b,29.5,self-reported,https://huggingface.co/allenai/Olmo-3-7B-Instruct,,LiveCodeBench v3
 olmo-3-think-32b,83.5,self-reported,https://huggingface.co/allenai/Olmo-3-32B-Think,,LiveCodeBench v3; Qwen 3 32B 90.2
@@ -171,6 +172,7 @@ qwen3-max,57.5,self-reported,https://felloai.com/qwen-3-max-ai-all-you-need-to-k
 qwq-32b,63.4,self-reported,https://www.datacamp.com/blog/qwq-32b,,
 qwq-32b-preview,50,self-reported,https://qwenlm.github.io/blog/qwq-32b-preview/,,
 reka-flash-3,62,self-reported,https://reka.ai/news/introducing-reka-flash,2025-03-10,Labeled 'LiveCodeBench V5' in the official launch blog's benchmark chart
+sage-ncp-preview-9b-instruct,66.07,self-reported,https://huggingface.co/internlm/Sage-NCP-Preview-9B-Instruct,2026-12-23,"LiveCodeBench v6 (release_v6 code_generation_lite, all 1,055 problems), pass@1. Sage 9B column of the official model card table, thinking enabled."
 sarvam-105b,71.7,self-reported,https://huggingface.co/sarvamai/sarvam-105b,2026-02-18,LiveCodeBench v6
 sarvam-105b-1711,75.3,self-reported,https://huggingface.co/sarvamai/sarvam-105b-1711,2026-11-22,"LiveCodeBench v6 (Aug 2024-May 2025 problems), mean@8. BF16 column of the Hugging Face model card's benchmark table (thinking mode)."
 seed-oss-36b,67.4,self-reported,https://huggingface.co/ByteDance-Seed/Seed-OSS-36B-Instruct,,LiveCodeBench v6

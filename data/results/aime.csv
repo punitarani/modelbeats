@@ -108,6 +108,7 @@ muse-glimmer-30b,94.7,self-reported,https://huggingface.co/meta-models/Muse-Glim
 nemotron-3-nano-omni,82.1,self-reported,https://arxiv.org/abs/2604.24954,,"Table 10; AIME25, no tools, Pass@1 average of 8 runs."
 nemotron-3-super,90.21,self-reported,https://arxiv.org/abs/2604.12374,,"Table 5, AIME25 no tools."
 nemotron-labs-cascade-3-30b-a3b,93.8,self-reported,https://huggingface.co/nvidia/Nemotron-Labs-Cascade-3-30B-A3B,2026-12-18,"AIME 2026. Nemotron-Labs Cascade-3-30B-A3B model card table (SWE evaluations: mini-swe-agent 2.1.0; terminal: mini-swe-agent 2.4.6 and Claude Code 2.1.332; temperature 1.0, top_p 0.95)."
+nemotron-labs-dory2-0-4b,93.4,self-reported,https://huggingface.co/nvidia/NVIDIA-Nemotron-Labs-Dory2.0-4B-BF16,2026-12-22,"AIME 2026. Dory2.0-4B model card table, K=4 loops column (accuracy measured by NVIDIA with NeMo Gym / NeMo Evaluator SDK, single run; temperature 1.0, top_p 0.95). AIME25 is 94.6."
 nemotron-nano-2-nemotron-nano-9b-v2,72.1,self-reported,https://huggingface.co/nvidia/NVIDIA-Nemotron-Nano-9B-v2,,"AIME25, Reasoning On, vs Qwen3-8B's 69.3"
 olala-v1-0-mini-7a1b,61.3,self-reported,https://huggingface.co/OVHaiLLM/Olala-v1.0-mini-7A1B,2026-11-19,"Olala v1.0 mini 7A1B column of the comparison table on the OVHaiLLM Hugging Face model card (zero-shot, reasoning effort high; pass@1 averaged over 5 samples); AIME 2025 row (AIME 2024 60.7 not filed)."
 olmo-3-7b,44.3,self-reported,https://huggingface.co/allenai/Olmo-3-7B-Instruct,,AIME 2024
@@ -148,6 +149,7 @@ qwen3-max,80.6,self-reported,https://felloai.com/qwen-3-max-ai-all-you-need-to-k
 qwq-32b,79.5,self-reported,https://www.datacamp.com/blog/qwq-32b,,"AIME24; DeepSeek-R1 79.8, o1-mini 63.6"
 qwq-32b-preview,50,self-reported,https://qwenlm.github.io/blog/qwq-32b-preview/,,AIME 2024
 r1-1776,79.8,self-reported,https://www.deeplearning.ai/the-batch/perplexity-launches-uncensored-version-of-deepseek-r1-ai-model,,"AIME 2024 pass@1, relaying Perplexity's own launch benchmark chart (original R1-1776 base model scored 80.96 on the same eval) [score corrected during round-5 full-corpus accuracy re-verify: 80.96 -> 79.8]"
+sage-ncp-preview-9b-instruct,76.88,self-reported,https://huggingface.co/internlm/Sage-NCP-Preview-9B-Instruct,2026-12-23,"AIME 2026, mean accuracy over 32 samples (avg@32). Sage 9B column of the official model card table, thinking enabled."
 sarvam-105b,88.3,self-reported,https://huggingface.co/sarvamai/sarvam-105b,2026-02-18,"AIME 2025, without tools (96.7 with tools)"
 sarvam-105b-1711,87.9,self-reported,https://huggingface.co/sarvamai/sarvam-105b-1711,2026-11-22,"AIME 2025, no tools, mean@64. BF16 column of the Hugging Face model card's benchmark table (thinking mode)."
 seed-oss-36b,91.7,self-reported,https://huggingface.co/ByteDance-Seed/Seed-OSS-36B-Instruct,,AIME24

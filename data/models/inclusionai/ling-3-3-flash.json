@@ -1,0 +1,46 @@
+{
+  "slug": "ling-3-3-flash",
+  "name": "Ling-3.3-flash",
+  "orgSlug": "inclusionai",
+  "familySlug": "ling-3-3",
+  "releaseDate": "2026-12-24",
+  "status": "released",
+  "predecessor": null,
+  "openness": "open-weights",
+  "license": "MIT",
+  "paramsB": 560,
+  "activeParamsB": 25,
+  "archClass": "hybrid",
+  "archDisplay": "Native multimodal hybrid-linear MoE: 72 layers, 63 KDA + 9 CSA attention layers (7:1), 4 dense layers, 512 routed / 1 shared / 8 active experts, hidden 4096; native 1M-token context",
+  "ctxK": 1000,
+  "modalities": [
+    "text",
+    "vision",
+    "video"
+  ],
+  "langCount": null,
+  "capabilities": {
+    "reasoning": true,
+    "coding": true,
+    "vision": true,
+    "functionCalling": true,
+    "toolUse": true,
+    "agentic": true
+  },
+  "apiAvailable": false,
+  "price": null,
+  "links": {
+    "hf": "inclusionAI/Ling-3.3-flash"
+  },
+  "note": "inclusionAI's (Ant Group) Ling 3.3 native multimodal flagship, released as MIT-licensed open weights on Hugging Face and ModelScope (repo created 2026-12-24T06:30Z; model card completed Dec 25) alongside the Ling-Harness coding agent. Same scale as Ling-3.2-flash: 560B total / 25B active (Hugging Face counts 564.47B stored FP8/BF16 parameters, as for 3.2), text, image and video in, native 1M context; the attention mix moves from Gated MLA to CSA layers. It is filed in a new 'Ling 3.3' family with predecessor null, following the per-version Ling families already in the corpus (Ling-3.2-flash is also predecessor-less). Ant's API changelog has no Ling-3.3-flash entry yet, so apiAvailable is false and price null until it does. Filed from the text of the Hugging Face card: Terminal-Bench-Science 0.1 39.0 (up from the 19.1 already filed for Ling-3.2-flash). NOT FILED: Artificial Analysis Intelligence Index v5.1.1 41 and AA-Omniscience (no column), HLE Diamond 37.1 (subset), AutomationBench-AA 78.7 (AA-harness variant), GDP.pdf 38.0 (an all-pass rate, held as for Ling-3.2-flash); the full comparison table is an image, and its footnotes say Toolathlon and SkillsBench tasks were modified by inclusionAI. One benchmark keeps it below the ranking-coverage floor.",
+  "quants": [
+    "FP8"
+  ],
+  "vramQ4Gb": null,
+  "vramFp16Gb": null,
+  "tps4090": null,
+  "tpsNote": null,
+  "effortLabel": null,
+  "isDefaultConfig": true,
+  "isBestConfig": true
+}

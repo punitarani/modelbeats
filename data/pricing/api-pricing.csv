@@ -37,11 +37,13 @@ claude-opus-4-7,anthropic,5,25,2026-04-16
 claude-opus-4-8,anthropic,5,25,2026-05-28
 claude-opus-5,anthropic,5,25,2026-07-24
 claude-opus-5-5,Anthropic,4,20,2026-09-22
+claude-opus-5-6,Anthropic,4,20,2026-12-21
 claude-sonnet-4,Anthropic,3,15,2025-05-22
 claude-sonnet-4-5,Anthropic,3,15,2025-09-29
 claude-sonnet-4-6,anthropic,3,15,2026-02-17
 claude-sonnet-5,anthropic,2,10,2026-06-30
 claude-sonnet-5-5,Anthropic,2,10,2026-09-28
+claude-sonnet-5-6,Anthropic,2,10,2026-12-21
 codestral-25-01,"Mistral AI (codestral-2501, retired 2025-11-30)",0.3,0.9,2025-01-13
 command,Cohere (legacy),1,2,2023-01-01
 command-a,Cohere,2.5,10,2025-03-13
@@ -160,6 +162,7 @@ hunyuan-t1,Tencent Cloud,0.15,0.59,2025-03-21
 hunyuan-turbos,Tencent Cloud,0.12,0.3,2025-02-27
 hy3,tencent,0.14,0.55,2026-07-06
 hy4,Tencent Cloud,0.834,2.501,2026-11-04
+hy4-1-flash,Tencent Cloud,0.07,0.281,2026-12-24
 hy4-flash,Tencent Cloud,0.07,0.281,2026-11-16
 inkling,Tinker,1.87,4.68,2026-07-15
 inkling-2-mini,Tinker,0.15,0.5,2026-11-20

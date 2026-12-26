@@ -1,0 +1,170 @@
+{
+  "name": "Sage-NCP-Preview-9B-Instruct",
+  "org": "Shanghai AI Laboratory",
+  "family": "Sage",
+  "releaseDate": "2026-12-23",
+  "predecessor": null,
+  "status": "released",
+  "openness": "open-weights",
+  "license": "Apache-2.0",
+  "paramsB": 8.9,
+  "activeParamsB": null,
+  "archClass": "hybrid",
+  "archDisplay": "8.9B dense Next Concept Prediction (NCP) model: 8-layer token encoder, 16-layer concept predictor over four-token concepts and 8-layer token decoder, built from Gated DeltaNet and MLA layers; 262,144-token context via 32x YaRN from 8,192",
+  "ctxK": 262,
+  "modalities": [
+    "text"
+  ],
+  "langCount": null,
+  "capabilities": {
+    "reasoning": true,
+    "coding": true,
+    "vision": false,
+    "functionCalling": true,
+    "toolUse": true,
+    "agentic": false
+  },
+  "apiAvailable": false,
+  "price": null,
+  "links": {
+    "hf": "internlm/Sage-NCP-Preview-9B-Instruct"
+  },
+  "specSources": {
+    "releaseDate": "https://huggingface.co/api/models/internlm/Sage-NCP-Preview-9B-Instruct",
+    "paramsB": "https://huggingface.co/api/models/internlm/Sage-NCP-Preview-9B-Instruct",
+    "ctxK": "https://huggingface.co/internlm/Sage-NCP-Preview-9B-Instruct",
+    "license": "https://huggingface.co/internlm/Sage-NCP-Preview-9B-Instruct",
+    "openness": "https://huggingface.co/internlm/Sage-NCP-Preview-9B-Instruct"
+  },
+  "quants": [],
+  "vramQ4Gb": null,
+  "vramFp16Gb": null,
+  "tps4090": null,
+  "tpsNote": null,
+  "effortLabel": null,
+  "isDefaultConfig": true,
+  "isBestConfig": true,
+  "note": "Shanghai AI Laboratory's (InternLM) open 9B architecture preview that predicts four-token 'concepts' in latent space instead of single tokens (NCP-ArchPreview technical report, arXiv 2609.10715), published on Hugging Face on Dec 23, 2026 (repo created 2026-12-23T19:14Z; announced Dec 24) under Apache-2.0 alongside Base, Agent and Blender checkpoints. This entry is the Instruct checkpoint: a weighted merge of four SFT runs from Base-Agentic, with no RL. The safetensors count is 8,896,602,394 BF16 parameters (filed as 8.9B). Context is 262,144 tokens (filed as 262); Base is 8,192. It joins the 'Sage' family with Sage-A1.5-27B but is not its successor, so predecessor is null. No hosted per-token price. Self-reported rows are the card's Sage 9B column with thinking enabled (general/math preset temperature 1.0, top-p 0.95; code preset temperature 0.6); the card's Qwen3.5-9B column is the main comparison. NOT FILED: BFCL v4 66.29 (no v4 column), AIME 2024 78.54 (the aime column uses AIME 2026), and HMMT Feb 2026, TheoremQA and DeepSeek-LeetCode (no corpus column). The separate Agent checkpoint's AutomationBench 15.17 and Terminal-Bench v2.1 16.46 belong to another checkpoint and newer benchmark versions, so they are not filed.",
+  "results": [
+    {
+      "benchmarkSlug": "ifeval",
+      "score": 81.15,
+      "source": "self-reported",
+      "sourceUrl": "https://huggingface.co/internlm/Sage-NCP-Preview-9B-Instruct",
+      "evaluatedAt": "2026-12-23",
+      "notes": "IFEval, prompt-level strict accuracy. Sage 9B column of the official model card table, thinking enabled."
+    },
+    {
+      "benchmarkSlug": "ifbench",
+      "score": 65.33,
+      "source": "self-reported",
+      "sourceUrl": "https://huggingface.co/internlm/Sage-NCP-Preview-9B-Instruct",
+      "evaluatedAt": "2026-12-23",
+      "notes": "IFBench, prompt-level loose accuracy. Sage 9B column of the official model card table, thinking enabled."
+    },
+    {
+      "benchmarkSlug": "aime",
+      "score": 76.88,
+      "source": "self-reported",
+      "sourceUrl": "https://huggingface.co/internlm/Sage-NCP-Preview-9B-Instruct",
+      "evaluatedAt": "2026-12-23",
+      "notes": "AIME 2026, mean accuracy over 32 samples (avg@32). Sage 9B column of the official model card table, thinking enabled."
+    },
+    {
+      "benchmarkSlug": "math",
+      "score": 96.6,
+      "source": "self-reported",
+      "sourceUrl": "https://huggingface.co/internlm/Sage-NCP-Preview-9B-Instruct",
+      "evaluatedAt": "2026-12-23",
+      "notes": "MATH-500 accuracy. Sage 9B column of the official model card table, thinking enabled."
+    },
+    {
+      "benchmarkSlug": "gsm8k",
+      "score": 95.3,
+      "source": "self-reported",
+      "sourceUrl": "https://huggingface.co/internlm/Sage-NCP-Preview-9B-Instruct",
+      "evaluatedAt": "2026-12-23",
+      "notes": "GSM8K, flexible exact match (separate decoding preset). Sage 9B column of the official model card table, thinking enabled."
+    },
+    {
+      "benchmarkSlug": "livecodebench",
+      "score": 66.07,
+      "source": "self-reported",
+      "sourceUrl": "https://huggingface.co/internlm/Sage-NCP-Preview-9B-Instruct",
+      "evaluatedAt": "2026-12-23",
+      "notes": "LiveCodeBench v6 (release_v6 code_generation_lite, all 1,055 problems), pass@1. Sage 9B column of the official model card table, thinking enabled."
+    },
+    {
+      "benchmarkSlug": "bigcodebench",
+      "score": 49.3,
+      "source": "self-reported",
+      "sourceUrl": "https://huggingface.co/internlm/Sage-NCP-Preview-9B-Instruct",
+      "evaluatedAt": "2026-12-23",
+      "notes": "BigCodeBench Complete split (1,140 problems), pass@1. Sage 9B column of the official model card table, thinking enabled."
+    },
+    {
+      "benchmarkSlug": "ds-1000",
+      "score": 36.6,
+      "source": "self-reported",
+      "sourceUrl": "https://huggingface.co/internlm/Sage-NCP-Preview-9B-Instruct",
+      "evaluatedAt": "2026-12-23",
+      "notes": "DS-1000 pass@1. Sage 9B column of the official model card table, thinking enabled."
+    },
+    {
+      "benchmarkSlug": "mbpp",
+      "score": 79.2,
+      "source": "self-reported",
+      "sourceUrl": "https://huggingface.co/internlm/Sage-NCP-Preview-9B-Instruct",
+      "evaluatedAt": "2026-12-23",
+      "notes": "MBPP pass@1. Sage 9B column of the official model card table, thinking enabled."
+    },
+    {
+      "benchmarkSlug": "mbpp-plus",
+      "score": 70.9,
+      "source": "self-reported",
+      "sourceUrl": "https://huggingface.co/internlm/Sage-NCP-Preview-9B-Instruct",
+      "evaluatedAt": "2026-12-23",
+      "notes": "MBPP+ pass@1. Sage 9B column of the official model card table, thinking enabled."
+    },
+    {
+      "benchmarkSlug": "humaneval-plus",
+      "score": 85.98,
+      "source": "self-reported",
+      "sourceUrl": "https://huggingface.co/internlm/Sage-NCP-Preview-9B-Instruct",
+      "evaluatedAt": "2026-12-23",
+      "notes": "HumanEval+ pass@1. Sage 9B column of the official model card table, thinking enabled."
+    },
+    {
+      "benchmarkSlug": "mmlu",
+      "score": 85.59,
+      "source": "self-reported",
+      "sourceUrl": "https://huggingface.co/internlm/Sage-NCP-Preview-9B-Instruct",
+      "evaluatedAt": "2026-12-23",
+      "notes": "MMLU, zero-shot chat, macro-averaged accuracy over 57 subjects. Sage 9B column of the official model card table, thinking enabled."
+    },
+    {
+      "benchmarkSlug": "mmlu-pro",
+      "score": 75.2,
+      "source": "self-reported",
+      "sourceUrl": "https://huggingface.co/internlm/Sage-NCP-Preview-9B-Instruct",
+      "evaluatedAt": "2026-12-23",
+      "notes": "MMLU-Pro, zero-shot chat, micro-averaged accuracy. Sage 9B column of the official model card table, thinking enabled."
+    },
+    {
+      "benchmarkSlug": "mmlu-redux",
+      "score": 87.6,
+      "source": "self-reported",
+      "sourceUrl": "https://huggingface.co/internlm/Sage-NCP-Preview-9B-Instruct",
+      "evaluatedAt": "2026-12-23",
+      "notes": "MMLU-Redux, zero-shot chat, micro-averaged accuracy. Sage 9B column of the official model card table, thinking enabled."
+    },
+    {
+      "benchmarkSlug": "c-eval",
+      "score": 78.68,
+      "source": "self-reported",
+      "sourceUrl": "https://huggingface.co/internlm/Sage-NCP-Preview-9B-Instruct",
+      "evaluatedAt": "2026-12-23",
+      "notes": "C-Eval, zero-shot chat, micro-averaged accuracy. Sage 9B column of the official model card table, thinking enabled."
+    }
+  ]
+}
