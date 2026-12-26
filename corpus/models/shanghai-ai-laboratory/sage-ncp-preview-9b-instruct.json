@@ -44,7 +44,7 @@
   "effortLabel": null,
   "isDefaultConfig": true,
   "isBestConfig": true,
-  "note": "Shanghai AI Laboratory's (InternLM) open 9B architecture preview that predicts four-token 'concepts' in latent space instead of single tokens (NCP-ArchPreview technical report, arXiv 2609.10715), published on Hugging Face on Dec 23, 2026 (repo created 2026-12-23T19:14Z; announced Dec 24) under Apache-2.0 alongside Base, Agent and Blender checkpoints. This entry is the Instruct checkpoint: a weighted merge of four SFT runs from Base-Agentic, with no RL. The safetensors count is 8,896,602,394 BF16 parameters (filed as 8.9B). Context is 262,144 tokens (filed as 262); Base is 8,192. It joins the 'Sage' family with Sage-A1.5-27B but is not its successor, so predecessor is null. No hosted per-token price. Self-reported rows are the card's Sage 9B column with thinking enabled (general/math preset temperature 1.0, top-p 0.95; code preset temperature 0.6); the card's Qwen3.5-9B column is the main comparison. NOT FILED: DS-1000 36.60 (above the ds-1000 column's validation bound of 36, held), BFCL v4 66.29 (no v4 column), AIME 2024 78.54 (the aime column uses AIME 2026), and HMMT Feb 2026, TheoremQA and DeepSeek-LeetCode (no corpus column). The separate Agent checkpoint's AutomationBench 15.17 and Terminal-Bench v2.1 16.46 belong to another checkpoint and newer benchmark versions, so they are not filed.",
+  "note": "Shanghai AI Laboratory's (InternLM) open 9B architecture preview that predicts four-token 'concepts' in latent space instead of single tokens (NCP-ArchPreview technical report, arXiv 2609.10715), published on Hugging Face on Dec 23, 2026 (repo created 2026-12-23T19:14Z; announced Dec 24) under Apache-2.0 alongside Base, Agent and Blender checkpoints. This entry is the Instruct checkpoint: a weighted merge of four SFT runs from Base-Agentic, with no RL. The safetensors count is 8,896,602,394 BF16 parameters (filed as 8.9B). Context is 262,144 tokens (filed as 262); Base is 8,192. It joins the 'Sage' family with Sage-A1.5-27B but is not its successor, so predecessor is null. No hosted per-token price. Self-reported rows are the card's Sage 9B column with thinking enabled (general/math preset temperature 1.0, top-p 0.95; code preset temperature 0.6); the card's Qwen3.5-9B column is the main comparison. NOT FILED: BFCL v4 66.29 (no v4 column), AIME 2024 78.54 (the aime column uses AIME 2026), and HMMT Feb 2026, TheoremQA and DeepSeek-LeetCode (no corpus column). The separate Agent checkpoint's AutomationBench 15.17 and Terminal-Bench v2.1 16.46 belong to another checkpoint and newer benchmark versions, so they are not filed.",
   "results": [
     {
       "benchmarkSlug": "ifeval",
@@ -101,6 +101,14 @@
       "sourceUrl": "https://huggingface.co/internlm/Sage-NCP-Preview-9B-Instruct",
       "evaluatedAt": "2026-12-23",
       "notes": "BigCodeBench Complete split (1,140 problems), pass@1. Sage 9B column of the official model card table, thinking enabled."
+    },
+    {
+      "benchmarkSlug": "ds-1000",
+      "score": 36.6,
+      "source": "self-reported",
+      "sourceUrl": "https://huggingface.co/internlm/Sage-NCP-Preview-9B-Instruct",
+      "evaluatedAt": "2026-12-23",
+      "notes": "DS-1000 pass@1. Sage 9B column of the official model card table, thinking enabled."
     },
     {
       "benchmarkSlug": "mbpp",
