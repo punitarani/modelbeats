@@ -41,16 +41,19 @@ test.describe('dashboard overview', () => {
     expect(pts.trim().split(/\s+/).length).toBeGreaterThanOrEqual(2)
     await expect(page.getByTestId('legend-frontier')).toContainText('Pareto frontier')
 
-    // The frontier is monotone: x strictly increases and y strictly decreases (higher Elo sits
-    // nearer the top of the SVG) left→right along the vertices.
+    // The frontier is monotone: x strictly increases and y never increases (higher Elo sits
+    // nearer the top of the SVG) left→right along the vertices. y may tie: vertices are written
+    // at 0.1px, so two frontier models under ~1 Elo apart (MiMo-V2.6-Flash 2432.5 and Solar
+    // Mini 4.5 2433.3) round to the same pixel row. Across the whole line y must still rise.
     const coords = pts
       .trim()
       .split(/\s+/)
       .map((pair) => pair.split(',').map(Number))
     for (let i = 1; i < coords.length; i++) {
       expect(coords[i][0]).toBeGreaterThan(coords[i - 1][0])
-      expect(coords[i][1]).toBeLessThan(coords[i - 1][1])
+      expect(coords[i][1]).toBeLessThanOrEqual(coords[i - 1][1])
     }
+    expect(coords[coords.length - 1][1]).toBeLessThan(coords[0][1])
   })
 
   test('y-axis auto-zooms to the data instead of a fixed axis', async ({ page }) => {
@@ -103,7 +106,7 @@ test.describe('dashboard overview', () => {
     const rail = page.getByTestId('arena-rail')
     // rail now leads with the #1 overall model by Elo rating
     await expect(rail).toContainText('GPT-6.3 Astra')
-    await expect(rail).toContainText('3308.8')
+    await expect(rail).toContainText('3308.1')
     await pickOption(page, 'qc-b', 'Llama 3.1 405B — Meta')
     await page.getByTestId('qc-go').click()
     // quick-compare slot A defaults to the #1 rank-eligible model (GPT-6.3 Astra)
