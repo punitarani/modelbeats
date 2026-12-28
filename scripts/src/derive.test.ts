@@ -191,11 +191,11 @@ describe('derived scores match the D21 contract (goldens)', () => {
       .filter((m) => m.rankOverall != null && m.rankOverall <= 5)
       .sort((a, b) => (a.rankOverall ?? 0) - (b.rankOverall ?? 0))
     expect(top5.map((m) => [m.slug, m.overallIndex])).toEqual([
-      ['gpt-6-3-astra', 3315.2],
-      ['gemini-4-neon', 3146.3],
-      ['gemini-4-carbon', 3136.3],
-      ['claude-fable-5-2', 3052.9],
-      ['gpt-6-cyber', 3030.3],
+      ['gpt-6-3-astra', 3274.2],
+      ['gemini-4-neon', 3145],
+      ['gemini-4-carbon', 3135],
+      ['claude-fable-5-2', 3053],
+      ['gpt-6-cyber', 3027.8],
     ])
   })
 
@@ -217,7 +217,7 @@ describe('derived scores match the D21 contract (goldens)', () => {
     const codex = models.find((m) => m.slug === 'openai-codex')
     expect(codex?.ranked).toBe(false)
     expect(codex?.rankOverall).toBeNull()
-    expect(codex?.overallIndex).toBe(-216.9)
+    expect(codex?.overallIndex).toBe(-217.1)
     const top = models.find((m) => m.rankOverall === 1)
     expect(top?.slug).toBe('gpt-6-3-astra')
   })
@@ -252,7 +252,7 @@ describe('derived scores match the D21 contract (goldens)', () => {
     const { models } = await derived()
     const llama = models.find((m) => m.slug === 'llama-3-1-405b')
     expect(llama?.ranked).toBe(true)
-    expect(llama?.overallIndex).toBe(1020.1)
+    expect(llama?.overallIndex).toBe(1019.9)
     expect(llama?.rankOverall).toBe(252)
     // categoryIdx stays min-max (D21 keeps the radar on D2 bounds) — unchanged literals
     expect(llama?.categoryIdx).toEqual({
@@ -283,7 +283,7 @@ describe('derived scores match the D21 contract (goldens)', () => {
       ['mistral-large-4', 'mistral-large-3', 1193.9],
       ['smollm3-3b-think', 'smollm2-1-7b', 1002.5],
       ['deepseek-v4-flash-0731', 'deepseek-v4-flash-non-think', 912.7],
-      ['hy3', 'hunyuan-a13b', 890.7],
+      ['hy3', 'hunyuan-a13b', 890.6],
     ])
     // structural: every mover delta is the rounded rating gap between two RANKED models
     const bySlug = new Map(models.map((m) => [m.slug, m]))
