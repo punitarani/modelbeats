@@ -87,6 +87,14 @@
       "sourceUrl": "https://epoch.ai/models/muse-glimmer-1-5",
       "evaluatedAt": "2026-12-19",
       "notes": "FrontierMath Tier 4 (v2), Epoch AI's independent capability evaluation (xhigh, full-precision checkpoint); exact value from Epoch's benchmarks.csv data download (0.4878, ±0.08); the model page rounds it to 49%."
+    },
+    {
+      "benchmarkSlug": "arena",
+      "score": 1450,
+      "source": "independent",
+      "sourceUrl": "https://arena.ai/leaderboard/chat/text/models/muse-glimmer-1.5-xhigh-h9pu",
+      "evaluatedAt": "2026-12-28",
+      "notes": "Text Arena row 'Muse Glimmer 1.5 (xhigh)', 1,450 ± 10 with 4,631 votes, #94 of 437 (rank spread 67-119). Board dated Dec 28 2026; the row carries no Preliminary marker. No arena row in the corpus before."
     }
   ],
   "quants": [],
