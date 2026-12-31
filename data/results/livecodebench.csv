@@ -102,6 +102,7 @@ kolibri-1-1,93,self-reported,https://aleph-alpha.com/en/blog/kolibri-1-1,2026-11
 lg-exaone-4-0-32b-non-reasoning,43.3,self-reported,https://arxiv.org/abs/2507.11407,,"LiveCodeBench v5, non-reasoning mode"
 lg-exaone-4-0-32b-reasoning,72.6,self-reported,https://arxiv.org/abs/2507.11407,,"LiveCodeBench v5, reasoning mode"
 lg-exaone-deep-32b,59.5,self-reported,https://github.com/LG-AI-EXAONE/EXAONE-Deep,2025-03-01,"LiveCodeBench, pass@1"
+llada3-0-air-preview,79.52,self-reported,https://huggingface.co/inclusionAI/LLaDA3.0-Air-Preview,2026-12-30,LiveCodeBench v6. LLaDA3.0-Air-Preview column of the benchmark table on inclusionAI's Hugging Face model card (same figures on the tech blog); inclusionAI says settings vary across models.
 llama-3-1-nemotron-ultra-253b-v1-reasoning-off,29.03,self-reported,https://huggingface.co/nvidia/Llama-3_1-Nemotron-Ultra-253B-v1,,Reasoning Off
 llama-3-1-nemotron-ultra-253b-v1-reasoning-on,66.31,self-reported,https://huggingface.co/nvidia/Llama-3_1-Nemotron-Ultra-253B-v1,,Reasoning On; beats DeepSeek-R1's 65.9
 llama-3-3-nemotron-super-49b-v1-reasoning-off,29.7,self-reported,https://arxiv.org/abs/2505.00949,2025-05-01,"LiveCodeBench (2408-2502 window), Reasoning Off, Final checkpoint. From Table 4 of the technical report; this benchmark is absent from the HF model card entirely for this model."

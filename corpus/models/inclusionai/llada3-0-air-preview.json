@@ -1,0 +1,125 @@
+{
+  "name": "LLaDA3.0-Air-Preview",
+  "org": "inclusionAI",
+  "family": "LLaDA 3.0",
+  "slug": "llada3-0-air-preview",
+  "releaseDate": "2026-12-30",
+  "status": "preview",
+  "openness": "open-weights",
+  "license": "MIT",
+  "paramsB": 124,
+  "activeParamsB": 5.5,
+  "archClass": "hybrid",
+  "archDisplay": "Block-diffusion + autoregressive vision-language MoE continued from Ling-3.2-Air (124B-A5.5B, KDA + Gated MLA hybrid attention); self-speculative decoding drafts with block diffusion and verifies with one AR pass",
+  "ctxK": 262,
+  "modalities": [
+    "text",
+    "vision"
+  ],
+  "langCount": null,
+  "capabilities": {
+    "reasoning": true,
+    "coding": true,
+    "vision": true,
+    "functionCalling": true,
+    "toolUse": true,
+    "agentic": true
+  },
+  "apiAvailable": false,
+  "price": null,
+  "links": {
+    "hf": "inclusionAI/LLaDA3.0-Air-Preview",
+    "docs": "https://www.inclusion-ai.org/LLaDA3.0/"
+  },
+  "note": "inclusionAI's (Ant Group) first LLaDA 3.0 model: a 100B+ vision-language model continued from Ling-3.2-Air with joint next-token and masked-block training, so it can draft tokens in parallel with block diffusion and verify them autoregressively (inclusionAI reports 2.4-3.3x end-to-end speedups over AR decoding). MIT weights on Hugging Face; no hosted API is announced, so apiAvailable is false. Release date: neither the model card nor the tech blog gives a day (both say Dec 2026); Dec 30, 2026 is from secondary release trackers. Context: 262,144 tokens natively (1M with 4x YaRN, which the card says is unverified for multimodal input), so ctxK is 262. Hugging Face lists 125B params in safetensors; the card describes the 124B-A5.5B base, which is filed. Starts a new LLaDA 3.0 family; earlier LLaDA models are not in the corpus, so predecessor is null. FILED from the card's text table: GPQA Diamond 86.11, LiveCodeBench v6 79.52, AIME 2026 93.33, SciCode 50.35 (step-level scoring), SWE-bench Pro 51.98 (Claude Code harness), tau3-Banking 47.84, BrowseComp 82.57, MMMU-Pro Vision 75.66, CharXiv-RQ 83.60. HELD: OlympiadBench 87.41 (over the column's validation limit of 71.5). NOT FILED: HLE (text only; text-only subsets are excluded), Terminal-Bench 2.1 73.03 (harness not stated; TB 2.1 is filed only with a Terminus figure), AutomationBench v1.0.6 68.76 (AA-partial scoring, an AA variant), GDPval-AA v2.1 1496.90 (re-based AA scale, excluded), BFCL v4 71.81 (different scale from the bfcl/bfcl-v3 columns), AA-LCR 1.1 78.40, Multi-IF 81.32, MMSearch 79.33 and OmniDocBench 1.5 90.82 (no corpus column).",
+  "quants": [
+    "BF16"
+  ],
+  "vramQ4Gb": null,
+  "vramFp16Gb": null,
+  "tps4090": null,
+  "tpsNote": null,
+  "effortLabel": null,
+  "isDefaultConfig": true,
+  "isBestConfig": true,
+  "specSources": {
+    "releaseDate": "https://beevr.ai/blog/ai-model-releases-december-2026",
+    "params/arch/license": "https://huggingface.co/inclusionAI/LLaDA3.0-Air-Preview",
+    "ctxK": "https://huggingface.co/inclusionAI/LLaDA3.0-Air-Preview"
+  },
+  "results": [
+    {
+      "benchmarkSlug": "gpqa",
+      "score": 86.11,
+      "source": "self-reported",
+      "sourceUrl": "https://huggingface.co/inclusionAI/LLaDA3.0-Air-Preview",
+      "evaluatedAt": "2026-12-30",
+      "notes": "GPQA Diamond. LLaDA3.0-Air-Preview column of the benchmark table on inclusionAI's Hugging Face model card (same figures on the tech blog); inclusionAI says settings vary across models."
+    },
+    {
+      "benchmarkSlug": "livecodebench",
+      "score": 79.52,
+      "source": "self-reported",
+      "sourceUrl": "https://huggingface.co/inclusionAI/LLaDA3.0-Air-Preview",
+      "evaluatedAt": "2026-12-30",
+      "notes": "LiveCodeBench v6. LLaDA3.0-Air-Preview column of the benchmark table on inclusionAI's Hugging Face model card (same figures on the tech blog); inclusionAI says settings vary across models."
+    },
+    {
+      "benchmarkSlug": "aime",
+      "score": 93.33,
+      "source": "self-reported",
+      "sourceUrl": "https://huggingface.co/inclusionAI/LLaDA3.0-Air-Preview",
+      "evaluatedAt": "2026-12-30",
+      "notes": "AIME 2026. LLaDA3.0-Air-Preview column of the benchmark table on inclusionAI's Hugging Face model card (same figures on the tech blog); inclusionAI says settings vary across models."
+    },
+    {
+      "benchmarkSlug": "scicode",
+      "score": 50.35,
+      "source": "self-reported",
+      "sourceUrl": "https://huggingface.co/inclusionAI/LLaDA3.0-Air-Preview",
+      "evaluatedAt": "2026-12-30",
+      "notes": "SciCode, step-level (subproblem) scoring per the card's footnote. LLaDA3.0-Air-Preview column of the benchmark table on inclusionAI's Hugging Face model card (same figures on the tech blog); inclusionAI says settings vary across models."
+    },
+    {
+      "benchmarkSlug": "swe-bench-pro",
+      "score": 51.98,
+      "source": "self-reported",
+      "sourceUrl": "https://huggingface.co/inclusionAI/LLaDA3.0-Air-Preview",
+      "evaluatedAt": "2026-12-30",
+      "notes": "SWE-bench Pro, run in the Claude Code harness per the card's footnote. LLaDA3.0-Air-Preview column of the benchmark table on inclusionAI's Hugging Face model card (same figures on the tech blog); inclusionAI says settings vary across models."
+    },
+    {
+      "benchmarkSlug": "tau3-banking",
+      "score": 47.84,
+      "source": "self-reported",
+      "sourceUrl": "https://huggingface.co/inclusionAI/LLaDA3.0-Air-Preview",
+      "evaluatedAt": "2026-12-30",
+      "notes": "TAU3-Banking. LLaDA3.0-Air-Preview column of the benchmark table on inclusionAI's Hugging Face model card (same figures on the tech blog); inclusionAI says settings vary across models."
+    },
+    {
+      "benchmarkSlug": "browsecomp",
+      "score": 82.57,
+      "source": "self-reported",
+      "sourceUrl": "https://huggingface.co/inclusionAI/LLaDA3.0-Air-Preview",
+      "evaluatedAt": "2026-12-30",
+      "notes": "BrowseComp. LLaDA3.0-Air-Preview column of the benchmark table on inclusionAI's Hugging Face model card (same figures on the tech blog); inclusionAI says settings vary across models."
+    },
+    {
+      "benchmarkSlug": "mmmu-pro",
+      "score": 75.66,
+      "source": "self-reported",
+      "sourceUrl": "https://huggingface.co/inclusionAI/LLaDA3.0-Air-Preview",
+      "evaluatedAt": "2026-12-30",
+      "notes": "MMMU-Pro Vision. LLaDA3.0-Air-Preview column of the benchmark table on inclusionAI's Hugging Face model card (same figures on the tech blog); inclusionAI says settings vary across models."
+    },
+    {
+      "benchmarkSlug": "charxiv",
+      "score": 83.6,
+      "source": "self-reported",
+      "sourceUrl": "https://huggingface.co/inclusionAI/LLaDA3.0-Air-Preview",
+      "evaluatedAt": "2026-12-30",
+      "notes": "CharXiv-RQ (reasoning questions). LLaDA3.0-Air-Preview column of the benchmark table on inclusionAI's Hugging Face model card (same figures on the tech blog); inclusionAI says settings vary across models."
+    }
+  ],
+  "predecessor": null
+}

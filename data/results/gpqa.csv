@@ -202,6 +202,7 @@ lg-exaone-3-5-32b-instruct,39.7,self-reported,https://arxiv.org/abs/2412.04862,2
 lg-exaone-4-0-32b-non-reasoning,63.7,self-reported,https://arxiv.org/abs/2507.11407,,"GPQA-Diamond, non-reasoning mode"
 lg-exaone-4-0-32b-reasoning,75.4,self-reported,https://arxiv.org/abs/2507.11407,,"GPQA-Diamond, reasoning mode"
 lg-exaone-deep-32b,66.1,self-reported,https://github.com/LG-AI-EXAONE/EXAONE-Deep,2025-03-01,"GPQA Diamond, pass@1"
+llada3-0-air-preview,86.11,self-reported,https://huggingface.co/inclusionAI/LLaDA3.0-Air-Preview,2026-12-30,GPQA Diamond. LLaDA3.0-Air-Preview column of the benchmark table on inclusionAI's Hugging Face model card (same figures on the tech blog); inclusionAI says settings vary across models.
 llama-2-13b-chat,20.2,independent,https://huggingface.co/datasets/open-llm-leaderboard/meta-llama__Llama-2-13b-chat-hf-details,2024-06-16,"GPQA Diamond subset, acc_norm, HF Open LLM Leaderboard v2 independent eval run"
 llama-3-1-405b,50.7,self-reported,https://huggingface.co/meta-llama/Meta-Llama-3.1-8B,2024-07-01,Instruct (corrected: original record mislabeled this as the base pretrained model; the 50.7 figure is the Instruct-model GPQA score in Meta's comparison table)
 llama-3-1-70b,46.7,self-reported,https://huggingface.co/meta-llama/Meta-Llama-3.1-8B,2024-07-01,Instruct (corrected: original record mislabeled this as the base pretrained model; the 46.7 figure is the Instruct-model GPQA score in Meta's comparison table)
