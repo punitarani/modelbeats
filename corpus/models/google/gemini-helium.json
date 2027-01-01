@@ -37,7 +37,7 @@
   "links": {
     "docs": "https://aistudio.google.com/docs/whats-new-gemini-helium"
   },
-  "note": "Google DeepMind's successor to Gemini 4 Hydrogen for high-volume work, released Dec 18, 2026 to the Gemini API (free and paid tiers), AI Studio, Antigravity, Gemini for business, the Gemini app and AI Mode. The model card says it is 'adapted from Gemini 4 Hydrogen' and AI Studio says it 'succeeds' Hydrogen, so Hydrogen is its predecessor; Hydrogen has no shutdown date yet and stays released. Same $1.50/$7.50 per Mtok as Hydrogen ($0.075 cached input), unified 1,048,576-token window, five thinking levels (minimal, low, medium, high default, xhigh); inputs are text, images, audio and video. The one filed row is the model card's Terminal-Bench Science (native harness) 61.0; the same table lists Hydrogen at 52.9 there, while Hydrogen's own November card row (51.4) stays as filed. NOT FILED: Terminal-Bench 4.1 cheating-adjusted 60.0, Agents' Last Exam v1.1 74.3, AutomationBench v1.5 pass^5 52.0 and Video-MME-v2 64.6 (newer versions than the corpus columns); HLE-Diamond 64.7 (subset); AA Index v5.1 55, SWE-sweep 9.1 (mini-SWE) / 18.9 (Antigravity CLI), MKA 53.8 and GraphWalks 86.8 (no corpus column); and, from the blog, AA-Briefcase v1.1 1,753 (excluded re-based scale), Code Arena WebDev 1,755 and Agent Arena 1,284 (no corpus column), TrustyWebBench (internal).",
+  "note": "Google DeepMind's successor to Gemini 4 Hydrogen for high-volume work, released Dec 18, 2026 to the Gemini API (free and paid tiers), AI Studio, Antigravity, Gemini for business, the Gemini app and AI Mode. The model card says it is 'adapted from Gemini 4 Hydrogen' and AI Studio says it 'succeeds' Hydrogen, so Hydrogen is its predecessor; Hydrogen has no shutdown date yet and stays released. Same $1.50/$7.50 per Mtok as Hydrogen ($0.075 cached input), unified 1,048,576-token window, five thinking levels (minimal, low, medium, high default, xhigh); inputs are text, images, audio and video. The one filed row is the model card's Terminal-Bench Science (native harness) 61.0; the same table lists Hydrogen at 52.9 there, while Hydrogen's own November card row (51.4) stays as filed. NOT FILED: Terminal-Bench 4.1 cheating-adjusted 60.0, Agents' Last Exam v1.1 74.3, AutomationBench v1.5 pass^5 52.0 and Video-MME-v2 64.6 (newer versions than the corpus columns); HLE-Diamond 64.7 (subset); AA Index v5.1 55, SWE-sweep 9.1 (mini-SWE) / 18.9 (Antigravity CLI), MKA 53.8 and GraphWalks 86.8 (no corpus column); and, from the blog, AA-Briefcase v1.1 1,753 (excluded re-based scale), Code Arena WebDev 1,755 and Agent Arena 1,284 (no corpus column), TrustyWebBench (internal). Epoch AI (Dec 21 runs, xhigh) adds GPQA Diamond 93.6, FrontierMath Tiers 1-3 88.8 and Tier 4 87.8; its SimpleQA Verified (72.7), Chess Puzzles, EBR-bench and Furniture Assembly runs have no corpus column.",
   "specSources": {
     "releaseDate": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/",
     "price": "https://aistudio.google.com/docs/whats-new-gemini-helium",
@@ -54,6 +54,38 @@
       "sourceUrl": "https://deepmind.google/models/model-cards/gemini-helium/",
       "evaluatedAt": "2026-12-18",
       "notes": "Terminal-Bench Science, Gemini Helium model card table, 'Native harness' (Gemini Hydrogen 52.9, GPT-6.1 Terra 58.3, Claude Sonnet 5.5 59.9 in the same table)."
+    },
+    {
+      "benchmarkSlug": "arena",
+      "score": 1496,
+      "source": "independent",
+      "sourceUrl": "https://arena.ai/leaderboard/chat/text/models/gemini-helium-xhigh-u26j",
+      "evaluatedAt": "2026-12-17",
+      "notes": "Text Arena row 'Gemini Helium (xHigh)', 1,496 ± 10 with 5,582 votes, #15 of 431 (rank spread 6-33). Board dated Dec 17 2026 (Arena's changelog lists the addition on Dec 18); the row carries no Preliminary marker. No arena row in the corpus before."
+    },
+    {
+      "benchmarkSlug": "gpqa",
+      "score": 93.6,
+      "source": "independent",
+      "sourceUrl": "https://epoch.ai/models/gemini-helium",
+      "evaluatedAt": "2026-12-21",
+      "notes": "GPQA Diamond, Epoch AI's independent capability evaluation (xhigh); exact value from Epoch's benchmarks.csv data download (0.9362, ±0.02); the model page rounds it to 94%."
+    },
+    {
+      "benchmarkSlug": "frontiermath-tier1-3",
+      "score": 88.8,
+      "source": "independent",
+      "sourceUrl": "https://epoch.ai/models/gemini-helium",
+      "evaluatedAt": "2026-12-21",
+      "notes": "FrontierMath Tiers 1-3 (v2), Epoch AI's independent capability evaluation (xhigh); exact value from Epoch's benchmarks.csv data download (0.8877, ±0.02); the model page rounds it to 89%."
+    },
+    {
+      "benchmarkSlug": "frontiermath-tier4",
+      "score": 87.8,
+      "source": "independent",
+      "sourceUrl": "https://epoch.ai/models/gemini-helium",
+      "evaluatedAt": "2026-12-21",
+      "notes": "FrontierMath Tier 4 (v2), Epoch AI's independent capability evaluation (xhigh); exact value from Epoch's benchmarks.csv data download (0.8780, ±0.05); the model page rounds it to 88%."
     }
   ],
   "quants": [],
