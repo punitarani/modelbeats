@@ -1,0 +1,109 @@
+{
+  "name": "Nemotron-Labs Dory2.0-4B",
+  "org": "NVIDIA",
+  "family": "Nemotron Dory",
+  "releaseDate": "2026-12-22",
+  "predecessor": null,
+  "status": "released",
+  "openness": "open-weights",
+  "license": "OpenMDW License Agreement 1.1",
+  "paramsB": 4.1,
+  "activeParamsB": null,
+  "archClass": "hybrid",
+  "archDisplay": "Looped hybrid Gated DeltaProduct (GDP) + attention model: 14-layer input block, 24-layer shared block run k = 1-4 times per request (Elastic Latent Recurrence), 14-layer output block; 4.1B parameters; 256K-token context",
+  "ctxK": 262,
+  "modalities": [
+    "text"
+  ],
+  "langCount": 1,
+  "capabilities": {
+    "reasoning": true,
+    "coding": true,
+    "vision": false,
+    "functionCalling": true,
+    "toolUse": true,
+    "agentic": true
+  },
+  "apiAvailable": false,
+  "price": null,
+  "links": {
+    "hf": "nvidia/NVIDIA-Nemotron-Labs-Dory2.0-4B-BF16",
+    "docs": "https://huggingface.co/papers/2610.12582"
+  },
+  "note": "NVIDIA research's 4B looped language model, released Dec 22, 2026 on Hugging Face (BF16, NVFP4 and GGUF) under OpenMDW-1.1, with the paper 'One Model to Loop Them All: Elastic Latent Recurrence for Language Models' (arXiv 2610.12582). A shared block of layers is reapplied 1 to 4 times per request, so one checkpoint serves different compute budgets; English only, pre-trained on 7T tokens of the Nemotron 3 Ultra blends. The HF safetensors index totals 4.12B parameters; the card gives 256K context (vLLM max-model-len 262,144). Rows use the card's K=4 column, the loop count of its vLLM launch example (K=3 is within 0.3 points everywhere and is higher on τ³-Banking, 20.0 vs 19.7). Card comparisons: Qwen3.5 4B/9B, Gemma4 12B and 26B-A4B, Qwen3.6 35B-A3B. NOT FILED: HLE 15.8 is the 2,158-question text-only subset; Terminal-Bench 2.1 30.1 has no Terminus figure; the GDPval Elo (943) is not the corpus GDPval win-rate scale; AA-LCR 73.0 and IMO-AnswerBench 82.8 have no corpus column; AIME25 94.6 is noted on the AIME row. No hosted API.",
+  "quants": [],
+  "vramQ4Gb": null,
+  "vramFp16Gb": null,
+  "tps4090": null,
+  "tpsNote": null,
+  "effortLabel": "4 loops",
+  "isDefaultConfig": true,
+  "isBestConfig": true,
+  "specSources": {
+    "releaseDate": "https://huggingface.co/nvidia/NVIDIA-Nemotron-Labs-Dory2.0-4B-BF16",
+    "license": "https://huggingface.co/nvidia/NVIDIA-Nemotron-Labs-Dory2.0-4B-BF16",
+    "paramsB": "https://huggingface.co/nvidia/NVIDIA-Nemotron-Labs-Dory2.0-4B-BF16",
+    "ctxK": "https://huggingface.co/nvidia/NVIDIA-Nemotron-Labs-Dory2.0-4B-BF16",
+    "archDisplay": "https://huggingface.co/nvidia/NVIDIA-Nemotron-Labs-Dory2.0-4B-BF16",
+    "modalities": "https://huggingface.co/nvidia/NVIDIA-Nemotron-Labs-Dory2.0-4B-BF16",
+    "openness": "https://huggingface.co/nvidia/NVIDIA-Nemotron-Labs-Dory2.0-4B-BF16"
+  },
+  "results": [
+    {
+      "benchmarkSlug": "gpqa",
+      "score": 75.6,
+      "source": "self-reported",
+      "sourceUrl": "https://huggingface.co/nvidia/NVIDIA-Nemotron-Labs-Dory2.0-4B-BF16",
+      "evaluatedAt": "2026-12-22",
+      "notes": "GPQA Diamond (198 questions). Dory2.0-4B model card table, K=4 loops column (accuracy measured by NVIDIA with NeMo Gym / NeMo Evaluator SDK, single run; temperature 1.0, top_p 0.95)."
+    },
+    {
+      "benchmarkSlug": "aime",
+      "score": 93.4,
+      "source": "self-reported",
+      "sourceUrl": "https://huggingface.co/nvidia/NVIDIA-Nemotron-Labs-Dory2.0-4B-BF16",
+      "evaluatedAt": "2026-12-22",
+      "notes": "AIME 2026. Dory2.0-4B model card table, K=4 loops column (accuracy measured by NVIDIA with NeMo Gym / NeMo Evaluator SDK, single run; temperature 1.0, top_p 0.95). AIME25 is 94.6."
+    },
+    {
+      "benchmarkSlug": "livecodebench",
+      "score": 77.4,
+      "source": "self-reported",
+      "sourceUrl": "https://huggingface.co/nvidia/NVIDIA-Nemotron-Labs-Dory2.0-4B-BF16",
+      "evaluatedAt": "2026-12-22",
+      "notes": "LiveCodeBench v6 (454 problems). Dory2.0-4B model card table, K=4 loops column (accuracy measured by NVIDIA with NeMo Gym / NeMo Evaluator SDK, single run; temperature 1.0, top_p 0.95)."
+    },
+    {
+      "benchmarkSlug": "swe-bench",
+      "score": 65.5,
+      "source": "self-reported",
+      "sourceUrl": "https://huggingface.co/nvidia/NVIDIA-Nemotron-Labs-Dory2.0-4B-BF16",
+      "evaluatedAt": "2026-12-22",
+      "notes": "SWE-bench Verified (500 tasks). Dory2.0-4B model card table, K=4 loops column (accuracy measured by NVIDIA with NeMo Gym / NeMo Evaluator SDK, single run; temperature 1.0, top_p 0.95)."
+    },
+    {
+      "benchmarkSlug": "scicode",
+      "score": 35.2,
+      "source": "self-reported",
+      "sourceUrl": "https://huggingface.co/nvidia/NVIDIA-Nemotron-Labs-Dory2.0-4B-BF16",
+      "evaluatedAt": "2026-12-22",
+      "notes": "SciCode (65 problems, 288 subproblems). Dory2.0-4B model card table, K=4 loops column (accuracy measured by NVIDIA with NeMo Gym / NeMo Evaluator SDK, single run; temperature 1.0, top_p 0.95)."
+    },
+    {
+      "benchmarkSlug": "ifbench",
+      "score": 76.0,
+      "source": "self-reported",
+      "sourceUrl": "https://huggingface.co/nvidia/NVIDIA-Nemotron-Labs-Dory2.0-4B-BF16",
+      "evaluatedAt": "2026-12-22",
+      "notes": "IFBench (300 prompts). Dory2.0-4B model card table, K=4 loops column (accuracy measured by NVIDIA with NeMo Gym / NeMo Evaluator SDK, single run; temperature 1.0, top_p 0.95)."
+    },
+    {
+      "benchmarkSlug": "tau3-banking",
+      "score": 19.7,
+      "source": "self-reported",
+      "sourceUrl": "https://huggingface.co/nvidia/NVIDIA-Nemotron-Labs-Dory2.0-4B-BF16",
+      "evaluatedAt": "2026-12-22",
+      "notes": "τ³-Banking (97 tasks). Dory2.0-4B model card table, K=4 loops column (accuracy measured by NVIDIA with NeMo Gym / NeMo Evaluator SDK, single run; temperature 1.0, top_p 0.95). K=3 scores 20.0."
+    }
+  ]
+}

@@ -1,0 +1,43 @@
+{
+  "slug": "grok-5-beta",
+  "name": "Grok 5 Beta",
+  "orgSlug": "spacexai",
+  "familySlug": "grok-5",
+  "releaseDate": "2026-12-31",
+  "status": "preview",
+  "predecessor": null,
+  "openness": "closed",
+  "license": "Proprietary",
+  "paramsB": 1800,
+  "activeParamsB": null,
+  "archClass": "moe",
+  "archDisplay": "1.8T-parameter looped transformer (MoE kernels per the launch post; active parameters undisclosed); 576K-token context",
+  "ctxK": 576,
+  "modalities": [
+    "text",
+    "vision"
+  ],
+  "langCount": null,
+  "capabilities": {
+    "reasoning": true,
+    "coding": true,
+    "vision": true,
+    "functionCalling": true,
+    "toolUse": true,
+    "agentic": true
+  },
+  "apiAvailable": false,
+  "price": null,
+  "links": {
+    "docs": "https://docs.x.ai/developers/models/grok-5-beta"
+  },
+  "note": "SpaceX Super Intelligence's (formerly xAI) new frontier model, launched in beta on Dec 31, 2026. The name skips Grok 4.8, which Musk had described as the same 1.8T looped model. The launch post calls it a 1.8-trillion-parameter looped transformer trained on 100T tokens. Access is by application only: the docs say API access is limited to selected enterprise teams during the beta (model ID grok-5-beta, text and image in, 576K tokens covering input and output, low/medium/high/max effort with medium default), so it is filed as status preview with apiAvailable false and no headline price, following the allowlist-only cyber models. List price is $2/$6 per Mtok ($0.20 cached; double at 256K+ prompt tokens), 50% off during the beta; file it as a pricing row when self-serve access opens. New Grok 5 family, so predecessor is null. FILED (self-reported, max effort): Terminal-Bench-Science 78.6 and FrontierSWE V2 71.9. NOT FILED: Terminal-Bench 4.1 67.7 and SWE-Marathon v1.2 85.0 (newer versions than the corpus columns), OfficeQA Pro V2 78.9 (column holds v1), HLE-Diamond 60.2 (subset), AA-Briefcase v1.1 1822 (excluded re-based scale), Harvey LAB 2.0 Elo 2186 (Elo scale; the harvey-legal-agent column is v1 percent), AA Intelligence Index v5.1.1 60, GDPx 1.0, CodeBench 4.1, TeslaBench, APEX-Agents, DAYJOB: Finance, DeepFinance, LatchBio Suite, BenchBench-Protocols and DeepCVE (no corpus column).",
+  "quants": [],
+  "vramQ4Gb": null,
+  "vramFp16Gb": null,
+  "tps4090": null,
+  "tpsNote": null,
+  "effortLabel": null,
+  "isDefaultConfig": true,
+  "isBestConfig": true
+}

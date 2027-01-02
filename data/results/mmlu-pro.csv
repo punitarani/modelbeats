@@ -177,6 +177,7 @@ qwen3-7-plus,88.5,self-reported,https://qwen.ai/blog?id=qwen3.7-plus,2026-05-31,
 qwq-32b,69.07,self-reported,https://huggingface.co/Qwen/QwQ-32B,,
 qwq-32b-preview,70.97,self-reported,https://huggingface.co/Qwen/QwQ-32B-Preview,,
 reka-flash-3,65,self-reported,https://reka.ai/news/introducing-reka-flash,2025-03-10,
+sage-ncp-preview-9b-instruct,75.2,self-reported,https://huggingface.co/internlm/Sage-NCP-Preview-9B-Instruct,2026-12-23,"MMLU-Pro, zero-shot chat, micro-averaged accuracy. Sage 9B column of the official model card table, thinking enabled."
 sarvam-105b,81.7,self-reported,https://huggingface.co/sarvamai/sarvam-105b,2026-02-18,
 sarvam-105b-1711,85.2,self-reported,https://huggingface.co/sarvamai/sarvam-105b-1711,2026-11-22,MMLU-Pro. BF16 column of the Hugging Face model card's benchmark table (thinking mode).
 seed-oss-36b,82.7,self-reported,https://huggingface.co/ByteDance-Seed/Seed-OSS-36B-Instruct,,

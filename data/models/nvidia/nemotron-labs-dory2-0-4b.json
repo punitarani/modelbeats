@@ -1,0 +1,43 @@
+{
+  "slug": "nemotron-labs-dory2-0-4b",
+  "name": "Nemotron-Labs Dory2.0-4B",
+  "orgSlug": "nvidia",
+  "familySlug": "nemotron-dory",
+  "releaseDate": "2026-12-22",
+  "status": "released",
+  "predecessor": null,
+  "openness": "open-weights",
+  "license": "OpenMDW License Agreement 1.1",
+  "paramsB": 4.1,
+  "activeParamsB": null,
+  "archClass": "hybrid",
+  "archDisplay": "Looped hybrid Gated DeltaProduct (GDP) + attention model: 14-layer input block, 24-layer shared block run k = 1-4 times per request (Elastic Latent Recurrence), 14-layer output block; 4.1B parameters; 256K-token context",
+  "ctxK": 262,
+  "modalities": [
+    "text"
+  ],
+  "langCount": 1,
+  "capabilities": {
+    "reasoning": true,
+    "coding": true,
+    "vision": false,
+    "functionCalling": true,
+    "toolUse": true,
+    "agentic": true
+  },
+  "apiAvailable": false,
+  "price": null,
+  "links": {
+    "hf": "nvidia/NVIDIA-Nemotron-Labs-Dory2.0-4B-BF16",
+    "docs": "https://huggingface.co/papers/2610.12582"
+  },
+  "note": "NVIDIA research's 4B looped language model, released Dec 22, 2026 on Hugging Face (BF16, NVFP4 and GGUF) under OpenMDW-1.1, with the paper 'One Model to Loop Them All: Elastic Latent Recurrence for Language Models' (arXiv 2610.12582). A shared block of layers is reapplied 1 to 4 times per request, so one checkpoint serves different compute budgets; English only, pre-trained on 7T tokens of the Nemotron 3 Ultra blends. The HF safetensors index totals 4.12B parameters; the card gives 256K context (vLLM max-model-len 262,144). Rows use the card's K=4 column, the loop count of its vLLM launch example (K=3 is within 0.3 points everywhere and is higher on τ³-Banking, 20.0 vs 19.7). Card comparisons: Qwen3.5 4B/9B, Gemma4 12B and 26B-A4B, Qwen3.6 35B-A3B. NOT FILED: HLE 15.8 is the 2,158-question text-only subset; Terminal-Bench 2.1 30.1 has no Terminus figure; the GDPval Elo (943) is not the corpus GDPval win-rate scale; AA-LCR 73.0 and IMO-AnswerBench 82.8 have no corpus column; AIME25 94.6 is noted on the AIME row. No hosted API.",
+  "quants": [],
+  "vramQ4Gb": null,
+  "vramFp16Gb": null,
+  "tps4090": null,
+  "tpsNote": null,
+  "effortLabel": "4 loops",
+  "isDefaultConfig": true,
+  "isBestConfig": true
+}

@@ -195,6 +195,7 @@ qwq-32b-preview,90.6,self-reported,https://qwenlm.github.io/blog/qwq-32b-preview
 reka-edge-7b,23.2,self-reported,https://arxiv.org/html/2404.12387v1,2024-02-12,"MATH 4-shot, Reka Edge 7B, from Table 14 of the Reka Core/Flash/Edge tech report (arXiv 2404.12387)"
 reka-flash-21b,29.6,self-reported,https://arxiv.org/html/2404.12387v1,,"MATH 4-shot, Reka Flash (21B), from Table 15 of the tech report (same table the corpus's existing MMLU/GSM8K/HumanEval rows are drawn from)"
 reka-flash-3,90.6,self-reported,https://reka.ai/news/introducing-reka-flash,2025-03-10,"Labeled 'MATH-500' in the official launch blog's benchmark chart, matching the taxonomy's 500-competition-math-problems definition"
+sage-ncp-preview-9b-instruct,96.6,self-reported,https://huggingface.co/internlm/Sage-NCP-Preview-9B-Instruct,2026-12-23,"MATH-500 accuracy. Sage 9B column of the official model card table, thinking enabled."
 sarvam-105b,98.6,self-reported,https://huggingface.co/sarvamai/sarvam-105b,2026-02-18,MATH-500
 skywork-moe-base,31.9,self-reported,https://arxiv.org/html/2406.06563v1,,
 skywork-o1-open-llama-3-1-8b,78.1,self-reported,https://huggingface.co/Skywork/Skywork-o1-Open-Llama-3.1-8B,2024-11-26,"From official HF model card table (row 'Skywork-o1-Open-8B', base model without QStar test-time scaling)."

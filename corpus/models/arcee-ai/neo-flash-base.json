@@ -1,0 +1,53 @@
+{
+  "name": "Neo-Flash-Base",
+  "org": "Arcee AI",
+  "family": "Neo",
+  "slug": "neo-flash-base",
+  "releaseDate": "2027-01-01",
+  "status": "released",
+  "openness": "open-weights",
+  "license": "OpenMDW-1.1",
+  "paramsB": 426,
+  "activeParamsB": 7.04,
+  "archClass": "moe",
+  "archDisplay": "Pretrained looped MoE base (no instruction tuning): 48 layers (2 dense + 46 MoE, 576 routed experts top-4 + 1 shared); the middle 24 layers run three times with a learned per-token gate, for 96 effective layers and 13.19B weight activations per token; GQA with 7 sliding-window (512) layers per full-attention layer; 18T tokens, 512K context",
+  "ctxK": 512,
+  "modalities": [
+    "text"
+  ],
+  "langCount": null,
+  "capabilities": {
+    "reasoning": false,
+    "coding": true,
+    "vision": false,
+    "functionCalling": false,
+    "toolUse": false,
+    "agentic": false
+  },
+  "apiAvailable": false,
+  "price": null,
+  "links": {
+    "hf": "arcee-ai/Neo-Flash-Base",
+    "docs": "https://arcee.ai/blog/introducing-neo-flash-base-and-neo-lite-base"
+  },
+  "note": "Arcee AI's second-generation (Neo) pretrained base model, released with open weights on January 1, 2027 alongside Neo-Lite-Base. BF16 and prepacked EP4 (NVFP4/MXFP8) safetensors on Hugging Face under OpenMDW-1.1. It is a base checkpoint for completion and fine-tuning, not instruction-tuned; Arcee says post-trained Neo models will follow. Active parameters are 7.04B per single pass (13.19B counting the two extra passes through the looped middle block). Trained on 18T tokens in about 19 days on 2,016 GB300s (15T at 64K, then 3T of 512K mid-training; looping on for the final 7.5T). Spec-only: the launch post and card publish only charts (Uncheatable Eval code loss in bits per byte and an aggregated 69-task base-model suite score) with no per-benchmark numbers, so no rows are filed. New Neo family, so predecessor is null (Trinity is a different family).",
+  "quants": [],
+  "vramQ4Gb": null,
+  "vramFp16Gb": null,
+  "tps4090": null,
+  "tpsNote": null,
+  "effortLabel": null,
+  "isDefaultConfig": true,
+  "isBestConfig": true,
+  "specSources": {
+    "releaseDate": "https://arcee.ai/blog/introducing-neo-flash-base-and-neo-lite-base",
+    "paramsB": "https://huggingface.co/arcee-ai/Neo-Flash-Base",
+    "activeParamsB": "https://huggingface.co/arcee-ai/Neo-Flash-Base",
+    "ctxK": "https://huggingface.co/arcee-ai/Neo-Flash-Base",
+    "archDisplay": "https://huggingface.co/arcee-ai/Neo-Flash-Base",
+    "license": "https://huggingface.co/arcee-ai/Neo-Flash-Base",
+    "openness": "https://huggingface.co/arcee-ai/Neo-Flash-Base"
+  },
+  "results": [],
+  "predecessor": null
+}

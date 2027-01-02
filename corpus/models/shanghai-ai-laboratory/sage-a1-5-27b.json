@@ -1,0 +1,93 @@
+{
+  "name": "Sage-A1.5-27B",
+  "org": "Shanghai AI Laboratory",
+  "family": "Sage",
+  "slug": "sage-a1-5-27b",
+  "releaseDate": "2026-12-22",
+  "predecessor": null,
+  "status": "released",
+  "openness": "open-weights",
+  "license": "Apache-2.0",
+  "paramsB": 27.8,
+  "activeParamsB": null,
+  "archClass": "hybrid",
+  "archDisplay": "27.8B dense vision-language model post-trained from Qwen3.8-27B (hybrid Gated DeltaNet / gated-attention stack); 262,144-token native context, 512K with YaRN",
+  "ctxK": 262,
+  "modalities": [
+    "text",
+    "vision"
+  ],
+  "langCount": null,
+  "capabilities": {
+    "reasoning": true,
+    "coding": true,
+    "vision": true,
+    "functionCalling": true,
+    "toolUse": true,
+    "agentic": true
+  },
+  "apiAvailable": false,
+  "price": null,
+  "links": {
+    "hf": "InternScience/Sage-A1.5-27B",
+    "gh": "InternScience/Agents-A1"
+  },
+  "note": "Shanghai AI Laboratory's (InternScience) open 27B agentic research model, published on Hugging Face on Dec 22, 2026 (repo created 2026-12-22T03:58Z) under Apache-2.0. It builds on Qwen3.8-27B and the larger Sage-A1.5 (tech report arXiv 2610.28578, Oct 2026; not in the corpus, so predecessor is null in a new 'Sage' family), adding parallel subagent orchestration and an in-turn verification mode. The safetensors index counts 27,781,427,952 BF16 parameters (filed as 27.8B). Native context is 262,144 tokens (filed as 262, as for Qwen3.8-27B), extensible to 512K with YaRN. No hosted per-token price. Self-reported rows are the Sage-A1.5-27B column of the card's table; SWE-bench Pro and Multilingual were run offline with mini-SWE-agent (temperature 1.0, top-p 0.95, 200K context, automatic compaction). Its Qwen3.8-27B column matches Qwen's own card (SWE-bench Pro 61.7, DeepSWE 42.2). NOT FILED: GAIA 93.2 (above the gaia column's validation bound of 88, held), HLE w/ tools 60.5 (the hle column is no-tools), Agents' Last Exam (ALE-CLI) 26.2 (a CLI setting, not the standard Score; Qwen3.8-27B is 16.0 there against 42.9 in the corpus), and XBench-DS-2510, MLE-Lite, AA-LCR, FrontierScience Olympiad/Research, HiPhO, CMT, ChemCOTBench and MatTools (no corpus column).",
+  "quants": [],
+  "vramQ4Gb": null,
+  "vramFp16Gb": null,
+  "tps4090": null,
+  "tpsNote": null,
+  "effortLabel": null,
+  "isDefaultConfig": true,
+  "isBestConfig": true,
+  "specSources": {
+    "releaseDate": "https://huggingface.co/api/models/InternScience/Sage-A1.5-27B",
+    "paramsB": "https://huggingface.co/api/models/InternScience/Sage-A1.5-27B",
+    "ctxK": "https://huggingface.co/InternScience/Sage-A1.5-27B",
+    "license": "https://huggingface.co/InternScience/Sage-A1.5-27B",
+    "openness": "https://huggingface.co/InternScience/Sage-A1.5-27B"
+  },
+  "results": [
+    {
+      "benchmarkSlug": "browsecomp",
+      "score": 85.6,
+      "source": "self-reported",
+      "sourceUrl": "https://huggingface.co/InternScience/Sage-A1.5-27B",
+      "evaluatedAt": "2026-12-22",
+      "notes": "BrowseComp. Sage-A1.5-27B column of the official model card table."
+    },
+    {
+      "benchmarkSlug": "scicode",
+      "score": 44.8,
+      "source": "self-reported",
+      "sourceUrl": "https://huggingface.co/InternScience/Sage-A1.5-27B",
+      "evaluatedAt": "2026-12-22",
+      "notes": "SciCode. Sage-A1.5-27B column of the official model card table."
+    },
+    {
+      "benchmarkSlug": "swe-bench-pro",
+      "score": 62.9,
+      "source": "self-reported",
+      "sourceUrl": "https://huggingface.co/InternScience/Sage-A1.5-27B",
+      "evaluatedAt": "2026-12-22",
+      "notes": "SWE-bench Pro, mini-SWE-agent offline (temperature 1.0, top-p 0.95, 200K context, automatic compaction). Sage-A1.5-27B column of the official model card table."
+    },
+    {
+      "benchmarkSlug": "swe-bench-multilingual",
+      "score": 78.6,
+      "source": "self-reported",
+      "sourceUrl": "https://huggingface.co/InternScience/Sage-A1.5-27B",
+      "evaluatedAt": "2026-12-22",
+      "notes": "SWE-bench Multilingual, mini-SWE-agent offline (temperature 1.0, top-p 0.95, 200K context, automatic compaction). Sage-A1.5-27B column of the official model card table."
+    },
+    {
+      "benchmarkSlug": "deepswe",
+      "score": 61.1,
+      "source": "self-reported",
+      "sourceUrl": "https://huggingface.co/InternScience/Sage-A1.5-27B",
+      "evaluatedAt": "2026-12-22",
+      "notes": "DeepSWE; Qwen3.8-27B is 42.2 in the same table. Sage-A1.5-27B column of the official model card table."
+    }
+  ]
+}

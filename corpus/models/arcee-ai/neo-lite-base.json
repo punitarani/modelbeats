@@ -1,0 +1,53 @@
+{
+  "name": "Neo-Lite-Base",
+  "org": "Arcee AI",
+  "family": "Neo",
+  "slug": "neo-lite-base",
+  "releaseDate": "2027-01-01",
+  "status": "released",
+  "openness": "open-weights",
+  "license": "OpenMDW-1.1",
+  "paramsB": 206,
+  "activeParamsB": 4.07,
+  "archClass": "moe",
+  "archDisplay": "Pretrained MoE base (no instruction tuning): 40 layers (4 dense + 36 MoE, 512 routed experts top-4 + 1 shared), GQA with 7 sliding-window (128) layers per full-attention layer; 65T tokens, 512K context",
+  "ctxK": 512,
+  "modalities": [
+    "text"
+  ],
+  "langCount": null,
+  "capabilities": {
+    "reasoning": false,
+    "coding": true,
+    "vision": false,
+    "functionCalling": false,
+    "toolUse": false,
+    "agentic": false
+  },
+  "apiAvailable": false,
+  "price": null,
+  "links": {
+    "hf": "arcee-ai/Neo-Lite-Base",
+    "docs": "https://arcee.ai/blog/introducing-neo-flash-base-and-neo-lite-base"
+  },
+  "note": "Arcee AI's earlier Neo-generation base model, trained for internal use and released with open weights on January 1, 2027 alongside Neo-Flash-Base. BF16 and prepacked EP4 (MXFP8) safetensors on Hugging Face under OpenMDW-1.1. It is a base checkpoint for completion and fine-tuning, not instruction-tuned. Arcee says its 65T-token training budget is the largest publicly reported for an open-weight language model. Spec-only: the launch post and card publish only charts (Uncheatable Eval code loss and an aggregated base-model suite score) with no per-benchmark numbers, so no rows are filed. Same-day sibling of Neo-Flash-Base, so predecessor is null.",
+  "quants": [],
+  "vramQ4Gb": null,
+  "vramFp16Gb": null,
+  "tps4090": null,
+  "tpsNote": null,
+  "effortLabel": null,
+  "isDefaultConfig": true,
+  "isBestConfig": true,
+  "specSources": {
+    "releaseDate": "https://arcee.ai/blog/introducing-neo-flash-base-and-neo-lite-base",
+    "paramsB": "https://huggingface.co/arcee-ai/Neo-Lite-Base",
+    "activeParamsB": "https://huggingface.co/arcee-ai/Neo-Lite-Base",
+    "ctxK": "https://huggingface.co/arcee-ai/Neo-Lite-Base",
+    "archDisplay": "https://huggingface.co/arcee-ai/Neo-Lite-Base",
+    "license": "https://huggingface.co/arcee-ai/Neo-Lite-Base",
+    "openness": "https://huggingface.co/arcee-ai/Neo-Lite-Base"
+  },
+  "results": [],
+  "predecessor": null
+}

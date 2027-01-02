@@ -261,6 +261,7 @@ redpajama-incite-base-3b-v1,27.03,independent,https://huggingface.co/datasets/op
 reka-core,83.2,self-reported,https://arxiv.org/html/2404.12387v1,,"vs GPT-4 86.4, Claude 3 Opus 86.8"
 reka-edge-7b,65.7,self-reported,https://arxiv.org/html/2404.12387v1,,"vs Gemma-7B 64.3, Mistral-7B 62.5"
 reka-flash-21b,75.9,self-reported,https://arxiv.org/abs/2404.12387,2024-02-12,"5-shot, from Reka Core/Flash/Edge tech report"
+sage-ncp-preview-9b-instruct,85.59,self-reported,https://huggingface.co/internlm/Sage-NCP-Preview-9B-Instruct,2026-12-23,"MMLU, zero-shot chat, macro-averaged accuracy over 57 subjects. Sage 9B column of the official model card table, thinking enabled."
 sarashina2-70b,63.03,independent,https://swallow-llm.github.io/evaluation/index.en.html,,"5-shot accuracy, from the Swallow LLM Leaderboard (Institute of Science Tokyo / Swallow project) English-task evaluation table. Row verified: 'En' average (0.4945) exactly equals the mean of the 9 English-task scores in Sarashina2-70B's row, confirming correct column alignment. [unit-corrected during round4 verify-merge: source table reports as a 0-1 fraction (0.6303), normalized to percentage to match corpus convention]"
 sarvam-1-2b,44.44,self-reported,https://huggingface.co/sarvamai/sarvam-1,2024-10-24,zero-shot
 sarvam-105b,90.6,self-reported,https://huggingface.co/sarvamai/sarvam-105b,2026-02-18,

@@ -1,4 +1,6 @@
 model_slug,score,source,source_url,evaluated_at,notes
+agent-venus-125ba6b,77.5,self-reported,https://huggingface.co/inclusionAI/Agent-Venus-125BA6B,2026-12-22,Toolathlon-Verified. Agent-Venus-125BA6B column of the Venus Team's capability table (model card and GitHub README); the team ran all columns itself.
+agent-venus-35ba3b,75.3,self-reported,https://huggingface.co/inclusionAI/Agent-Venus-35BA3B,2026-12-22,Toolathlon-Verified. Agent-Venus-35BA3B column of the Venus Team's capability table (model card and GitHub README); the team ran all columns itself.
 claude-fable-5,74.7,self-reported,https://z.ai/blog/glm-5.3,2026-08-14,"Toolathlon Verified, 'Fable 5 (w/ fallback)' column of Z.ai's official GLM-5.3 comparison table."
 claude-opus-4-8,76.2,self-reported,https://z.ai/blog/glm-5.3,2026-08-14,"Toolathlon Verified, Claude Opus 4.8 column of Z.ai's official GLM-5.3 comparison table."
 ernie-5-5-flash-preview,75,self-reported,https://huggingface.co/baidu/ERNIE-5.5-Flash-Preview,2026-11-24,"Toolathlon-Verified. ERNIE 5.5 Flash Preview column of the Hugging Face card's benchmark table (highest reasoning setting; official harness where one exists, otherwise Claude Code)."

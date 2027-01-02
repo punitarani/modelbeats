@@ -175,6 +175,7 @@ redpajama-incite-7b-instruct,1.59,independent,https://huggingface.co/datasets/op
 reka-core,92.2,self-reported,https://arxiv.org/html/2404.12387v1,,"vs GPT-4 92.0, Claude 3 Opus 95.0"
 reka-edge-7b,66.2,self-reported,https://arxiv.org/html/2404.12387v1,,
 reka-flash-21b,85.8,self-reported,https://arxiv.org/abs/2404.12387,2024-02-12,maj@8
+sage-ncp-preview-9b-instruct,95.3,self-reported,https://huggingface.co/internlm/Sage-NCP-Preview-9B-Instruct,2026-12-23,"GSM8K, flexible exact match (separate decoding preset). Sage 9B column of the official model card table, thinking enabled."
 sarashina2-70b,1.06,independent,https://swallow-llm.github.io/evaluation/index.en.html,,"4-shot exact-match accuracy per Swallow leaderboard methodology (llm-jp eval harness). Very low score is plausible for a non-instruction-tuned Japanese base model under strict few-shot exact-match without CoT prompting. [unit-corrected during round4 verify-merge: source table reports as a 0-1 fraction (0.0106), normalized to percentage]"
 skywork-13b,55.8,self-reported,https://huggingface.co/Skywork/Skywork-13B-base,,
 skywork-moe-base,76.1,self-reported,https://arxiv.org/html/2406.06563v1,,

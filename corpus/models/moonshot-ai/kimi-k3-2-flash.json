@@ -1,0 +1,78 @@
+{
+  "name": "Kimi K3.2 Flash",
+  "org": "Moonshot AI",
+  "family": "Kimi K3",
+  "releaseDate": "2026-12-22",
+  "predecessor": null,
+  "status": "released",
+  "openness": "closed",
+  "license": "Proprietary (Moonshot says weights will open in the coming weeks)",
+  "paramsB": null,
+  "activeParamsB": null,
+  "archClass": "dense",
+  "archDisplay": "Moonshot's first Flash model, smaller than Kimi K3.1 Pro; architecture and parameter count undisclosed; 1M-token context; text, image and video input; reasoning effort low, high or max",
+  "ctxK": 1024,
+  "modalities": [
+    "text",
+    "vision",
+    "video"
+  ],
+  "langCount": null,
+  "capabilities": {
+    "reasoning": true,
+    "coding": true,
+    "vision": true,
+    "functionCalling": true,
+    "toolUse": true,
+    "agentic": true
+  },
+  "apiAvailable": true,
+  "price": {
+    "input": 0.3,
+    "output": 1.2,
+    "provider": "Moonshot AI",
+    "effectiveAt": "2026-12-28"
+  },
+  "links": {
+    "docs": "https://www.kimi.com/en/blog/kimi-k3-2-flash"
+  },
+  "note": "Moonshot AI's first Flash model, launched Dec 22, 2026 (Beijing time) in Kimi.com, the Kimi app, Kimi Work and Kimi Code; API access and open weights are promised 'in the coming weeks'. 1M context with native image and video input; Moonshot says K3.1 Pro remains stronger on demanding tasks. The API went live on the Kimi API Platform on Dec 28, 2026 (model ID kimi-k3.2-flash; the quickstart at platform.kimi.ai/docs/guide/kimi-k3-2-flash-quickstart gives flat pricing across the 1M window of $0.30 input / $1.20 output per Mtok, $0.006 cached input), so the price is filed with effectiveAt 2026-12-28 and apiAvailable is true. OpenRouter had served it since Dec 25 at the same rates. Not a successor to K3.1 Pro (a smaller sibling), so predecessor is null. Benchmarks appear only as an image on the launch page; filed rows are those that at least two independent transcriptions of that image agree on, at max reasoning effort: GPQA-Diamond 93.2 and FrontierSWE v2 46.2. NOT FILED: MMMU-Pro 83.9 and ChartoGraphy 59.6 (only one transcription), Terminal-Bench 4.1 60.6, OSWorld v2.1 82.1 and SWE-marathon v1.2 48.3 (newer versions than the corpus columns), OfficeQA Pro v2 56.7 (column holds v1), HLE-Diamond 39.0 (subset), AA-Briefcase v1.1 1747 (excluded re-based scale), AutomationBench-AA 76.0 and GDP.pdf v1.1-AA 49.0 (AA-harness variants), APEX-Agents 76.2, ProgramBench 54.5 and SWE-sweep 13.8 (no corpus column). Artificial Analysis scores it 43 on Intelligence Index v5.1 (no corpus column). Text Arena: its only row, 'Kimi K3.2 Flash (Max)', is filed at 1,456 (Dec 23 ranking).",
+  "quants": [],
+  "vramQ4Gb": null,
+  "vramFp16Gb": null,
+  "tps4090": null,
+  "tpsNote": null,
+  "effortLabel": null,
+  "isDefaultConfig": true,
+  "isBestConfig": true,
+  "specSources": {
+    "releaseDate/ctxK/modalities/availability": "https://www.kimi.com/en/blog/kimi-k3-2-flash",
+    "announcedPrice": "https://www.kimi.ai/resources/kimi-k3-2-flash-pricing"
+  },
+  "results": [
+    {
+      "benchmarkSlug": "gpqa",
+      "score": 93.2,
+      "source": "self-reported",
+      "sourceUrl": "https://www.kimi.com/en/blog/kimi-k3-2-flash",
+      "evaluatedAt": "2026-12-22",
+      "notes": "GPQA-Diamond, Moonshot's launch chart at max reasoning effort (image; figure read from two independent transcriptions). Same chart: DeepSeek-V4.1-Flash-1214 92.2, MiniMax M4 91.0, GPT-6.2 Sol 96.2, Claude Opus 5.5 94.1."
+    },
+    {
+      "benchmarkSlug": "frontierswe-v2",
+      "score": 46.2,
+      "source": "self-reported",
+      "sourceUrl": "https://www.kimi.com/en/blog/kimi-k3-2-flash",
+      "evaluatedAt": "2026-12-22",
+      "notes": "FrontierSWE v2, Moonshot's launch chart at max reasoning effort, Claude Code harness (image; figure read from two independent transcriptions). Same chart: DeepSeek-V4.1-Flash-1214 39.7, MiniMax M4 38.8, GPT-6.2 Sol 48.8, Claude Opus 5.5 62.3."
+    },
+    {
+      "benchmarkSlug": "arena",
+      "score": 1456,
+      "source": "arena",
+      "sourceUrl": "https://arena.ai/leaderboard/chat/text/models/kimi-k3.2-flash-max-fgpl",
+      "evaluatedAt": "2026-12-23",
+      "notes": "Text Arena row 'Kimi K3.2 Flash (Max)', 1,456 ± 15 with 1,715 votes, #79 of 434 (rank spread 39-115). Read from the model page as captured with the Dec 23 2026 ranking (the board was updated again on Dec 24); the row carries no Preliminary marker and is the only Kimi K3.2 Flash row on the Text board. Arena's changelog lists the model only for the Agent and WebDev boards, but the Text board links this row. No arena row in the corpus before."
+    }
+  ]
+}

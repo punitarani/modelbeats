@@ -2,6 +2,7 @@ model_slug,score,source,source_url,evaluated_at,notes
 deepseek-v4-1-flash,62.8,self-reported,https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash/raw/main/README.md,2026-09-10,DS-V4.1-Flash column of the official instruct comparison table (reasoning_effort=100).
 gemini-4-carbon,88.2,self-reported,https://deepmind.google/models/gemini/,2026-10-28,"SEC-bench Pro, Google DeepMind Gemini 4 Carbon evaluation table (Argon 83.4, GPT-6 Astra 85.4)."
 gemini-4-neon,90.5,self-reported,https://deepmind.google/models/model-cards/gemini-4-neon/,2026-11-18,"SEC-bench Pro, Google DeepMind Gemini 4 Neon model card table; GPT-6.2 Sol 88.3, no Claude Opus 5.5 figure."
+gemini-helium-for-cyber,77.2,self-reported,https://docs.cloud.google.com/gemini/platform/models/gemini/helium,2026-12-23,"SEC-bench Pro Pass@1, Gemini Helium for cyber section of Google's Gemini Helium model docs. Thinking level not stated."
 gpt-6-1-terra,83.33,self-reported,https://deploymentsafety.openai.com/gpt-6-1-terra,2026-10-26,"SEC-Bench Pro pass@1 (vulnerability discovery in V8 and SpiderMonkey), GPT-6.1 Terra system card addendum cybersecurity section."
 gpt-6-2-astra,86.75,self-reported,https://deploymentsafety.openai.com/gpt-6-2-astra-sol,2026-11-17,"SEC-Bench Pro at max reasoning, GPT-6.2 Astra and Sol system card, Table 4 (GPT-6.2 Sol 88.34, GPT-6.2 Astra 86.75)."
 gpt-6-2-sol,88.34,self-reported,https://deploymentsafety.openai.com/gpt-6-2-astra-sol,2026-11-17,"SEC-Bench Pro at max reasoning, GPT-6.2 Astra and Sol system card, Table 4 (GPT-6.2 Sol 88.34, GPT-6.2 Astra 86.75)."

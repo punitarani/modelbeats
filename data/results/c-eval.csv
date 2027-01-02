@@ -49,6 +49,7 @@ qwen3-6-plus,93.3,self-reported,https://qwen.ai/blog?id=qwen3.6,2026-04-02,"Know
 qwen3-8b-non-thinking,77.9,self-reported,https://arxiv.org/abs/2505.09388,,"C-Eval, non-thinking mode, Table 18"
 qwen3-8b-thinking,83.4,self-reported,https://arxiv.org/abs/2505.09388,,"C-Eval, thinking mode, Table 17"
 qwq-32b,88.4,self-reported,https://arxiv.org/abs/2505.09388,,"Qwen3 Technical Report, Table 13, C-Eval row, QwQ-32B column."
+sage-ncp-preview-9b-instruct,78.68,self-reported,https://huggingface.co/internlm/Sage-NCP-Preview-9B-Instruct,2026-12-23,"C-Eval, zero-shot chat, micro-averaged accuracy. Sage 9B column of the official model card table, thinking enabled."
 skywork-13b,60.6,self-reported,https://huggingface.co/Skywork/Skywork-13B-base,,
 skywork-moe-base,82.2,self-reported,https://arxiv.org/html/2406.06563v1,,
 yi-34b,81.4,self-reported,https://arxiv.org/abs/2403.04652,2024-03-01,"Yi-34B base model, Yi technical report Table 2 (grouped academic benchmarks vs. open-source base models)."

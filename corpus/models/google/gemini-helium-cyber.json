@@ -1,0 +1,60 @@
+{
+  "name": "Gemini Helium for cyber",
+  "org": "Google",
+  "family": "Gemini 4",
+  "releaseDate": "2026-12-23",
+  "predecessor": null,
+  "status": "released",
+  "openness": "closed",
+  "license": "Proprietary (Fairwind Program allowlist; Google Frontier Cyber Model terms)",
+  "paramsB": null,
+  "activeParamsB": null,
+  "archClass": "dense",
+  "archDisplay": "Gemini Helium specialised for high-volume defensive cybersecurity (gemini-helium-cyber-permissive), served behind the Fairwind allowlist; architecture undisclosed",
+  "ctxK": 1000,
+  "modalities": [
+    "text",
+    "vision",
+    "audio",
+    "video"
+  ],
+  "langCount": null,
+  "capabilities": {
+    "reasoning": true,
+    "coding": true,
+    "vision": true,
+    "functionCalling": true,
+    "toolUse": true,
+    "agentic": true
+  },
+  "apiAvailable": false,
+  "price": null,
+  "links": {
+    "docs": "https://docs.cloud.google.com/gemini/platform/models/gemini/helium"
+  },
+  "specSources": {
+    "releaseDate": "https://docs.cloud.google.com/gemini/platform/release-notes",
+    "ctxK": "https://docs.cloud.google.com/gemini/platform/models/gemini/helium",
+    "license": "https://docs.cloud.google.com/gemini/platform/models/gemini/helium",
+    "status": "https://docs.cloud.google.com/gemini/platform/release-notes"
+  },
+  "quants": [],
+  "vramQ4Gb": null,
+  "vramFp16Gb": null,
+  "tps4090": null,
+  "tpsNote": null,
+  "effortLabel": null,
+  "isDefaultConfig": true,
+  "isBestConfig": true,
+  "note": "Google's Gemini Helium for cyber (model id gemini-helium-cyber-permissive), generally available on the Gemini platform API from December 23, 2026 as a short-term availability model, but only behind the Fairwind Program allowlist (global and us endpoints; no CodeMender, AI Studio or Gemini Developer API), so it is filed with apiAvailable false and no headline price, following Gemini 4 Neon for cyber. Google's docs describe it as a version of Gemini Helium with the same five thinking levels, computer use and March 2026 knowledge cutoff; the docs give no separate token limit, so ctxK is Helium's 1,048,576-token window. Predecessor is null: it is a variant of Helium, not its successor. The one filed row is SEC-bench Pro 77.2% Pass@1 from Google's Helium docs page, so it stays below the ranking-coverage floor. NOT FILED: Collinear CWE-bench v2 70.5% (a newer version than the cwe-bench column and above its validation bound of 60, held; Helium's safety report credits the same 70.5 to Gemini Helium) and WebExploitBench v1.2 48.9% average vulnerability recall (no corpus column; Google's blog gives 47.2 for the same figure).",
+  "results": [
+    {
+      "benchmarkSlug": "sec-bench-pro",
+      "score": 77.2,
+      "source": "self-reported",
+      "sourceUrl": "https://docs.cloud.google.com/gemini/platform/models/gemini/helium",
+      "evaluatedAt": "2026-12-23",
+      "notes": "SEC-bench Pro Pass@1, Gemini Helium for cyber section of Google's Gemini Helium model docs. Thinking level not stated."
+    }
+  ]
+}

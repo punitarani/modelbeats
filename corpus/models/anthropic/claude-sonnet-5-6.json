@@ -1,0 +1,81 @@
+{
+  "name": "Claude Sonnet 5.6",
+  "org": "Anthropic",
+  "family": "Claude 5.6",
+  "releaseDate": "2026-12-21",
+  "status": "released",
+  "openness": "closed",
+  "license": "Proprietary",
+  "paramsB": null,
+  "activeParamsB": null,
+  "archClass": "dense",
+  "archDisplay": "Proprietary model; architecture and parameter count undisclosed; adaptive thinking always on with a runtime effort parameter (default medium), 1M-token context, 128K max output",
+  "ctxK": 1000,
+  "modalities": [
+    "text",
+    "vision"
+  ],
+  "langCount": null,
+  "capabilities": {
+    "reasoning": true,
+    "coding": true,
+    "vision": true,
+    "functionCalling": true,
+    "toolUse": true,
+    "agentic": true
+  },
+  "apiAvailable": true,
+  "price": {
+    "input": 2,
+    "output": 10,
+    "provider": "Anthropic",
+    "effectiveAt": "2026-12-21"
+  },
+  "links": {
+    "docs": "https://platform.claude.com/docs/en/models/sonnet-5-6/overview"
+  },
+  "note": "Model id claude-sonnet-5-6, released Dec 21, 2026 alongside Opus 5.6 at the same $2/$10 per Mtok as Sonnet 5.5 (cache read $0.10); the new default on claude.ai's Free plan. 1M context, 128K max output, text and image input, adaptive thinking always on (requests that disable it error; default effort medium), knowledge cutoff Oct 2026. Bio/cyber/cryptanalysis safeguards reroute flagged requests to an earlier model; unlike Opus 5.6 it has no pretraining-research classifier. New Claude 5.6 family, so predecessor is null. NOT FILED (no matching corpus column, newer version, subset or excluded scale): FrontierCode 2.0 Main (52.1 Xhigh), Terminal-Bench 4.1 (67.9), CursorBench 4.1, Harvey LAB 2.0 Elo (2109), AA Intelligence Index v5.1 (59), AutomationBench 1.5 (50.0), HealthBench Professional (76.1 raw / 73.6 length-adjusted; run by Artificial Analysis, while the column holds lab-run length-adjusted figures), BenchCAD 2.1 (82.0 with tools, 64.5 without; v2.1 rescales the board: Opus 5.5 is 65.3 there vs 96.2 on the v1 subset filed elsewhere), OSWorld 2.1 offline set (56.1 strict / 89.1 partial), HLE-Diamond (84.3 with tools, 69.3 without; subset), ProgramBench (80.5), ArXivMath (86.7 no tools), RoboDojo Sim (59.6), CVE Rediscovery (85.6; internal, safeguards off), AA-Briefcase v1.1 (1,733; excluded re-based scale), STEM Professor Bench and the internal materials-science suite. Anthropic retired SWE-bench and DeepSWE for contamination, so this card reports neither. ARC Prize Verified results (Dec 21, 2026: ARC-AGI-1 97.5%, ARC-AGI-2 92.1%, ARC-AGI-3 Standard 70.7%) are HELD: ARC Prize says Anthropic launched Sonnet 5.6 with a different checkpoint from the one it evaluated. Vals AI rows (Terminal-Bench-Science 55.71%, SWE-bench Multimodal 50.00%) are held under the fallback rule: the model's Vals fallback rate is 0.94% and no fallbacks-as-failures figure is published per benchmark. Text Arena (Dec 24 board): its only row, 'Claude Sonnet 5.6 (Medium)', is filed at 1,492.",
+  "quants": [],
+  "vramQ4Gb": null,
+  "vramFp16Gb": null,
+  "tps4090": null,
+  "tpsNote": null,
+  "effortLabel": null,
+  "isDefaultConfig": true,
+  "isBestConfig": true,
+  "specSources": {
+    "releaseDate": "https://platform.claude.com/docs/en/models/sonnet-5-6/overview",
+    "price": "https://platform.claude.com/docs/en/models/sonnet-5-6/overview",
+    "ctxK": "https://platform.claude.com/docs/en/models/sonnet-5-6/overview",
+    "modalities": "https://platform.claude.com/docs/en/models/sonnet-5-6/overview",
+    "announcement": "https://www.anthropic.com/news/claude-opus-5-6-and-sonnet-5-6",
+    "systemCard": "https://www.anthropic.com/document/claude-opus-5-6-sonnet-5-6-system-card"
+  },
+  "results": [
+    {
+      "benchmarkSlug": "terminal-bench-science",
+      "score": 74.9,
+      "source": "self-reported",
+      "sourceUrl": "https://www.anthropic.com/news/claude-opus-5-6-and-sonnet-5-6",
+      "evaluatedAt": "2026-12-21",
+      "notes": "Terminal-Bench-Science 0.1, Claude Sonnet 5.6 launch table and System Card §8.6: Max effort, Claude Code simple harness, no internet, 10 trials per task; safeguards on, a fallback model handled 5.4% of requests (7.3% of trials). SE ±4.4. Sonnet 5.5 59.9 in the same table."
+    },
+    {
+      "benchmarkSlug": "chartography",
+      "score": 78.2,
+      "source": "self-reported",
+      "sourceUrl": "https://www.anthropic.com/document/claude-opus-5-6-sonnet-5-6-system-card",
+      "evaluatedAt": "2026-12-21",
+      "notes": "Chartography without tools, System Card §8.13.1 (89.4 with tools); a fallback model answered 1% of tasks at Max effort, and the score is the same with the one filter-affected run included. Sonnet 5.5 61.6 in the same section."
+    },
+    {
+      "benchmarkSlug": "arena",
+      "score": 1492,
+      "source": "arena",
+      "sourceUrl": "https://arena.ai/leaderboard/chat/text/models/claude-sonnet-5.6-medium-wq1s",
+      "evaluatedAt": "2026-12-24",
+      "notes": "Text Arena row 'Claude Sonnet 5.6 (Medium)', 1,492 ± 12 with 3,078 votes, #20 of 436 (rank spread 6-42). Board dated Dec 24 2026; the row carries no Preliminary marker and is the only Claude Sonnet 5.6 row on the Text board. No arena row in the corpus before."
+    }
+  ],
+  "predecessor": null
+}

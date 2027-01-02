@@ -1,0 +1,93 @@
+{
+  "name": "Agent-Venus-35BA3B",
+  "org": "inclusionAI",
+  "family": "Agent-Venus",
+  "releaseDate": "2026-12-22",
+  "predecessor": null,
+  "status": "released",
+  "openness": "open-weights",
+  "license": "Apache-2.0",
+  "paramsB": 35,
+  "activeParamsB": 3,
+  "archClass": "hybrid",
+  "archDisplay": "Fine-tune of Qwen4-35B-A3B: 35B-total / 3B-active multimodal MoE (40 layers, 256 experts, 8 active), Gated DeltaNet hybrid with full attention every fourth layer; 262,144-token served context",
+  "ctxK": 262,
+  "modalities": [
+    "text",
+    "vision"
+  ],
+  "langCount": 2,
+  "capabilities": {
+    "reasoning": true,
+    "coding": true,
+    "vision": true,
+    "functionCalling": true,
+    "toolUse": true,
+    "agentic": true
+  },
+  "apiAvailable": false,
+  "price": null,
+  "links": {
+    "hf": "inclusionAI/Agent-Venus-35BA3B",
+    "gh": "inclusionAI/Agent-Venus",
+    "paper": "https://arxiv.org/abs/2612.39625"
+  },
+  "quants": [],
+  "vramQ4Gb": null,
+  "vramFp16Gb": null,
+  "tps4090": null,
+  "tpsNote": null,
+  "effortLabel": null,
+  "isDefaultConfig": true,
+  "isBestConfig": true,
+  "specSources": {
+    "releaseDate": "https://huggingface.co/api/models/inclusionAI/Agent-Venus-35BA3B",
+    "paramsB": "https://github.com/inclusionAI/Agent-Venus",
+    "license": "https://huggingface.co/api/models/inclusionAI/Agent-Venus-35BA3B",
+    "ctxK": "https://huggingface.co/inclusionAI/Agent-Venus-35BA3B",
+    "openness": "https://huggingface.co/inclusionAI/Agent-Venus-35BA3B"
+  },
+  "note": "Ant Group's Venus Team (inclusionAI) open-weights multimodal MoE agent for tool and skill use, terminal and file work, browser research and computer use, trained to stay inside the scope of a request (tech report arXiv 2612.39625, Dec 23, 2026). Weights went up on Hugging Face on Dec 22, 2026 (repo created 2026-12-22T08:24Z) under Apache-2.0. It is a fine-tune of Qwen4-35B-A3B (in the corpus as qwen4-35b-a3b); 35B total / 3B active is the base model's marketed count, while Hugging Face counts the n-gram embedding tensors too. Its config declares 1,048,576 positions, but the card serves and post-trained it at 262,144 tokens, so ctxK is 262. New 'Agent-Venus' family, so predecessor is null. No hosted API or price. Self-reported rows are this model's column of the team's 20-benchmark capability table; the team re-ran every baseline itself (its GLM-5.3-Flash Toolathlon and DeepSeek-V4.1-Flash-1017 AutomationBench figures differ from those already filed from their labs). NOT FILED: Terminal-Bench 2.1 (no Terminus figure), Terminal-Bench 4.1 and OSWorld 2.1 (newer versions than the corpus columns), ALE-CLI (a CLI setting, not the standard Score), AutomationBench (version not stated, and v1.5 is out), and Skill-Use, SkillsBench, TUA-Bench, SpreadsheetBench 2, Workspace-Bench-Lite, SaaS-Bench, VisBrowse, BrowseComp-V3, MMSearch-Plus, WeaveBench and the safety aggregate (no corpus column).",
+  "results": [
+    {
+      "benchmarkSlug": "mcp-atlas",
+      "score": 85.7,
+      "source": "self-reported",
+      "sourceUrl": "https://huggingface.co/inclusionAI/Agent-Venus-35BA3B",
+      "evaluatedAt": "2026-12-22",
+      "notes": "MCP-Atlas. Agent-Venus-35BA3B column of the Venus Team's capability table (model card and GitHub README); the team ran all columns itself."
+    },
+    {
+      "benchmarkSlug": "toolathlon",
+      "score": 75.3,
+      "source": "self-reported",
+      "sourceUrl": "https://huggingface.co/inclusionAI/Agent-Venus-35BA3B",
+      "evaluatedAt": "2026-12-22",
+      "notes": "Toolathlon-Verified. Agent-Venus-35BA3B column of the Venus Team's capability table (model card and GitHub README); the team ran all columns itself."
+    },
+    {
+      "benchmarkSlug": "gaia2",
+      "score": 62.1,
+      "source": "self-reported",
+      "sourceUrl": "https://huggingface.co/inclusionAI/Agent-Venus-35BA3B",
+      "evaluatedAt": "2026-12-22",
+      "notes": "GAIA2. Agent-Venus-35BA3B column of the Venus Team's capability table (model card and GitHub README); the team ran all columns itself."
+    },
+    {
+      "benchmarkSlug": "webarena-verified",
+      "score": 65.5,
+      "source": "self-reported",
+      "sourceUrl": "https://huggingface.co/inclusionAI/Agent-Venus-35BA3B",
+      "evaluatedAt": "2026-12-22",
+      "notes": "WebArena-Verified. Agent-Venus-35BA3B column of the Venus Team's capability table (model card and GitHub README); the team ran all columns itself."
+    },
+    {
+      "benchmarkSlug": "osworld-verified",
+      "score": 83.1,
+      "source": "self-reported",
+      "sourceUrl": "https://huggingface.co/inclusionAI/Agent-Venus-35BA3B",
+      "evaluatedAt": "2026-12-22",
+      "notes": "OSWorld-Verified. Agent-Venus-35BA3B column of the Venus Team's capability table (model card and GitHub README); the team ran all columns itself."
+    }
+  ]
+}
