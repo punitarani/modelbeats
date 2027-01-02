@@ -1,5 +1,5 @@
 {
-  "computedFor": "2027-01-01",
+  "computedFor": "2027-01-02",
   "models": [
     {
       "slug": "abab6-5",
@@ -7567,6 +7567,38 @@
         "math": 84.7,
         "vision": null,
         "agents": 75.6
+      }
+    },
+    {
+      "slug": "neo-flash-base",
+      "overallIndex": 1000,
+      "rankOverall": null,
+      "ranked": false,
+      "arenaElo": null,
+      "categoryIdx": {
+        "human-preference": null,
+        "knowledge": null,
+        "reasoning": null,
+        "coding": null,
+        "math": null,
+        "vision": null,
+        "agents": null
+      }
+    },
+    {
+      "slug": "neo-lite-base",
+      "overallIndex": 1000,
+      "rankOverall": null,
+      "ranked": false,
+      "arenaElo": null,
+      "categoryIdx": {
+        "human-preference": null,
+        "knowledge": null,
+        "reasoning": null,
+        "coding": null,
+        "math": null,
+        "vision": null,
+        "agents": null
       }
     },
     {
